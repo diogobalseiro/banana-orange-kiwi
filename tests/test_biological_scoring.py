@@ -116,7 +116,7 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'price': 20.0,
             'unit_price_kg': 10.0,
             'ingredients': 'Frango fresco (35%), ervilhas, gordura de aves',
-            'nutrition_raw': 'Proteína: 36.0% Gordura: 12.0% Humidade: 8.0% Fibra: 3.0% Cinza: 6.5% Magnésio: 0.07%'
+            'nutrition_raw': 'Proteína: 38.0% Gordura: 14.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.07%'
         }
         full_ideal, _ = score_dry_product(p_ideal_mg)
 
@@ -127,7 +127,7 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'price': 20.0,
             'unit_price_kg': 10.0,
             'ingredients': 'Frango fresco (35%), ervilhas, gordura de aves',
-            'nutrition_raw': 'Proteína: 36.0% Gordura: 12.0% Humidade: 8.0% Fibra: 3.0% Cinza: 6.5% Magnésio: 0.12%'
+            'nutrition_raw': 'Proteína: 38.0% Gordura: 14.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.12%'
         }
         full_high, _ = score_dry_product(p_high_mg)
         # Difference should be +5 (ideal) vs -8 (penalty) = 13 points
@@ -442,8 +442,8 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         self.assertIsNotNone(full_p)
         self.assertTrue(full_p['is_ranked'])
 
-    def test_continente_pet_care_bolas_de_pelo_salmao_capped_at_tier_b(self):
-        """Continente Pet Care Bolas de Pelo Salmão (PID 8607741) must score in Tier B (<=64) and not get fake organs."""
+    def test_continente_pet_care_bolas_de_pelo_salmao_fractionated_cap(self):
+        """Continente Pet Care Bolas de Pelo Salmão (PID 8607741) must be capped out of Tier S due to fractionation and not get fake organs."""
         p = {
             'pid': '8607741',
             'name': 'Ração para Gato Adulto Bolas de Pelo Salmão Continente Pet Care',
@@ -458,8 +458,85 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         self.assertFalse(full['has_organs'])
         self.assertEqual(full['meat_pct'], 36)
         self.assertTrue(full['is_fractionated'])
-        self.assertLessEqual(full['score'], 64)
-        self.assertEqual(full['tier'], 'Tier B (Médio-Alto / Boa Relação)')
+        self.assertLessEqual(full['score'], 79)
+        self.assertEqual(full['tier'], 'Tier A (Excelente / Alto Teor Carne)')
+
+    def test_formula_complexity_penalty_and_extreme_gate(self):
+        """Extreme complexity (5+ animal species or 35+ composition items) gates at 79; 4 species applies minor deduction."""
+        from src.scoring.dry_scorer import assess_formula_complexity
+
+        # Clean monoprotein with salmon oil + long Zooplus additives list should NOT trigger complexity
+        clean_ingr = (
+            "50% carne fresca de vaca, 26% proteína de vaca, 14% batata, 6% gordura de vaca, "
+            "3% levedura de cerveja, 1% óleo de salmão, farinha de ervilha, MOS, FOS, yucca. "
+            "Aditivos nutricionais (por kg): vitamina A 21000 UI, vitamina D3 750 UI, vitamina E 500 UI, "
+            "vitamina C 200 mg, cloreto de colina 2300 mg, vitamina B1 5 mg, zinco 140 mg, ferro 45 mg, taurina 2100 mg"
+        )
+        comp_cnt, sp_cnt, pen, is_ext = assess_formula_complexity(clean_ingr)
+        self.assertEqual(comp_cnt, 10)
+        self.assertEqual(sp_cnt, 1)
+        self.assertEqual(pen, 0)
+        self.assertFalse(is_ext)
+
+        # Orijen-style truncated 6-species formula must be gated out of Tier S (<= 79)
+        orijen_p = {
+            'pid': 'orijen_test',
+            'name': 'Ração para Gato Júnior Orijen',
+            'brand': 'Orijen',
+            'price': 25.0,
+            'unit_price_kg': 14.0,
+            'ingredients': 'Frango fresco (31%), peru cru (8%), salmão cru (6%), arenque inteiro cru (5%), miudezas frescas de frango (4,5%), fígado de peru cru (4%), cavala inteira crua (4%), ovos frescos (4%)',
+            'nutrition_raw': 'Proteína: 40.0% Gordura: 20.0% Humidade: 8.0% Fibra: 3.0% Cinza: 8.0% Taurina: 0.2%'
+        }
+        full_orijen, _ = score_dry_product(orijen_p)
+        self.assertTrue(full_orijen['is_extreme_complexity'])
+        self.assertGreaterEqual(full_orijen['animal_species_count'], 5)
+        self.assertLessEqual(full_orijen['score'], 79)
+
+        # 4-species high-complexity formula gets minor post-cap deduction (e.g. 95 -> 93)
+        four_sp_p = {
+            'pid': 'four_sp_test',
+            'name': 'Ração Multi 4',
+            'brand': 'CleanMulti',
+            'price': 20.0,
+            'unit_price_kg': 10.0,
+            'ingredients': 'Frango fresco (40%), peru desidratado (15%), pato (10%), arenque (5%), batata doce, taurina',
+            'nutrition_raw': 'Proteína: 42.0% Gordura: 18.0% Humidade: 8.0% Fibra: 2.5% Cinza: 7.5%'
+        }
+        full_4sp, _ = score_dry_product(four_sp_p)
+        self.assertFalse(full_4sp['is_extreme_complexity'])
+        self.assertEqual(full_4sp['animal_species_count'], 4)
+        self.assertEqual(full_4sp['score'], 93)
+
+    def test_updated_tier_gates(self):
+        """Verify aligned Tier B (<=64) and Tier C (<=49) ceilings for dry and wet scorers."""
+        from src.scoring.wet_scorer import score_wet_product
+
+        # Dry cheap grains / sugar must cap at 49 (Tier C)
+        dry_sugar = {
+            'pid': 'dry_sug',
+            'name': 'Ração Teste Açúcar',
+            'brand': 'TestBrand',
+            'price': 10.0,
+            'unit_price_kg': 5.0,
+            'ingredients': 'Frango fresco (40%), ervilhas, açúcar, taurina',
+            'nutrition_raw': 'Proteína: 38.0% Gordura: 16.0% Humidade: 8.0% Fibra: 2.5% Cinza: 7.5%'
+        }
+        full_ds, _ = score_dry_product(dry_sugar)
+        self.assertLessEqual(full_ds['score'], 49)
+
+        # Wet vague animal first ingredient must cap at 64 (Tier B)
+        wet_vague = {
+            'pid': 'wet_vague',
+            'name': 'Comida Húmida Teste',
+            'brand': 'TestBrand',
+            'price': 1.0,
+            'unit_price_kg': 10.0,
+            'ingredients': 'Carnes e subprodutos animais (55%), substâncias minerais, taurina',
+            'nutrition_raw': 'Proteína bruta: 11.0%, Matéria gorda bruta: 5.0%, Humidade: 80.0%, Cinza bruta: 2.0%, Fibra bruta: 0.5%'
+        }
+        full_wv, _ = score_wet_product(wet_vague)
+        self.assertLessEqual(full_wv['score'], 64)
 
     def test_hydrolysate_sub_percentages_and_palatant_digests_never_treated_as_meat_or_organs(self):
         """Enzymatic palatant digests and hydrolysate fractions must not trigger meat % or organs."""

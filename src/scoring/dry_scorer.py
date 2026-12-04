@@ -1,6 +1,60 @@
 import re
 from .evidence import normalize_nutrients, validate_composition, check_scoring_readiness, extract_first_ingredient, extract_total_meat_percentage, check_has_organs, FieldStatus
 
+ANIMAL_SPECIES_MAP = {
+    'chicken': [r'\bfrango\b', r'\bgalinha\b'],
+    'turkey': [r'\bperu\b'],
+    'duck': [r'\bpato\b'],
+    'beef': [r'\bvaca\b', r'\bbovino\b', r'\bvitela\b'],
+    'lamb': [r'\bborrego\b', r'\bcordeiro\b', r'\bovino\b'],
+    'pork': [r'\bporco\b', r'\bsu[íi]no\b', r'\bjavali\b'],
+    'rabbit': [r'\bcoelho\b'],
+    'venison': [r'\bveado\b', r'\bcervo\b'],
+    'salmon': [r'\bsalm[ãa]o\b'],
+    'herring': [r'\barenque\b'],
+    'mackerel': [r'\bcavala\b', r'\bsarda\b'],
+    'sardine': [r'\bsardinha\b'],
+    'tuna': [r'\batum\b'],
+    'trout': [r'\btruta\b'],
+    'cod_whitefish': [r'\bbacalhau\b', r'\bpescada\b', r'\bpeixe branco\b', r'\bescamudo\b'],
+    'egg': [r'\bovos?\b'],
+}
+
+def assess_formula_complexity(ingr_clean_text):
+    """Assess dry formula complexity by composition ingredient count and distinct animal protein species."""
+    if not ingr_clean_text:
+        return 0, 0, 0, False
+
+    comp_only = re.split(
+        r'\b(?:Aditivos(?:\s+nutricionais|\s+tecnol[óo]gicos)?|Energia\s+por\s+kg|Constituintes\s+anal[íi]ticos)\b',
+        ingr_clean_text,
+        maxsplit=1,
+        flags=re.I
+    )[0]
+    parts = [x.strip() for x in re.split(r',(?![^()]*\))', comp_only) if x.strip()]
+    comp_count = len(parts)
+
+    # Exclude pure extracted oils/fats so a clean monoprotein + 1% salmon oil isn't penalized as multi-species
+    protein_text = re.sub(r'\b(?:[óo]leo|gordura|banha)\s+de\s+[a-záàâãéêíóôõúç]+', '', comp_only.lower(), flags=re.I)
+    species_count = sum(
+        1 for patterns in ANIMAL_SPECIES_MAP.values()
+        if any(re.search(pat, protein_text, re.I) for pat in patterns)
+    )
+
+    is_extreme = (species_count >= 5) or (comp_count >= 35)
+    penalty = 0
+    if species_count >= 5:
+        penalty += 4
+    elif species_count == 4:
+        penalty += 2
+
+    if comp_count >= 35:
+        penalty += 3
+    elif comp_count >= 25:
+        penalty += 2
+
+    return comp_count, species_count, penalty, is_extreme
+
 def parse_dry_nutrition(nutri_text):
     return normalize_nutrients(nutri_text, category='dry')
 
@@ -63,10 +117,15 @@ def score_dry_product(p):
     has_sugar = None
     has_artificial_preservatives = None
     is_fractionated = None
+    comp_count = 0
+    species_count = 0
+    complexity_penalty = 0
+    is_extreme_complexity = False
 
     if has_valid_composition:
         ingr_clean_text = comp_eval['text']
         ingr_lower = ingr_clean_text.lower()
+        comp_count, species_count, complexity_penalty, is_extreme_complexity = assess_formula_complexity(ingr_clean_text)
 
         # First ingredient check
         first_ingr = extract_first_ingredient(ingr_clean_text)
@@ -324,47 +383,43 @@ def score_dry_product(p):
 
         score = max(10, min(95, score))
 
-        # Hard Biological Ceilings for Obligate Carnivores:
-        # 1. Tier S Ceiling (Cap at 79 / Tier A):
-        # Strict biological requirements for Tier S (80+):
-        # - Truly Grain-Free
-        # - Crude Protein >= 38.0% (or >= 36.0% for sterilised)
-        # - Carbs (NFE) <= 30.0% (or <= 35.0% for sterilised)
-        # - Non-fractionated (no split pea/potato starches/proteins)
-        # - Not a private label supermarket brand without verified formulation
-        private_labels = {'continente', 'continente pet', 'continente pet care', 'continente pet premium', 'continente pet basic', 'pingo doce', 'auchan', 'mercadona', 'compy'}
+        # Apply complexity penalty post-cap so hyper-complex formulas drop visibly below ultra-clean 95s
+        if complexity_penalty > 0:
+            score = max(10, score - complexity_penalty)
 
-        min_tier_s_prot = 36.0 if is_sterilised else 38.0
-        max_tier_s_carbs = 35.0 if is_sterilised else 30.0
+        # Hard Biological Ceilings for Obligate Carnivores:
+        # 1. Tier S Gate (Cap at 79 / Tier A):
+        # - Truly Grain-Free & Non-Fractionated
+        # - Non-extreme formula complexity (< 5 animal species and < 35 composition ingredients)
+        # - Crude Protein >= 37.0% (data-backed 75th percentile)
+        # - Carbs (NFE) <= 28.0% (or <= 30.0% for sterilised)
+        min_tier_s_prot = 37.0
+        max_tier_s_carbs = 30.0 if is_sterilised else 28.0
 
         if score >= 80:
-            if not is_grain_free:
-                score = 79
-            elif is_fractionated:
+            if not is_grain_free or is_fractionated or is_extreme_complexity:
                 score = 79
             elif prot is not None and prot < min_tier_s_prot:
                 score = 79
             elif carbs is not None and carbs > max_tier_s_carbs:
                 score = 79
-            elif any(pl in name_lower or pl in brand.lower() for pl in private_labels):
-                score = 79
 
-        # 2. Tier A Biological Ceilings (Cap at 64 / Tier B):
-        # - Private label supermarket brands that rely on starch fractionation, have low meat (<50%), or protein < 35%
-        # - Any formula with crude protein < 33.0% (cannot qualify as "Alto Teor Carne")
-        # - Any formula with excessive carbohydrates (> 36.0%)
+        # 2. Tier A Gate (Cap at 64 / Tier B):
+        # - Crude Protein >= 32.0% (25th percentile)
+        # - Carbs (NFE) <= 35.0% (75th percentile)
+        # - No plant-first ingredient or artificial preservatives (BHA/BHT)
         if score >= 65:
-            is_private_label = any(pl in name_lower or pl in brand.lower() for pl in private_labels)
-            if is_private_label and (is_fractionated or (meat_pct is not None and meat_pct < 50) or (prot is not None and prot < 35.0)):
+            if first_is_plant or has_artificial_preservatives:
                 score = 64
-            elif prot is not None and prot < 33.0:
+            elif prot is not None and prot < 32.0:
                 score = 64
-            elif carbs is not None and carbs > 36.0:
+            elif carbs is not None and carbs > 35.0:
                 score = 64
 
-        # 3. Cheap grains & corn gluten ceiling (Cap at 54 / Tier C):
-        if (has_cheap_grains or has_corn_gluten) and score >= 55:
-            score = 54
+        # 3. Tier B Gate (Cap at 49 / Tier C):
+        # - Cheap grains, corn gluten, added sugar, or artificial colorants cannot reach Tier B
+        if (has_cheap_grains or has_corn_gluten or has_sugar or has_colorants) and score >= 50:
+            score = 49
 
         if score >= 80:
             tier = 'Tier S (Ultra-Premium)'
@@ -399,6 +454,9 @@ def score_dry_product(p):
     p['has_taurine'] = has_taurine
     p['has_marine_omega'] = has_marine_omega
     p['has_organs'] = has_organs
+    p['composition_ingredient_count'] = comp_count
+    p['animal_species_count'] = species_count
+    p['is_extreme_complexity'] = is_extreme_complexity
     p['value_ratio'] = val_ratio
     p['carb_band'] = cb
     p['protein'] = nutri.get('protein', {}).get('value')

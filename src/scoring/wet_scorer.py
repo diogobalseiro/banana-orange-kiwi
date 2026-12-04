@@ -257,13 +257,13 @@ def score_wet_product(p):
         if has_grains and score >= 80:
             score = 79
 
-        # Formulas based on vague slaughterhouse byproducts cannot exceed Tier B (ceiling of 69)
-        if first_is_vague_animal and score >= 70:
-            score = 69
+        # Formulas based on vague slaughterhouse byproducts cannot exceed Tier B (ceiling of 64)
+        if first_is_vague_animal and score >= 65:
+            score = 64
 
-        # Products relying on 4% EU marketing token trick cannot exceed Tier C (ceiling of 59)
-        if is_token_4pct and score >= 60:
-            score = 59
+        # Products relying on 4% EU marketing token trick cannot exceed Tier C (ceiling of 49)
+        if is_token_4pct and score >= 50:
+            score = 49
 
         if score >= 80:
             tier = 'Tier S (Ultra-Premium)'
