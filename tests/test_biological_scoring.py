@@ -49,7 +49,7 @@ class TestFactualGrainFreeScoring(unittest.TestCase):
             'price': 30.0,
             'unit_price_kg': 12.0,
             'ingredients': 'Frango fresco (50%), peru desidratado (25%), fígado de frango (5%), ervilhas (8%), gordura de aves, óleo de salmão',
-            'nutrition_raw': 'Proteína: 42.0% Gordura: 18.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0% Taurina: 2000 mg/kg'
+            'nutrition_raw': 'Proteína: 42.0% Gordura: 14.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0% Taurina: 2000 mg/kg'
         }
         full, mini = score_dry_product(p)
         self.assertTrue(full['is_grain_free'])
@@ -502,7 +502,7 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
             'price': 20.0,
             'unit_price_kg': 10.0,
             'ingredients': 'Frango fresco (40%), peru desidratado (15%), pato (10%), arenque (5%), batata doce, taurina',
-            'nutrition_raw': 'Proteína: 42.0% Gordura: 18.0% Humidade: 8.0% Fibra: 2.5% Cinza: 7.5%'
+            'nutrition_raw': 'Proteína: 42.0% Gordura: 14.0% Humidade: 8.0% Fibra: 2.5% Cinza: 7.5%'
         }
         full_4sp, _ = score_dry_product(four_sp_p)
         self.assertFalse(full_4sp['is_extreme_complexity'])
@@ -528,6 +528,12 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         self.assertIn('Tier S', full_lf['tier'])
         self.assertTrue(mini_lf['simp'])
         self.assertTrue(len(mini_lf['sb']) >= 5)
+
+        # Dry food with fat > 15% must be gated out of Tier S (<= 79)
+        p_high_fat = dict(p_low_fat, pid='yuki_high_fat', nutrition_raw='Proteína: 40.0% Gordura: 16.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.5%')
+        full_hf, _ = score_dry_product(p_high_fat)
+        self.assertLessEqual(full_hf['score'], 79)
+        self.assertEqual(full_hf['tier'], 'Tier A (Excelente / Alto Teor Carne)')
 
     def test_updated_tier_gates(self):
         """Verify aligned Tier B (<=64) and Tier C (<=49) ceilings for dry and wet scorers."""

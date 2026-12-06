@@ -98,7 +98,7 @@ class TestScoringContractsAndClamping(unittest.TestCase):
             'price': 40.0,
             'unit_price_kg': 20.0,
             'ingredients': 'Frango fresco (65%), fígado de frango (5%), coração de frango (5%), óleo de salmão (3%), arando, dl-metionina',
-            'nutrition_raw': 'Proteína: 45.0% Gordura: 19.0% Humidade: 8.0% Fibra: 1.5% Cinza: 6.5% Cálcio: 1.2% Fósforo: 1.0% Magnésio: 0.08% Taurina: 2500 mg/kg EPA: 0.3% DHA: 0.3%'
+            'nutrition_raw': 'Proteína: 45.0% Gordura: 14.0% Humidade: 8.0% Fibra: 1.5% Cinza: 6.5% Cálcio: 1.2% Fósforo: 1.0% Magnésio: 0.08% Taurina: 2500 mg/kg EPA: 0.3% DHA: 0.3%'
         }
         full_s, mini_s = score_dry_product(super_food)
         self.assertEqual(full_s['score'], 95)
@@ -206,7 +206,7 @@ class TestPostAuditRefinements(unittest.TestCase):
             'price': 30.0,
             'unit_price_kg': 15.0,
             'ingredients': 'Frango fresco (55%), ervilhas, gordura de aves, tomilho (0.1%), alecrim (0.1%)',
-            'nutrition_raw': 'Proteína: 38.0% Gordura: 18.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0%'
+            'nutrition_raw': 'Proteína: 38.0% Gordura: 14.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0%'
         }
         full, mini = score_dry_product(p)
         self.assertTrue(full['is_grain_free'])

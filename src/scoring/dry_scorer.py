@@ -427,6 +427,8 @@ def score_dry_product(p):
                 gate_reason = f'Complexidade extrema ({comp_count} ingr., {species_count} esp.)'
             elif prot is not None and prot < 36.0:
                 gate_reason = f'Proteína < 36% ({prot}%)'
+            elif fat is not None and fat > 15.0:
+                gate_reason = f'Gordura > 15% ({fat}%)'
             elif carbs is not None and carbs > 32.0:
                 gate_reason = f'Hidratos > 32% ({carbs}%)'
             if gate_reason:

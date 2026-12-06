@@ -408,8 +408,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (31.5%)",
@@ -422,6 +422,10 @@
       [
         "Cinza mineral equilibrada (8.5%)",
         2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -8
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-junior-happyone-mediterraneum-7926565.html",
@@ -518,857 +522,6 @@
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-sensitive-indoor-natural-greatness-7631350.html",
     "r": "Continente",
     "fid": "natural_greatness_sensitive_indoor_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7630690",
-    "n": "Ração para Gato Adulto Realm Diet Natural Greatness",
-    "b": "Natural Greatness",
-    "p": 37.89,
-    "pkg": 7.58,
-    "fi": "Carne fresca de coelho (25%)",
-    "fresh": true,
-    "meat_pct": 61,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 94,
-    "vr": 12.4,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 37.0,
-    "fat": 18.0,
-    "fib": 2.5,
-    "ash": 7.0,
-    "carb": 27.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (61%)",
-        6
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        7
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -5
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
-      ],
-      [
-        "Complexidade (8 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7630690.html",
-    "r": "Continente",
-    "fid": "natural_greatness_realm_diet_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7630689",
-    "n": "Ração para Gato Adulto Wild Instinct Natural Greatness",
-    "b": "Natural Greatness",
-    "p": 49.89,
-    "pkg": 8.32,
-    "fi": "Carne fresca de frango (40%)",
-    "fresh": true,
-    "meat_pct": 75,
-    "k": true,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 94,
-    "vr": 11.3,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 41.0,
-    "fat": 21.0,
-    "fib": 1.5,
-    "ash": 7.2,
-    "carb": 21.3,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Teor elevado de carne (75%)",
-        12
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (21.3%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.2%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -29
-      ],
-      [
-        "Complexidade (9 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689.html",
-    "r": "Continente",
-    "fid": "natural_greatness_wild_instinct_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7631352",
-    "n": "Ração para Gato Adulto Realm Diet Natural Greatness",
-    "b": "Natural Greatness",
-    "p": 14.89,
-    "pkg": 9.93,
-    "fi": "Carne fresca de coelho (25%)",
-    "fresh": true,
-    "meat_pct": 61,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 94,
-    "vr": 9.47,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 37.0,
-    "fat": 18.0,
-    "fib": 2.5,
-    "ash": 7.0,
-    "carb": 27.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (61%)",
-        6
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        7
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -5
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
-      ],
-      [
-        "Complexidade (8 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7631352.html",
-    "r": "Continente",
-    "fid": "natural_greatness_realm_diet_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7631351",
-    "n": "Ração para Gato Adulto Wild Instinct Natural Greatness",
-    "b": "Natural Greatness",
-    "p": 21.89,
-    "pkg": 10.95,
-    "fi": "Carne fresca de frango (40%)",
-    "fresh": true,
-    "meat_pct": 75,
-    "k": true,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 94,
-    "vr": 8.58,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 41.0,
-    "fat": 21.0,
-    "fib": 1.5,
-    "ash": 7.2,
-    "carb": 21.3,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Teor elevado de carne (75%)",
-        12
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (21.3%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.2%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -29
-      ],
-      [
-        "Complexidade (9 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7631351.html",
-    "r": "Continente",
-    "fid": "natural_greatness_wild_instinct_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7830232",
-    "n": "Ração para Gato Quinta Harper&Bone",
-    "b": "Harper&Bone",
-    "p": 10.5,
-    "pkg": 7.0,
-    "fi": "Frango fresco desossado (25%)",
-    "fresh": true,
-    "meat_pct": 52,
-    "k": true,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 92,
-    "vr": 13.14,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 38.0,
-    "fat": 16.0,
-    "fib": 2.5,
-    "ash": 8.0,
-    "carb": 27.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 7,
-    "sp_cnt": 4,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (52%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -2
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (16.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -10
-      ],
-      [
-        "Complexidade (7 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830232.html",
-    "r": "Continente",
-    "fid": "harper_bone_quinta_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7830231",
-    "n": "Ração para Gato Quinta Harper&Bone",
-    "b": "Harper&Bone",
-    "p": 6.62,
-    "pkg": 8.28,
-    "fi": "Frango fresco desossado (25%)",
-    "fresh": true,
-    "meat_pct": 52,
-    "k": true,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 92,
-    "vr": 11.11,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 38.0,
-    "fat": 16.0,
-    "fib": 2.5,
-    "ash": 8.0,
-    "carb": 27.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 7,
-    "sp_cnt": 4,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (52%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -2
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (16.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -10
-      ],
-      [
-        "Complexidade (7 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830231.html",
-    "r": "Continente",
-    "fid": "harper_bone_quinta_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "6225884",
-    "n": "Ração para Gato Adulto Six Fish Orijen",
-    "b": "Orijen",
-    "p": 73.29,
-    "pkg": 13.57,
-    "fi": "Sardinha inteira fresca (18%)",
-    "fresh": true,
-    "meat_pct": 49,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 92,
-    "vr": 6.78,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 40.0,
-    "fat": 20.0,
-    "fib": 3.0,
-    "ash": 9.0,
-    "carb": 20.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 4,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (49%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (20.0%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.15)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ],
-      [
-        "Complexidade (8 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225884.html",
-    "r": "Continente",
-    "fid": "orijen_six_fish_cat_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "6225876",
-    "n": "Ração para Gato Adulto Six Fish Orijen",
-    "b": "Orijen",
-    "p": 37.74,
-    "pkg": 20.97,
-    "fi": "Sardinha inteira fresca (18%)",
-    "fresh": true,
-    "meat_pct": 49,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 92,
-    "vr": 4.39,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 40.0,
-    "fat": 20.0,
-    "fib": 3.0,
-    "ash": 9.0,
-    "carb": 20.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 4,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (49%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (20.0%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.15)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ],
-      [
-        "Complexidade (8 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225876.html",
-    "r": "Continente",
-    "fid": "orijen_six_fish_cat_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "6225878",
-    "n": "Ração para Gato Adulto Regional Red Orijen",
-    "b": "Orijen",
-    "p": 42.76,
-    "pkg": 23.76,
-    "fi": "Vaca fresca (11%)",
-    "fresh": true,
-    "meat_pct": 50,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 92,
-    "vr": 3.87,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 40.0,
-    "fat": 20.0,
-    "fib": 3.0,
-    "ash": 9.5,
-    "carb": 19.5,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 4,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (50%)",
-        6
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (19.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.5)",
-        4
-      ],
-      [
-        "Fósforo elevado (1.4%)",
-        -8
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -9
-      ],
-      [
-        "Complexidade (9 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-regional-red-orijen-6225878.html",
-    "r": "Continente",
-    "fid": "orijen_regional_red_cat_dry",
     "rec": true,
     "conf": false
   },
@@ -1656,93 +809,6 @@
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-bolas-de-pelo-salmao-continente-pet-care-8607741.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8607605",
-    "n": "Ração para Gato Júnior Salmão Continente Pet Premium",
-    "b": "Continente Pet Premium",
-    "p": 3.29,
-    "pkg": 4.11,
-    "fi": "Carnes e derivados de animais (frango desidratado no mínimo 20%)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier A (Excelente / Alto Teor Carne)",
-    "s": 79,
-    "vr": 19.22,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 36.0,
-    "fat": 17.0,
-    "fib": 2.5,
-    "ash": 8.5,
-    "carb": 26.0,
-    "cb": "25-35% (Elevado)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (17.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (26.0%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
     "r": "Continente",
     "fid": null,
     "rec": false,
@@ -2232,6 +1298,204 @@
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-sardinha-grain-free-happyone-mediterraneum-7739997.html",
     "r": "Continente",
     "fid": "happyone_mediterraneum_cat_sterilised_sardinha_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7830232",
+    "n": "Ração para Gato Quinta Harper&Bone",
+    "b": "Harper&Bone",
+    "p": 10.5,
+    "pkg": 7.0,
+    "fi": "Frango fresco desossado (25%)",
+    "fresh": true,
+    "meat_pct": 52,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 11.29,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 38.0,
+    "fat": 16.0,
+    "fib": 2.5,
+    "ash": 8.0,
+    "carb": 27.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 7,
+    "sp_cnt": 4,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (52%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -2
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (7 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830232.html",
+    "r": "Continente",
+    "fid": "harper_bone_quinta_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7630690",
+    "n": "Ração para Gato Adulto Realm Diet Natural Greatness",
+    "b": "Natural Greatness",
+    "p": 37.89,
+    "pkg": 7.58,
+    "fi": "Carne fresca de coelho (25%)",
+    "fresh": true,
+    "meat_pct": 61,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 10.42,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 37.0,
+    "fat": 18.0,
+    "fib": 2.5,
+    "ash": 7.0,
+    "carb": 27.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (61%)",
+        6
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (8 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (18.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7630690.html",
+    "r": "Continente",
+    "fid": "natural_greatness_realm_diet_dry",
     "rec": true,
     "conf": false
   },
@@ -2890,6 +2154,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -3099,6 +2367,204 @@
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-frango-smaak-8375245.html",
     "r": "Continente",
     "fid": "smaak_adult_esterilizado_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7830231",
+    "n": "Ração para Gato Quinta Harper&Bone",
+    "b": "Harper&Bone",
+    "p": 6.62,
+    "pkg": 8.28,
+    "fi": "Frango fresco desossado (25%)",
+    "fresh": true,
+    "meat_pct": 52,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 9.54,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 38.0,
+    "fat": 16.0,
+    "fib": 2.5,
+    "ash": 8.0,
+    "carb": 27.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 7,
+    "sp_cnt": 4,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (52%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -2
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (7 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830231.html",
+    "r": "Continente",
+    "fid": "harper_bone_quinta_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7630689",
+    "n": "Ração para Gato Adulto Wild Instinct Natural Greatness",
+    "b": "Natural Greatness",
+    "p": 49.89,
+    "pkg": 8.32,
+    "fi": "Carne fresca de frango (40%)",
+    "fresh": true,
+    "meat_pct": 75,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 9.5,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 41.0,
+    "fat": 21.0,
+    "fib": 1.5,
+    "ash": 7.2,
+    "carb": 21.3,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Teor elevado de carne (75%)",
+        12
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (21.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (21.3%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.2%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -23
+      ],
+      [
+        "Complexidade (9 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (21.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689.html",
+    "r": "Continente",
+    "fid": "natural_greatness_wild_instinct_dry",
     "rec": true,
     "conf": false
   },
@@ -3381,16 +2847,16 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.3%)",
         12
       ],
       [
         "Cinza mineral equilibrada (8.0%)",
         2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -5
       ],
       [
         "Complexidade (20 ingr., 2 esp.)",
@@ -3472,16 +2938,16 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.3%)",
         12
       ],
       [
         "Cinza mineral equilibrada (8.0%)",
         2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -5
       ],
       [
         "Complexidade (20 ingr., 2 esp.)",
@@ -3496,6 +2962,105 @@
     "r": "Continente",
     "fid": null,
     "rec": false,
+    "conf": false
+  },
+  {
+    "id": "7631352",
+    "n": "Ração para Gato Adulto Realm Diet Natural Greatness",
+    "b": "Natural Greatness",
+    "p": 14.89,
+    "pkg": 9.93,
+    "fi": "Carne fresca de coelho (25%)",
+    "fresh": true,
+    "meat_pct": 61,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 7.96,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 37.0,
+    "fat": 18.0,
+    "fib": 2.5,
+    "ash": 7.0,
+    "carb": 27.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (61%)",
+        6
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (8 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (18.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7631352.html",
+    "r": "Continente",
+    "fid": "natural_greatness_realm_diet_dry",
+    "rec": true,
     "conf": false
   },
   {
@@ -3804,6 +3369,105 @@
     "conf": false
   },
   {
+    "id": "7631351",
+    "n": "Ração para Gato Adulto Wild Instinct Natural Greatness",
+    "b": "Natural Greatness",
+    "p": 21.89,
+    "pkg": 10.95,
+    "fi": "Carne fresca de frango (40%)",
+    "fresh": true,
+    "meat_pct": 75,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 7.21,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 41.0,
+    "fat": 21.0,
+    "fib": 1.5,
+    "ash": 7.2,
+    "carb": 21.3,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Teor elevado de carne (75%)",
+        12
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (21.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (21.3%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.2%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -23
+      ],
+      [
+        "Complexidade (9 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (21.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7631351.html",
+    "r": "Continente",
+    "fid": "natural_greatness_wild_instinct_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "7306909",
     "n": "Ração para Gato Júnior First Feast Acana",
     "b": "Acana",
@@ -3876,8 +3540,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -3894,10 +3558,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -4731,6 +4391,101 @@
     "conf": false
   },
   {
+    "id": "6225884",
+    "n": "Ração para Gato Adulto Six Fish Orijen",
+    "b": "Orijen",
+    "p": 73.29,
+    "pkg": 13.57,
+    "fi": "Sardinha inteira fresca (18%)",
+    "fresh": true,
+    "meat_pct": 49,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 5.82,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 40.0,
+    "fat": 20.0,
+    "fib": 3.0,
+    "ash": 9.0,
+    "carb": 20.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 4,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (49%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (20.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.15)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Complexidade (8 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (20.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225884.html",
+    "r": "Continente",
+    "fid": "orijen_six_fish_cat_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "477272",
     "n": "Ração para Gato Júnior First Feast Acana",
     "b": "Desconhecida",
@@ -4803,8 +4558,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -4821,10 +4576,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -4914,8 +4665,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -4932,10 +4683,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -5992,6 +5739,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (20.0%)",
         12
       ],
@@ -6005,7 +5756,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -20
       ],
       [
         "Complexidade (8 ingr., 6 esp.)",
@@ -6324,6 +6075,101 @@
     "conf": false
   },
   {
+    "id": "6225876",
+    "n": "Ração para Gato Adulto Six Fish Orijen",
+    "b": "Orijen",
+    "p": 37.74,
+    "pkg": 20.97,
+    "fi": "Sardinha inteira fresca (18%)",
+    "fresh": true,
+    "meat_pct": 49,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 3.77,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 40.0,
+    "fat": 20.0,
+    "fib": 3.0,
+    "ash": 9.0,
+    "carb": 20.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 4,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (49%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (20.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.15)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Complexidade (8 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (20.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225876.html",
+    "r": "Continente",
+    "fid": "orijen_six_fish_cat_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "7646588",
     "n": "Ração para Gato Júnior Orijen",
     "b": "Orijen",
@@ -6392,6 +6238,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (20.0%)",
         12
       ],
@@ -6405,7 +6255,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -20
       ],
       [
         "Complexidade (8 ingr., 6 esp.)",
@@ -6522,6 +6372,109 @@
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-original-orijen-6225527.html",
     "r": "Continente",
     "fid": "orijen_original_cat_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "6225878",
+    "n": "Ração para Gato Adulto Regional Red Orijen",
+    "b": "Orijen",
+    "p": 42.76,
+    "pkg": 23.76,
+    "fi": "Vaca fresca (11%)",
+    "fresh": true,
+    "meat_pct": 50,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 3.32,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": true,
+    "prot": 40.0,
+    "fat": 20.0,
+    "fib": 3.0,
+    "ash": 9.5,
+    "carb": 19.5,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 4,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (50%)",
+        6
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (19.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.5)",
+        4
+      ],
+      [
+        "Fósforo elevado (1.4%)",
+        -8
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -9
+      ],
+      [
+        "Complexidade (9 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (20.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-regional-red-orijen-6225878.html",
+    "r": "Continente",
+    "fid": "orijen_regional_red_cat_dry",
     "rec": true,
     "conf": false
   },
@@ -6995,6 +6948,89 @@
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-esterilizado-oceano-harper-bone-7830233.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "8607605",
+    "n": "Ração para Gato Júnior Salmão Continente Pet Premium",
+    "b": "Continente Pet Premium",
+    "p": 3.29,
+    "pkg": 4.11,
+    "fi": "Carnes e derivados de animais (frango desidratado no mínimo 20%)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 72,
+    "vr": 17.52,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 36.0,
+    "fat": 17.0,
+    "fib": 2.5,
+    "ash": 8.5,
+    "carb": 26.0,
+    "cb": "25-35% (Elevado)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (17.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (26.0%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
     "r": "Continente",
     "fid": null,
     "rec": false,
@@ -7536,8 +7572,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -7627,8 +7663,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -7718,8 +7754,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -8133,8 +8169,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -8560,8 +8596,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -8643,8 +8679,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -9303,8 +9339,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -9313,10 +9349,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -9779,6 +9811,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -10552,8 +10588,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (31.2%)",
@@ -10637,6 +10673,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -11477,6 +11517,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.5%)",
         12
       ],
@@ -11560,6 +11604,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -11641,6 +11689,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -13027,8 +13079,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -13037,10 +13089,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -13114,8 +13162,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -13124,10 +13172,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -16514,8 +16558,8 @@
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 42,
-    "vr": 6.35,
+    "s": 43,
+    "vr": 6.51,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16559,8 +16603,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -16589,8 +16633,8 @@
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 42,
-    "vr": 5.75,
+    "s": 43,
+    "vr": 5.89,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16630,8 +16674,8 @@
         -10
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -16660,8 +16704,8 @@
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 42,
-    "vr": 5.75,
+    "s": 43,
+    "vr": 5.89,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16701,8 +16745,8 @@
         -10
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -16776,8 +16820,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -16855,8 +16899,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -16934,8 +16978,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -17013,8 +17057,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -17092,8 +17136,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -17171,8 +17215,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -17727,6 +17771,231 @@
     "conf": false
   },
   {
+    "id": "2601696",
+    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 6.28,
+    "pkg": 4.19,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 31,
+    "vr": 7.4,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 2.0,
+    "ash": 8.0,
+    "carb": 35.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "468816",
+    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 2.49,
+    "pkg": 6.23,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 31,
+    "vr": 4.98,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 2.0,
+    "ash": 8.0,
+    "carb": 35.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "2230936",
+    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 2.49,
+    "pkg": 6.23,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 31,
+    "vr": 4.98,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 2.0,
+    "ash": 8.0,
+    "carb": 35.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "8971292",
     "n": "Ração para Gato Adulto Mix Carnes Continente Pet",
     "b": "Continente Pet",
@@ -18199,231 +18468,6 @@
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-dual-7754945.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "2601696",
-    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 6.28,
-    "pkg": 4.19,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 19,
-    "vr": 4.53,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 2.0,
-    "ash": 8.0,
-    "carb": 35.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "468816",
-    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 2.49,
-    "pkg": 6.23,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 19,
-    "vr": 3.05,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 2.0,
-    "ash": 8.0,
-    "carb": 35.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "2230936",
-    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 2.49,
-    "pkg": 6.23,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 19,
-    "vr": 3.05,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 2.0,
-    "ash": 8.0,
-    "carb": 35.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
     "r": "Continente",
     "fid": null,
     "rec": false,

@@ -80,7 +80,7 @@
     "value_ratio": 13.32,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.801901+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.713798+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -232,7 +232,7 @@
     "value_ratio": 12.98,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.802163+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.714088+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -310,328 +310,6 @@
     ],
     "fiber": 4.5,
     "ash": 7.5
-  },
-  {
-    "pid": "8872249",
-    "name": "Ração para Gato Adulto Mini Carne Vermelha Wilder Purenatural",
-    "brand": "Purenatural",
-    "price": 24.64,
-    "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-mini-carne-vermelha-wilder-purenatural-8872249",
-    "retailer": "ZU",
-    "body_html": "<p>Alimento completo delicioso, natural e sem cereais, cheio de sabor, com 54% de porco fresco e rena, vegetais e frutos nórdicos. Produzido com ingredientes reais e puros, sem adição de aromas, corantes ou conservantes artificiais. Purenatural Wilder satisfaz as necessidades nutricionais do seu cão de forma saudável e saborosa.</p>",
-    "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-adulto-mini-carne-vermelha-wilder-purenatural-8872249 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
-    "is_reconciled": true,
-    "formulation_id": "purenatural_wilder_carne_vermelha_dry",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
-    "raw_nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 36.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 16.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 95,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de javali (20%)",
-    "is_grain_free": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": null,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.802317+00:00",
-    "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
-    "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "8872249",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "purenatural_wilder_carne_vermelha_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 36.0,
-    "fat": 16.0,
-    "carbs": 29.5,
-    "meat_pct": 53,
-    "has_grains": false,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 9,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (53%)",
-        6
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura moderada (16.0%)",
-        1
-      ],
-      [
-        "Hidratos equilibrados (29.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 8.0
-  },
-  {
-    "pid": "8872248",
-    "name": "Ração para Gato Adulto Carne Vermelha Wilder Purenatural",
-    "brand": "Purenatural",
-    "price": 39.09,
-    "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248",
-    "retailer": "ZU",
-    "body_html": "<p>Alimento completo delicioso, natural e sem cereais, cheio de sabor, à base de porco, borrego e rena. Contribui para a saúde do coração, do pelo, da digestão e do trato urinário, sendo adequado para gatos adultos de todas as raças.</p>",
-    "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
-    "is_reconciled": true,
-    "formulation_id": "purenatural_wilder_carne_vermelha_dry",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
-    "raw_nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 36.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 16.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 95,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de javali (20%)",
-    "is_grain_free": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": null,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.802474+00:00",
-    "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
-    "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "8872248",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "purenatural_wilder_carne_vermelha_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 36.0,
-    "fat": 16.0,
-    "carbs": 29.5,
-    "meat_pct": 53,
-    "has_grains": false,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 9,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (53%)",
-        6
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura moderada (16.0%)",
-        1
-      ],
-      [
-        "Hidratos equilibrados (29.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 8.0
   },
   {
     "pid": "8031173",
@@ -714,7 +392,7 @@
     "value_ratio": 16.07,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.802617+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.714594+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -792,170 +470,6 @@
     ],
     "fiber": 3.5,
     "ash": 7.5
-  },
-  {
-    "pid": "7630689",
-    "name": "Ração para Gato Adulto Wild Instinct Natural Greatness",
-    "brand": "Natural Greatness",
-    "price": 49.89,
-    "unit_price_kg": 8.32,
-    "pack_size": "emb. 6 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689",
-    "retailer": "ZU",
-    "ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
-    "nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
-    "description": "Caraterísticas\nDescrição:\nCom uma percentagem muito elevada de carne e baixa em hidratos de carbono, proporcionam um elevado nível de proteínas adequado para gatinhos, gatas gestantes e gatos adultos.",
-    "is_reconciled": true,
-    "formulation_id": "natural_greatness_wild_instinct_dry",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
-    "raw_nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 41.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 21.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.2,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.4,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.1,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.27
-    },
-    "score": 94,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de frango (40%)",
-    "is_grain_free": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 11.3,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.802792+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "7630689",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "natural_greatness_wild_instinct_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 41.0,
-    "fat": 21.0,
-    "carbs": 21.3,
-    "meat_pct": 75,
-    "has_grains": false,
-    "has_sugar": false,
-    "has_organs": true,
-    "composition_ingredient_count": 9,
-    "animal_species_count": 3,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Teor elevado de carne (75%)",
-        12
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (21.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (21.3%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.2%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -23
-      ],
-      [
-        "Complexidade (9 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 7.2
   },
   {
     "pid": "8031180",
@@ -1200,7 +714,7 @@
     "value_ratio": 10.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.803161+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.715176+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1442,156 +956,6 @@
     "ash": 7.5
   },
   {
-    "pid": "7723265",
-    "name": "Ração para Gato Adulto Borrego Purina Pro Plan",
-    "brand": "Purina Pro Plan",
-    "price": 25.41,
-    "unit_price_kg": 8.47,
-    "pack_size": "emb. 3 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-borrego-purina-pro-plan-7723265",
-    "retailer": "ZU",
-    "ingredients": "Composição: Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g.",
-    "nutrition_raw": "Proteína: 55.0%; Gordura: 19.0%; Fibra: 1.0%; Cinza: 8.5%",
-    "description": "",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g.",
-    "raw_nutrition_raw": "Proteína: 55.0%; Gordura: 19.0%; Fibra: 1.0%; Cinza: 8.5%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 55.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 19.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 80,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne e subprodutos animais (carne de porco e de aves)",
-    "is_grain_free": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "value_ratio": 9.45,
-    "carb_band": "<=15% (Baixo / Ideal) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.382812+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "7723265",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "zoo_pro_plan_purina_pro_plan_fortiflora_feline_probiotic_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 55.0,
-    "fat": 19.0,
-    "carbs": 8.5,
-    "meat_pct": null,
-    "has_grains": false,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 2,
-    "animal_species_count": 1,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -5
-      ],
-      [
-        "Fórmula simples e limpa (2 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (55.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (19.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (8.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ]
-    ],
-    "fiber": 1.0,
-    "ash": 8.5
-  },
-  {
     "pid": "8872237",
     "name": "Ração para Gato Esterilizado Grain Free Frango Purenatural",
     "brand": "Purenatural",
@@ -1672,7 +1036,7 @@
     "value_ratio": 16.92,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.803757+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.715752+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1836,7 +1200,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.803927+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.715913+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2131,7 +1495,7 @@
     "value_ratio": 11.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.804351+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.716321+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2434,7 +1798,7 @@
     "value_ratio": 10.33,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.804791+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.716789+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2590,7 +1954,7 @@
     "value_ratio": 10.26,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.804999+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.716980+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2660,6 +2024,328 @@
     ],
     "fiber": 3.5,
     "ash": 9.0
+  },
+  {
+    "pid": "7630689",
+    "name": "Ração para Gato Adulto Wild Instinct Natural Greatness",
+    "brand": "Natural Greatness",
+    "price": 49.89,
+    "unit_price_kg": 8.32,
+    "pack_size": "emb. 6 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689",
+    "retailer": "ZU",
+    "ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
+    "nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
+    "description": "Caraterísticas\nDescrição:\nCom uma percentagem muito elevada de carne e baixa em hidratos de carbono, proporcionam um elevado nível de proteínas adequado para gatinhos, gatas gestantes e gatos adultos.",
+    "is_reconciled": true,
+    "formulation_id": "natural_greatness_wild_instinct_dry",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
+    "raw_nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 41.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 21.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.2,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.4,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.1,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.27
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de frango (40%)",
+    "is_grain_free": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 9.5,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.714776+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7630689",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "natural_greatness_wild_instinct_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 41.0,
+    "fat": 21.0,
+    "carbs": 21.3,
+    "meat_pct": 75,
+    "has_grains": false,
+    "has_sugar": false,
+    "has_organs": true,
+    "composition_ingredient_count": 9,
+    "animal_species_count": 3,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Teor elevado de carne (75%)",
+        12
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (21.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (21.3%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.2%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -23
+      ],
+      [
+        "Complexidade (9 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (21.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 1.5,
+    "ash": 7.2
+  },
+  {
+    "pid": "7723265",
+    "name": "Ração para Gato Adulto Borrego Purina Pro Plan",
+    "brand": "Purina Pro Plan",
+    "price": 25.41,
+    "unit_price_kg": 8.47,
+    "pack_size": "emb. 3 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-borrego-purina-pro-plan-7723265",
+    "retailer": "ZU",
+    "ingredients": "Composição: Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g.",
+    "nutrition_raw": "Proteína: 55.0%; Gordura: 19.0%; Fibra: 1.0%; Cinza: 8.5%",
+    "description": "",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g.",
+    "raw_nutrition_raw": "Proteína: 55.0%; Gordura: 19.0%; Fibra: 1.0%; Cinza: 8.5%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 55.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 19.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne e subprodutos animais (carne de porco e de aves)",
+    "is_grain_free": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "value_ratio": 9.33,
+    "carb_band": "<=15% (Baixo / Ideal) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.382812+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7723265",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "zoo_pro_plan_purina_pro_plan_fortiflora_feline_probiotic_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 55.0,
+    "fat": 19.0,
+    "carbs": 8.5,
+    "meat_pct": null,
+    "has_grains": false,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 2,
+    "animal_species_count": 1,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -5
+      ],
+      [
+        "Fórmula simples e limpa (2 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (55.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (8.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (19.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 1.0,
+    "ash": 8.5
   },
   {
     "pid": "8642838",
@@ -2742,7 +2428,7 @@
     "value_ratio": 9.32,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.805169+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.717136+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2898,7 +2584,7 @@
     "value_ratio": 9.29,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.805316+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.717277+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3050,7 +2736,7 @@
     "value_ratio": 8.98,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.805471+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.717434+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3202,7 +2888,7 @@
     "value_ratio": 8.47,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.805635+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.717592+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3354,7 +3040,7 @@
     "value_ratio": 8.47,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.805800+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.717753+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4296,7 +3982,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.807158+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.719155+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4456,7 +4142,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.807513+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.719528+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4608,7 +4294,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.807882+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.719912+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4760,7 +4446,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.808048+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.720083+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5238,7 +4924,7 @@
     "value_ratio": 5.94,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.808668+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.720724+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5978,6 +5664,336 @@
     "ash": 9.0
   },
   {
+    "pid": "8872249",
+    "name": "Ração para Gato Adulto Mini Carne Vermelha Wilder Purenatural",
+    "brand": "Purenatural",
+    "price": 24.64,
+    "unit_price_kg": null,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-mini-carne-vermelha-wilder-purenatural-8872249",
+    "retailer": "ZU",
+    "body_html": "<p>Alimento completo delicioso, natural e sem cereais, cheio de sabor, com 54% de porco fresco e rena, vegetais e frutos nórdicos. Produzido com ingredientes reais e puros, sem adição de aromas, corantes ou conservantes artificiais. Purenatural Wilder satisfaz as necessidades nutricionais do seu cão de forma saudável e saborosa.</p>",
+    "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-adulto-mini-carne-vermelha-wilder-purenatural-8872249 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
+    "is_reconciled": true,
+    "formulation_id": "purenatural_wilder_carne_vermelha_dry",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
+    "raw_nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 36.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 16.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de javali (20%)",
+    "is_grain_free": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": null,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.714266+00:00",
+    "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
+    "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8872249",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "purenatural_wilder_carne_vermelha_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 36.0,
+    "fat": 16.0,
+    "carbs": 29.5,
+    "meat_pct": 53,
+    "has_grains": false,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 9,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (53%)",
+        6
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (29.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 8.0
+  },
+  {
+    "pid": "8872248",
+    "name": "Ração para Gato Adulto Carne Vermelha Wilder Purenatural",
+    "brand": "Purenatural",
+    "price": 39.09,
+    "unit_price_kg": null,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248",
+    "retailer": "ZU",
+    "body_html": "<p>Alimento completo delicioso, natural e sem cereais, cheio de sabor, à base de porco, borrego e rena. Contribui para a saúde do coração, do pelo, da digestão e do trato urinário, sendo adequado para gatos adultos de todas as raças.</p>",
+    "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
+    "is_reconciled": true,
+    "formulation_id": "purenatural_wilder_carne_vermelha_dry",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
+    "raw_nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 36.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 16.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de javali (20%)",
+    "is_grain_free": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": null,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.714442+00:00",
+    "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
+    "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8872248",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "purenatural_wilder_carne_vermelha_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 36.0,
+    "fat": 16.0,
+    "carbs": 29.5,
+    "meat_pct": 53,
+    "has_grains": false,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 9,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (53%)",
+        6
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (29.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 8.0
+  },
+  {
     "pid": "8375243",
     "name": "Ração para Gato Júnior Frango Smaak",
     "brand": "Smaak",
@@ -6065,7 +6081,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.809719+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.721810+00:00",
     "ingredients": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%), aveia, amido de batata, salmão fresco (3%), polpa de beterraba, fibra vegetal, linhaça em pó, minerais, vitaminas, algas marinhas, mananoligossacarídeos, frutoligossacarídeos, arando, extrato de Yucca Schidigera.",
     "nutrition_raw": "Constituintes analíticos: Proteína bruta 38%, Matéria Gorda Bruta 20,0%, Cinzas 7%, Fibra bruta 3,5%, Humidade 8%, Cálcio 1,7%, Fósforo 1,1%",
     "classification": "complete",
@@ -6640,7 +6656,7 @@
     "value_ratio": 12.38,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.812536+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.722647+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7085,7 +7101,7 @@
     "value_ratio": 7.13,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.810939+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.723234+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8385,7 +8401,7 @@
     "value_ratio": 11.09,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.813156+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.725315+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9706,7 +9722,7 @@
     "value_ratio": 8.03,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.815155+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.727346+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -10005,7 +10021,7 @@
     "value_ratio": 7.23,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.815568+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.727774+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -10331,7 +10347,7 @@
     "value_ratio": 5.88,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.815952+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.728165+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -11070,7 +11086,7 @@
     "value_ratio": 5.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.817145+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.729389+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -11226,7 +11242,7 @@
     "value_ratio": 5.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.817282+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.729524+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12416,7 +12432,7 @@
     "value_ratio": 4.36,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.819180+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.731528+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12572,7 +12588,7 @@
     "value_ratio": 4.36,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.819316+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.731671+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12724,7 +12740,7 @@
     "value_ratio": 4.32,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.819444+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.731806+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12880,7 +12896,7 @@
     "value_ratio": 4.32,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.819578+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.731948+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20096,7 +20112,7 @@
     "value_ratio": 6.41,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.831674+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.743792+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20665,7 +20681,7 @@
     "value_ratio": 14.11,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.832611+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.744814+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20813,7 +20829,7 @@
     "value_ratio": 13.94,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.832738+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.744961+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21111,7 +21127,7 @@
     "value_ratio": 9.77,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.833101+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.745349+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21398,7 +21414,7 @@
     "value_ratio": 12.1,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.833226+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.745717+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22831,7 +22847,7 @@
     "value_ratio": 6.05,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.834827+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.748159+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22979,7 +22995,7 @@
     "value_ratio": 6.05,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.835019+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.748377+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -23281,7 +23297,7 @@
     "value_ratio": 8.46,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.835476+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.748849+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24727,7 +24743,7 @@
     "value_ratio": 6.54,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.837976+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.751226+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35402,7 +35418,7 @@
     "carb_band": ">35% (Muito Alto) (Est.)",
     "has_material_conflict": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:40:03.855441+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:22.769783+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",

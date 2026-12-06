@@ -18,7 +18,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_adult_grain_free_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.086853+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.040663+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -172,7 +172,7 @@
     "raw_classification": "complete",
     "formulation_id": "harper_bone_sterilised_fresh_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.088570+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.041173+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -334,7 +334,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_sensitive_indoor_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.089115+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.041367+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -496,7 +496,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_adult_grain_free_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.089479+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.041510+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -654,7 +654,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_adult_grain_free_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.089833+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.041651+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -808,7 +808,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_sensitive_indoor_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.090173+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.041792+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -952,1496 +952,6 @@
     "ash": 7.5
   },
   {
-    "pid": "7630690",
-    "name": "Ração para Gato Adulto Realm Diet Natural Greatness",
-    "brand": "Natural Greatness",
-    "price": 37.89,
-    "unit_price_str": "7,58€/kg",
-    "unit_price_kg": 7.58,
-    "unit_price_l": null,
-    "pack_size": "emb. 5 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7630690.html",
-    "retailer": "Continente",
-    "ingredients": "Carne fresca de coelho (25%), carne desidratada de pato e peru (24%), ervilhas, batata, gordura de pato (7%), carne fresca de pato (5%), fígado de coelho (3%), óleo de salmão.",
-    "nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
-    "description": "Realm Diet é um excelente alimento hipoalergénico formulado para gatos de todas as raças e idades. É elaborado com carne de frango fresca e desidratada, uma carne com baixo teor de gordura e alto valor nutricional, ideal para uma alimentação saudável e natural. Esta receita não contém cereais nem batatas, pelo que é indicada para gatos com alergias ou intolerância a estes alimentos.",
-    "raw_ingredients": "Carne de frango desidratada (42 %), carne de frango fresca (15 %), ervilhas, tapioca, óleo de frango (7 %), fígado de frango hidrolisado (3 %), óleo de salmão (2,2 %), proteína de ervilha, levedura de cerveja, polpa de maçã , Alfarroba, Minerais, Frutas (pêra, maçã e mirtilos) (3000 mg/kg), Legumes (abóbora, cenoura, espinafre, brócolis e gengibre) (3000 mg/kg), Alecrim, Extrato de malte (500 mg/kg).",
-    "raw_nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
-    "raw_classification": "complete",
-    "formulation_id": "natural_greatness_realm_diet_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.090511+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "7630690",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 37.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 18.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 94,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de coelho (25%)",
-    "meat_pct": 61,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "has_organs": true,
-    "composition_ingredient_count": 8,
-    "animal_species_count": 3,
-    "is_extreme_complexity": false,
-    "value_ratio": 12.4,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 37.0,
-    "fat": 18.0,
-    "carbs": 27.5,
-    "shared_assessment": {
-      "formulation_id": "natural_greatness_realm_diet_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (61%)",
-        6
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        7
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -5
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
-      ],
-      [
-        "Complexidade (8 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 7.0
-  },
-  {
-    "pid": "7630689",
-    "name": "Ração para Gato Adulto Wild Instinct Natural Greatness",
-    "brand": "Natural Greatness",
-    "price": 49.89,
-    "unit_price_str": "8,32€/kg",
-    "unit_price_kg": 8.32,
-    "unit_price_l": null,
-    "pack_size": "emb. 6 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689.html",
-    "retailer": "Continente",
-    "ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
-    "nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
-    "description": "Excelente receita hipoalergénica formulada sem cereais ou grãos para satisfazer as necessidades nutricionais de todas as raças em todas as etapas da vida, com uma percentagem muito elevada de carne e baixa em hidratos de carbono que proporcionam um elevado nível de proteínas adequado para gatinhos, gatas gestantes e gatos adultos.",
-    "raw_ingredients": "Carne fresca de frango, Carne desidratada de frango, Carne desidratada de Peru, Batata, Óleo de frango, Hidrolisado de fígado de frango, Ervilhas, Peixe desidratado, Polpa de beterraba, Óleo de peixe, Leveduras, Ovo inteiro desidratado, Chicória, Carbonato Cálcico, Fosfato monocálcico, Extrato de malte, Inulina (fonte de FOS). Manano-oligossacarídeos (MOS). Alecrim, Glucosamina, Condroitina.\n\nTotal de ingredientes à base de carne: 86%",
-    "raw_nutrition_raw": "Proteína bruta 41%, Óleos e gorduras brutos 21%, Fibra bruta 1,5%, Cinzas brutas, 7,2% Carboidratos 20,6%, Cálcio 1,4%, Fósforo 1,1%, Magnésio 0,1%, Ácidos gordos omega 30,5%, Ácidos gordos omega 6 3,6%, Taurina 2.500 mg / kg, Metionina 2.400 mg / kg",
-    "raw_classification": "complete",
-    "formulation_id": "natural_greatness_wild_instinct_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.090849+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "7630689",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 41.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 21.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.2,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.4,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.1,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.27
-    },
-    "score": 94,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de frango (40%)",
-    "meat_pct": 75,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "has_organs": true,
-    "composition_ingredient_count": 9,
-    "animal_species_count": 3,
-    "is_extreme_complexity": false,
-    "value_ratio": 11.3,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "protein": 41.0,
-    "fat": 21.0,
-    "carbs": 21.3,
-    "shared_assessment": {
-      "formulation_id": "natural_greatness_wild_instinct_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Teor elevado de carne (75%)",
-        12
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (21.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (21.3%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.2%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -23
-      ],
-      [
-        "Complexidade (9 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 7.2
-  },
-  {
-    "pid": "7631352",
-    "name": "Ração para Gato Adulto Realm Diet Natural Greatness",
-    "brand": "Natural Greatness",
-    "price": 14.89,
-    "unit_price_str": "9,93€/kg",
-    "unit_price_kg": 9.93,
-    "unit_price_l": null,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7631352.html",
-    "retailer": "Continente",
-    "ingredients": "Carne fresca de coelho (25%), carne desidratada de pato e peru (24%), ervilhas, batata, gordura de pato (7%), carne fresca de pato (5%), fígado de coelho (3%), óleo de salmão.",
-    "nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
-    "description": "Realm Diet é um excelente alimento hipoalergénico formulado para gatos de todas as raças e idades. É elaborado com carne de frango fresca e desidratada, uma carne com baixo teor de gordura e alto valor nutricional, ideal para uma alimentação saudável e natural. Esta receita não contém cereais nem batatas, pelo que é indicada para gatos com alergias ou intolerância a estes alimentos.",
-    "raw_ingredients": "Carne de frango desidratada (42 %), carne de frango fresca (15 %), ervilhas, tapioca, óleo de frango (7 %), fígado de frango hidrolisado (3 %), óleo de salmão (2,2 %), proteína de ervilha, levedura de cerveja, polpa de maçã , Alfarroba, Minerais, Frutas (pêra, maçã e mirtilos) (3000 mg/kg), Legumes (abóbora, cenoura, espinafre, brócolis e gengibre) (3000 mg/kg), Alecrim, Extrato de malte (500 mg/kg).",
-    "raw_nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
-    "raw_classification": "complete",
-    "formulation_id": "natural_greatness_realm_diet_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.091206+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "7631352",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 37.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 18.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 94,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de coelho (25%)",
-    "meat_pct": 61,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "has_organs": true,
-    "composition_ingredient_count": 8,
-    "animal_species_count": 3,
-    "is_extreme_complexity": false,
-    "value_ratio": 9.47,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 37.0,
-    "fat": 18.0,
-    "carbs": 27.5,
-    "shared_assessment": {
-      "formulation_id": "natural_greatness_realm_diet_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (61%)",
-        6
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        7
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -5
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
-      ],
-      [
-        "Complexidade (8 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 7.0
-  },
-  {
-    "pid": "7631351",
-    "name": "Ração para Gato Adulto Wild Instinct Natural Greatness",
-    "brand": "Natural Greatness",
-    "price": 21.89,
-    "unit_price_str": "10,95€/kg",
-    "unit_price_kg": 10.95,
-    "unit_price_l": null,
-    "pack_size": "emb. 2 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7631351.html",
-    "retailer": "Continente",
-    "ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
-    "nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
-    "description": "Excelente receita hipoalergénica formulada sem cereais ou grãos para satisfazer as necessidades nutricionais de todas as raças em todas as etapas da vida, com uma percentagem muito elevada de carne e baixa em hidratos de carbono que proporcionam um elevado nível de proteínas adequado para gatinhos, gatas gestantes e gatos adultos.",
-    "raw_ingredients": "Carne fresca de frango, Carne desidratada de frango, Carne desidratada de Peru, Batata, Óleo de frango, Hidrolisado de fígado de frango, Ervilhas, Peixe desidratado, Polpa de beterraba, Óleo de peixe, Leveduras, Ovo inteiro desidratado, Chicória, Carbonato Cálcico, Fosfato monocálcico, Extrato de malte, Inulina (fonte de FOS). Manano-oligossacarídeos (MOS). Alecrim, Glucosamina, Condroitina.\n\nTotal de ingredientes à base de carne: 86%",
-    "raw_nutrition_raw": "Proteína bruta 41%, Óleos e gorduras brutos 21%, Fibra bruta 1,5%, Cinzas brutas, 7,2% Carboidratos 20,6%, Cálcio 1,4%, Fósforo 1,1%, Magnésio 0,1%, Ácidos gordos omega 30,5%, Ácidos gordos omega 6 3,6%, Taurina 2.500 mg / kg, Metionina 2.400 mg / kg",
-    "raw_classification": "complete",
-    "formulation_id": "natural_greatness_wild_instinct_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.091549+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "7631351",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 41.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 21.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.2,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.4,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.1,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.27
-    },
-    "score": 94,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carne fresca de frango (40%)",
-    "meat_pct": 75,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "has_organs": true,
-    "composition_ingredient_count": 9,
-    "animal_species_count": 3,
-    "is_extreme_complexity": false,
-    "value_ratio": 8.58,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "protein": 41.0,
-    "fat": 21.0,
-    "carbs": 21.3,
-    "shared_assessment": {
-      "formulation_id": "natural_greatness_wild_instinct_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Teor elevado de carne (75%)",
-        12
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (21.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (21.3%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.2%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -23
-      ],
-      [
-        "Complexidade (9 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 7.2
-  },
-  {
-    "pid": "7830232",
-    "name": "Ração para Gato Quinta Harper&Bone",
-    "brand": "Harper&Bone",
-    "price": 10.5,
-    "unit_price_str": "7,00€/kg",
-    "unit_price_kg": 7.0,
-    "unit_price_l": null,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830232.html",
-    "retailer": "Continente",
-    "ingredients": "Frango fresco desossado (25%), pato fresco desossado (15%), peru desidratado (12%), batata desidratada, gordura de aves, ovos inteiros desidratados, óleo de peixe.",
-    "nutrition_raw": "Proteína bruta: 38.0%, Matéria gorda bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
-    "description": "Aqui está um fantástico banquete de produtos agrícolas para o seu amiguinho felino. Este excelente e completo alimento seco para gatos adultos é uma mistura irresistivelmente saborosa e rica em proteínas que inclui peru, frango e pato da melhor qualidade, bem como vegetais e frutas inteiras deliciosamente frescas. Na receita incorporamos alguns dos maravilhosos superalimentos que a natureza nos oferece, bem como probióticos saudáveis que irão promover a digestão do seu gatinho. A nossa receita não está apenas repleta de vitaminas e minerais essenciais, mas também contém condroitina e glucosamina para ajudar a manter ossos e articulações saudáveis. Todos esses fatores combinados proporcionarão ao seu adorável companheiro uma alimentação perfeitamente balanceada, e os deliciosos sabores da quinta vão pô-lo a ronronar de alegria!",
-    "raw_ingredients": "Frango desidratado 20,4% Frango desossado preparado fresco 18,7% Ervilhas verdes inteiras 11,2% Arroz integral 7,9% Cevada integral 5,6% Fígado de peru preparado fresco 5,4% Fibra de maçã Pato desossado preparado fresco 4% Peru desossado preparado fresco 3,8% Fígado de frango preparado fresco 3,8 % Aveia integral 3,8% Peru desidratado 3,8% Proteína de arroz Fígado de frango hidrolisado 1,9% Sementes de linho 0,6% Polpa de beterraba Óleo de peixe (protegido com tocoferóis naturais) 0,4% Leveduras (Saccharomyces cerevisiae) Óleo de frango (protegido com tocoferóis naturais) 0,3% Minerais Brocolo fresco 1.000 mg/kg Abóbora fresca 1.000 mg/kg Cenouras frescas 1.000 mg/kg Maçãs frescas 1.000 mg/kg Parede celular de levedura hidrolisada (fonte de MOS) 1.000 mg/kg Chicória (fonte de FOS) 1.000 mg/kg Glucosamina 500 mg/kg Extrato de tangerina 500 mg/kg kg Condroitina 300 mg/kg Yucca schidigera 200 mg/kg Alga marinha 30 mg/kg Cranberries inteiros 30 mg/kg Rosa canina (rica em vitamina C) 30 mg/kg Chá verde 30 mg/kg Cúrcuma 30 mg/kg.",
-    "raw_nutrition_raw": "Proteína bruta 37,00%, Gordura bruta 12,00%, Ácidos gordos ômega 30,50%, Ácidos gordos ômega 61,80%, EPA+DHA 400 mg/kg, Fibras brutas 5,00%, Cinza bruta 8,50%, Cálcio 1,35%, Fósforo 1,10% , Energia metabolizável 3.580kcal/kg",
-    "raw_classification": "complete",
-    "formulation_id": "harper_bone_quinta_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.092452+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "7830232",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 38.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 16.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 92,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Frango fresco desossado (25%)",
-    "meat_pct": 52,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "has_organs": false,
-    "composition_ingredient_count": 7,
-    "animal_species_count": 4,
-    "is_extreme_complexity": false,
-    "value_ratio": 13.14,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 38.0,
-    "fat": 16.0,
-    "carbs": 27.5,
-    "shared_assessment": {
-      "formulation_id": "harper_bone_quinta_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (52%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -2
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        7
-      ],
-      [
-        "Gordura moderada (16.0%)",
-        1
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
-      ],
-      [
-        "Complexidade (7 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 8.0
-  },
-  {
-    "pid": "7830231",
-    "name": "Ração para Gato Quinta Harper&Bone",
-    "brand": "Harper&Bone",
-    "price": 6.62,
-    "unit_price_str": "8,28€/kg",
-    "unit_price_kg": 8.28,
-    "unit_price_l": null,
-    "pack_size": "emb. 800 g",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830231.html",
-    "retailer": "Continente",
-    "ingredients": "Frango fresco desossado (25%), pato fresco desossado (15%), peru desidratado (12%), batata desidratada, gordura de aves, ovos inteiros desidratados, óleo de peixe.",
-    "nutrition_raw": "Proteína bruta: 38.0%, Matéria gorda bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
-    "description": "Aqui está um fantástico banquete de produtos agrícolas para o seu amiguinho felino. Este excelente e completo alimento seco para gatos bebés é uma mistura irresistivelmente saborosa e rica em proteínas que inclui peru, frango e pato da melhor qualidade, bem como vegetais e frutas inteiras deliciosamente frescas. Na receita incorporamos alguns dos maravilhosos superalimentos que a natureza nos oferece, bem como probióticos saudáveis que irão promover a digestão do seu gatinho. A nossa receita não está apenas repleta de vitaminas e minerais essenciais, mas também contém condroitina e glucosamina para ajudar a manter ossos e articulações saudáveis. Todos esses fatores combinados proporcionarão ao seu adorável companheiro uma alimentação perfeitamente balanceada, e os deliciosos sabores da quinta vão pô-lo a ronronar de alegria!",
-    "raw_ingredients": "Frango desidratado 18,5%, frango desossado preparado fresco 15,3%, arroz extrudido, ervilhas inteiras, peru desidratado 10%, óleo de frango (protegido com tocoferóis naturais) 4,6%, pato desossado preparado fresco 4%, peru desossado preparado fresco 3,9% , fígado de frango preparado fresco 3,9%, fígado de peru preparado fresco 3,9%, óleo de peixe (protegido com tocoferóis naturais) 2,3%, fígado de frango hidrolisado 2%, arroz integral 1,8%, sementes de linhaça (fonte natural de ácidos gordos ω3) 0,5%, polpa de beterraba, fibra de maçã, leveduras (Saccharomyces cerevisiae), minerais, brócolo fresco 1000 mg/kg, abóbora fresca 1000 mg/kg, cenoura fresca 1000 mg/kg, maçãs frescas 1000 mg/kg, parede celular de levedura hidrolisada (fonte de MOS ) 1000 mg/kg, chicória (fonte de FOS) 1000 mg/kg, glucosamina 600 mg/kg, extrato de tangerina 500 mg/kg, condroitina 350 mg/kg, Yucca schidigera 200 mg/kg, algas marinhas 30 mg/kg, mirtilos inteiros 30 mg/kg, rosa mosqueta (rica em vitamina C) 30 mg/kg, chá verde 30 mg/kg, açafrão 30 mg/kg.",
-    "raw_nutrition_raw": "proteína bruta 36,00%, gordura bruta 20,00%, ácidos gordos ômega-3 0,80%, ácidos gordos ômega-6 2,95%, EPA + DHA 2100 mg/kg, fibra bruta 2,50%, cinza bruta 8,50%, cálcio 1,70% , fósforo 1,20%. Energia metabolizável 4049 kcal/kg.",
-    "raw_classification": "complete",
-    "formulation_id": "harper_bone_quinta_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.093378+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "7830231",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 38.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 16.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 92,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Frango fresco desossado (25%)",
-    "meat_pct": 52,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "has_organs": false,
-    "composition_ingredient_count": 7,
-    "animal_species_count": 4,
-    "is_extreme_complexity": false,
-    "value_ratio": 11.11,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 38.0,
-    "fat": 16.0,
-    "carbs": 27.5,
-    "shared_assessment": {
-      "formulation_id": "harper_bone_quinta_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (52%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -2
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        7
-      ],
-      [
-        "Gordura moderada (16.0%)",
-        1
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
-      ],
-      [
-        "Complexidade (7 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 8.0
-  },
-  {
-    "pid": "6225884",
-    "name": "Ração para Gato Adulto Six Fish Orijen",
-    "brand": "Orijen",
-    "price": 73.29,
-    "unit_price_str": "13,57€/kg",
-    "unit_price_kg": 13.57,
-    "unit_price_l": null,
-    "pack_size": "emb. 5,4 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225884.html",
-    "retailer": "Continente",
-    "ingredients": "Sardinha inteira fresca (18%), cavala inteira fresca (13%), pescada inteira fresca (8%), linguado fresco (6%), peixe-vermelho fresco (5%), linguado fresco (5%), cavala desidratada (5%), arenque desidratado (5%).",
-    "nutrition_raw": "Proteína bruta: 40.0%, Gordura bruta: 20.0%, Fibra bruta: 3.0%, Cinza bruta: 9.0%, Cálcio: 1.5%, Fósforo: 1.3%, Taurina: 0.3%",
-    "description": "Ajude o seu gato a prosperar com receitas ricas em proteínas que nutrem como a natureza pretende. Como carnívoros, os gatos modernos são semelhantes aos seus ancestrais e beneficiam com uma dieta Biologicamente Adequada, rica em proteínas e gordura proveniente de uma variedade de ingredientes animais. A receita ORIJEN Six Fish é feita com peixes, órgãos e ossos comestíveis de cavala inteira crua, arenque inteiro, solha, sardinha e pescada prateada. Com ricas inclusões de animais Wholeprey, as receitas ORIJEN são feitas com as partes mais densas em nutrientes e suculentas da presa para fornecer a nutrição de que os gatos precisam. Ótima digestão, Níveis de energia estáveis, Pele e pelo saudáveis, Articulações protegidas, Sitema imunitário fortalecido, Fezes firmes e em menor quantidade, Bem-estar geral e uma vida mais feliz",
-    "raw_ingredients": "Sardinha crua inteira (28%), pescada inteira crua (7%), cavala inteira crua (6%), linguado cru (5%), peixe-lobo inteiro cru (5%), solha inteira crua (5%), cavala desidratada (5%), arenque desidratado (5%), verdinho desidratado (5%), óleo de escamudo (5%), peixe branco desidratado (5%), sardinha desidratada (4%), óleo de girassol, lentilhas vermelhas inteiras, lentilhas verdes inteiras, ervilhas inteiras, fibra de lentilha, grão-de-bico inteiro, feijão catarino inteiro, amido de ervilha, alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, curgete fresca inteira, cenouras inteiras frescas, maçãs inteiras frescas, peras frescas inteiras, raiz de chicória desidratada, couve fresca, espinafres frescos, folhas de beterraba frescas, nabos frescos, arandos inteiros, mirtilos inteiros, bagas de saskatoon inteiras, curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
-    "raw_nutrition_raw": "Proteína bruta 42 % Matéria gorda bruta 20 % Cinza bruta 8 % Fibra bruta 3 % Teor de humidade 10 % Cálcio 1,4 % Fósforo 1,1 % Ácidos gordos Ómega-6 2,5 % Ácidos gordos Ómega-3 1,8 % DHA / EPA 1,8 % / 1 % Taurina - 0,25% Magnésio 0,09% ph 5",
-    "raw_classification": "complete",
-    "formulation_id": "orijen_six_fish_cat_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.093938+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "6225884",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 20.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 9.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 3.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.3,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 0.3,
-        "unit": "%",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.15
-    },
-    "score": 92,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Sardinha inteira fresca (18%)",
-    "meat_pct": 49,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": false,
-    "composition_ingredient_count": 8,
-    "animal_species_count": 4,
-    "is_extreme_complexity": false,
-    "value_ratio": 6.78,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "protein": 40.0,
-    "fat": 20.0,
-    "carbs": 20.0,
-    "shared_assessment": {
-      "formulation_id": "orijen_six_fish_cat_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (49%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (20.0%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.15)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ],
-      [
-        "Complexidade (8 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "fiber": 3.0,
-    "ash": 9.0
-  },
-  {
-    "pid": "6225876",
-    "name": "Ração para Gato Adulto Six Fish Orijen",
-    "brand": "Orijen",
-    "price": 37.74,
-    "unit_price_str": "20,97€/kg",
-    "unit_price_kg": 20.97,
-    "unit_price_l": null,
-    "pack_size": "emb. 1,8 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225876.html",
-    "retailer": "Continente",
-    "ingredients": "Sardinha inteira fresca (18%), cavala inteira fresca (13%), pescada inteira fresca (8%), linguado fresco (6%), peixe-vermelho fresco (5%), linguado fresco (5%), cavala desidratada (5%), arenque desidratado (5%).",
-    "nutrition_raw": "Proteína bruta: 40.0%, Gordura bruta: 20.0%, Fibra bruta: 3.0%, Cinza bruta: 9.0%, Cálcio: 1.5%, Fósforo: 1.3%, Taurina: 0.3%",
-    "description": "Ajude o seu gato a prosperar com receitas ricas em proteínas que nutrem como a natureza pretende. Como carnívoros, os gatos modernos são semelhantes aos seus ancestrais e beneficiam com uma dieta Biologicamente Adequada, rica em proteínas e gordura proveniente de uma variedade de ingredientes animais. A receita ORIJEN Six Fish é feita com peixes, órgãos e ossos comestíveis de cavala inteira crua, arenque inteiro, solha, sardinha e pescada prateada. Com ricas inclusões de animais Wholeprey, as receitas ORIJEN são feitas com as partes mais densas em nutrientes e suculentas da presa para fornecer a nutrição de que os gatos precisam. Ótima digestão, Níveis de energia estáveis, Pele e pelo saudáveis, Articulações protegidas, Sitema imunitário fortalecido, Fezes firmes e em menor quantidade, Bem-estar geral e uma vida mais feliz",
-    "raw_ingredients": "Sardinha crua inteira (28%), pescada inteira crua (7%), cavala inteira crua (6%), linguado cru (5%), peixe-lobo inteiro cru (5%), solha inteira crua (5%), cavala desidratada (5%), arenque desidratado (5%), verdinho desidratado (5%), óleo de escamudo (5%), peixe branco desidratado (5%), sardinha desidratada (4%), óleo de girassol, lentilhas vermelhas inteiras, lentilhas verdes inteiras, ervilhas inteiras, fibra de lentilha, grão-de-bico inteiro, feijão catarino inteiro, amido de ervilha, alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, curgete fresca inteira, cenouras inteiras frescas, maçãs inteiras frescas, peras frescas inteiras, raiz de chicória desidratada, couve fresca, espinafres frescos, folhas de beterraba frescas, nabos frescos, arandos inteiros, mirtilos inteiros, bagas de saskatoon inteiras, curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
-    "raw_nutrition_raw": "Proteína bruta 42 % Matéria gorda bruta 20 % Cinza bruta 8 % Fibra bruta 3 % Teor de humidade 10 % Cálcio 1,4 % Fósforo 1,1 % Ácidos gordos Ómega-6 2,5 % Ácidos gordos Ómega-3 1,8 % DHA / EPA 1,8 % / 1 % Taurina - 0,25% Magnésio 0,09% ph 5",
-    "raw_classification": "complete",
-    "formulation_id": "orijen_six_fish_cat_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.094335+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "6225876",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 20.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 9.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 3.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.3,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 0.3,
-        "unit": "%",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.15
-    },
-    "score": 92,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Sardinha inteira fresca (18%)",
-    "meat_pct": 49,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": false,
-    "composition_ingredient_count": 8,
-    "animal_species_count": 4,
-    "is_extreme_complexity": false,
-    "value_ratio": 4.39,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "protein": 40.0,
-    "fat": 20.0,
-    "carbs": 20.0,
-    "shared_assessment": {
-      "formulation_id": "orijen_six_fish_cat_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (49%)",
-        6
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (20.0%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.15)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ],
-      [
-        "Complexidade (8 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "fiber": 3.0,
-    "ash": 9.0
-  },
-  {
-    "pid": "6225878",
-    "name": "Ração para Gato Adulto Regional Red Orijen",
-    "brand": "Orijen",
-    "price": 42.76,
-    "unit_price_str": "23,76€/kg",
-    "unit_price_kg": 23.76,
-    "unit_price_l": null,
-    "pack_size": "emb. 1,8 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-regional-red-orijen-6225878.html",
-    "retailer": "Continente",
-    "ingredients": "Vaca fresca (11%), javali fresco (8%), borrego fresco (8%), fígado de vaca fresco (7%), sardinha inteira fresca (6%), porco fresco (5%), fígado de javali fresco (5%), carne de borrego desidratada (4%), carne de vaca desidratada (4%).",
-    "nutrition_raw": "Proteína bruta: 40.0%, Gordura bruta: 20.0%, Fibra bruta: 3.0%, Cinza bruta: 9.5%, Cálcio: 2.1%, Fósforo: 1.4%, Taurina: 0.2%",
-    "description": "Ajude o seu gato a prosperar com receitas ricas em proteínas que nutrem como a natureza pretende. Como carnívoros, os gatos modernos são semelhantes aos seus ancestrais e beneficiam com uma dieta Biologicamente Adequada, rica em proteínas e gordura proveniente de uma variedade de ingredientes animais. A receita ORIJEN Regional Red é feita com carne, órgãos, cartilagem e osso comestível de carne bovina fresca ou crua criada em ranchos, porco Yorkshire, cavala inteira, javali, cabra Boer e cordeiro. Com ricas inclusões de animais Wholeprey, as receitas ORIJEN são feitas com as partes mais densas em nutrientes e suculentas da presa para fornecer a nutrição de que os gatos precisam. Ótima digestão, Níveis de energia estáveis, Pele e pelo saudáveis, Articulações protegidas, Sitema imunitário fortalecido, Fezes firmes e em menor quantidade, Bem-estar geral e uma vida mais feliz",
-    "raw_ingredients": "Carne de vaca crua (11%), sardinha crua inteira (11%), javali selvagem cru (5%), bisonte cru (5%), borrego cru (5%), porco cru (5%), fígado de vaca cru (4%), fígado de porco cru (4%), ovos frescos (4%), borrego desidratado (4%), carne de vaca desidratada (4%), arenque desidratado (4%), sardinha desidratada (4%), carneiro desidratado (4%), porco desidratado (4%), óleo de canola, lentilhas vermelhas inteiras, ervilhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, amido de ervilha, fígado de borrego cru (2%), peixe branco desidratado (2%), óleo de escamudo (2%), feijão catarino inteiro, feijão branco, fibra de lentilha, rim de borrego cru (0,5%), tripa de borrego crua (0,5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, curgete fresca inteira.",
-    "raw_nutrition_raw": "proteína bruta (mín.) 40%, teor de gordura (mín.) 20%, matéria inorgânica (máx.) 9,5%, fibra bruta (máx.) 3%, umidade (máx.) 10%, cálcio ( min.) 2,1%, fósforo (min.) 1,6%, magnésio (máx.) 0,1%, taurina (min.) 0,2%, ácidos graxos ômega-3 * (min.) 1,1%, ácidos graxos ômega-6 * ( min.) 2,5%, DHA (ácido docosahexaenóico) (min.) 0,25%, EPA (ácido eicosapentaenóico) (min.) 0,2%",
-    "raw_classification": "complete",
-    "formulation_id": "orijen_regional_red_cat_dry",
-    "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.094895+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "reconciliation_sources": {
-      "retailer": "continente",
-      "pid": "6225878",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 20.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 9.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 3.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 2.1,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.4,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 0.2,
-        "unit": "%",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.5
-    },
-    "score": 92,
-    "tier": "Tier S (Ultra-Premium)",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Vaca fresca (11%)",
-    "meat_pct": 50,
-    "is_grain_free": true,
-    "has_grains": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": true,
-    "composition_ingredient_count": 9,
-    "animal_species_count": 4,
-    "is_extreme_complexity": false,
-    "value_ratio": 3.87,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "protein": 40.0,
-    "fat": 20.0,
-    "carbs": 19.5,
-    "shared_assessment": {
-      "formulation_id": "orijen_regional_red_cat_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (50%)",
-        6
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (19.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.5)",
-        4
-      ],
-      [
-        "Fósforo elevado (1.4%)",
-        -8
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -9
-      ],
-      [
-        "Complexidade (9 ingr., 4 esp.)",
-        -3
-      ]
-    ],
-    "fiber": 3.0,
-    "ash": 9.5
-  },
-  {
     "pid": "8375244",
     "name": "Ração para Gato Adulto Esterilizado Frango Smaak",
     "brand": "Smaak",
@@ -2460,7 +970,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_adult_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.095705+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.043747+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -3562,7 +2072,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_sterilised_sardinha_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.098412+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.045442+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -3700,6 +2210,346 @@
     ],
     "fiber": 3.5,
     "ash": 9.0
+  },
+  {
+    "pid": "7830232",
+    "name": "Ração para Gato Quinta Harper&Bone",
+    "brand": "Harper&Bone",
+    "price": 10.5,
+    "unit_price_str": "7,00€/kg",
+    "unit_price_kg": 7.0,
+    "unit_price_l": null,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830232.html",
+    "retailer": "Continente",
+    "ingredients": "Frango fresco desossado (25%), pato fresco desossado (15%), peru desidratado (12%), batata desidratada, gordura de aves, ovos inteiros desidratados, óleo de peixe.",
+    "nutrition_raw": "Proteína bruta: 38.0%, Matéria gorda bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
+    "description": "Aqui está um fantástico banquete de produtos agrícolas para o seu amiguinho felino. Este excelente e completo alimento seco para gatos adultos é uma mistura irresistivelmente saborosa e rica em proteínas que inclui peru, frango e pato da melhor qualidade, bem como vegetais e frutas inteiras deliciosamente frescas. Na receita incorporamos alguns dos maravilhosos superalimentos que a natureza nos oferece, bem como probióticos saudáveis que irão promover a digestão do seu gatinho. A nossa receita não está apenas repleta de vitaminas e minerais essenciais, mas também contém condroitina e glucosamina para ajudar a manter ossos e articulações saudáveis. Todos esses fatores combinados proporcionarão ao seu adorável companheiro uma alimentação perfeitamente balanceada, e os deliciosos sabores da quinta vão pô-lo a ronronar de alegria!",
+    "raw_ingredients": "Frango desidratado 20,4% Frango desossado preparado fresco 18,7% Ervilhas verdes inteiras 11,2% Arroz integral 7,9% Cevada integral 5,6% Fígado de peru preparado fresco 5,4% Fibra de maçã Pato desossado preparado fresco 4% Peru desossado preparado fresco 3,8% Fígado de frango preparado fresco 3,8 % Aveia integral 3,8% Peru desidratado 3,8% Proteína de arroz Fígado de frango hidrolisado 1,9% Sementes de linho 0,6% Polpa de beterraba Óleo de peixe (protegido com tocoferóis naturais) 0,4% Leveduras (Saccharomyces cerevisiae) Óleo de frango (protegido com tocoferóis naturais) 0,3% Minerais Brocolo fresco 1.000 mg/kg Abóbora fresca 1.000 mg/kg Cenouras frescas 1.000 mg/kg Maçãs frescas 1.000 mg/kg Parede celular de levedura hidrolisada (fonte de MOS) 1.000 mg/kg Chicória (fonte de FOS) 1.000 mg/kg Glucosamina 500 mg/kg Extrato de tangerina 500 mg/kg kg Condroitina 300 mg/kg Yucca schidigera 200 mg/kg Alga marinha 30 mg/kg Cranberries inteiros 30 mg/kg Rosa canina (rica em vitamina C) 30 mg/kg Chá verde 30 mg/kg Cúrcuma 30 mg/kg.",
+    "raw_nutrition_raw": "Proteína bruta 37,00%, Gordura bruta 12,00%, Ácidos gordos ômega 30,50%, Ácidos gordos ômega 61,80%, EPA+DHA 400 mg/kg, Fibras brutas 5,00%, Cinza bruta 8,50%, Cálcio 1,35%, Fósforo 1,10% , Energia metabolizável 3.580kcal/kg",
+    "raw_classification": "complete",
+    "formulation_id": "harper_bone_quinta_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.042731+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "7830232",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 38.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 16.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Frango fresco desossado (25%)",
+    "meat_pct": 52,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "has_organs": false,
+    "composition_ingredient_count": 7,
+    "animal_species_count": 4,
+    "is_extreme_complexity": false,
+    "value_ratio": 11.29,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 38.0,
+    "fat": 16.0,
+    "carbs": 27.5,
+    "shared_assessment": {
+      "formulation_id": "harper_bone_quinta_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (52%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -2
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (7 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 8.0
+  },
+  {
+    "pid": "7630690",
+    "name": "Ração para Gato Adulto Realm Diet Natural Greatness",
+    "brand": "Natural Greatness",
+    "price": 37.89,
+    "unit_price_str": "7,58€/kg",
+    "unit_price_kg": 7.58,
+    "unit_price_l": null,
+    "pack_size": "emb. 5 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7630690.html",
+    "retailer": "Continente",
+    "ingredients": "Carne fresca de coelho (25%), carne desidratada de pato e peru (24%), ervilhas, batata, gordura de pato (7%), carne fresca de pato (5%), fígado de coelho (3%), óleo de salmão.",
+    "nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
+    "description": "Realm Diet é um excelente alimento hipoalergénico formulado para gatos de todas as raças e idades. É elaborado com carne de frango fresca e desidratada, uma carne com baixo teor de gordura e alto valor nutricional, ideal para uma alimentação saudável e natural. Esta receita não contém cereais nem batatas, pelo que é indicada para gatos com alergias ou intolerância a estes alimentos.",
+    "raw_ingredients": "Carne de frango desidratada (42 %), carne de frango fresca (15 %), ervilhas, tapioca, óleo de frango (7 %), fígado de frango hidrolisado (3 %), óleo de salmão (2,2 %), proteína de ervilha, levedura de cerveja, polpa de maçã , Alfarroba, Minerais, Frutas (pêra, maçã e mirtilos) (3000 mg/kg), Legumes (abóbora, cenoura, espinafre, brócolis e gengibre) (3000 mg/kg), Alecrim, Extrato de malte (500 mg/kg).",
+    "raw_nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
+    "raw_classification": "complete",
+    "formulation_id": "natural_greatness_realm_diet_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.041951+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "7630690",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 37.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 18.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de coelho (25%)",
+    "meat_pct": 61,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "has_organs": true,
+    "composition_ingredient_count": 8,
+    "animal_species_count": 3,
+    "is_extreme_complexity": false,
+    "value_ratio": 10.42,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 37.0,
+    "fat": 18.0,
+    "carbs": 27.5,
+    "shared_assessment": {
+      "formulation_id": "natural_greatness_realm_diet_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (61%)",
+        6
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (8 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (18.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 7.0
   },
   {
     "pid": "467656",
@@ -4656,7 +3506,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.102991+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.047192+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -4814,7 +3664,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_adult_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.103217+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.047362+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -4980,7 +3830,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_adult_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.103372+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.047508+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -5126,6 +3976,346 @@
     ],
     "fiber": 4.5,
     "ash": 7.0
+  },
+  {
+    "pid": "7830231",
+    "name": "Ração para Gato Quinta Harper&Bone",
+    "brand": "Harper&Bone",
+    "price": 6.62,
+    "unit_price_str": "8,28€/kg",
+    "unit_price_kg": 8.28,
+    "unit_price_l": null,
+    "pack_size": "emb. 800 g",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830231.html",
+    "retailer": "Continente",
+    "ingredients": "Frango fresco desossado (25%), pato fresco desossado (15%), peru desidratado (12%), batata desidratada, gordura de aves, ovos inteiros desidratados, óleo de peixe.",
+    "nutrition_raw": "Proteína bruta: 38.0%, Matéria gorda bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
+    "description": "Aqui está um fantástico banquete de produtos agrícolas para o seu amiguinho felino. Este excelente e completo alimento seco para gatos bebés é uma mistura irresistivelmente saborosa e rica em proteínas que inclui peru, frango e pato da melhor qualidade, bem como vegetais e frutas inteiras deliciosamente frescas. Na receita incorporamos alguns dos maravilhosos superalimentos que a natureza nos oferece, bem como probióticos saudáveis que irão promover a digestão do seu gatinho. A nossa receita não está apenas repleta de vitaminas e minerais essenciais, mas também contém condroitina e glucosamina para ajudar a manter ossos e articulações saudáveis. Todos esses fatores combinados proporcionarão ao seu adorável companheiro uma alimentação perfeitamente balanceada, e os deliciosos sabores da quinta vão pô-lo a ronronar de alegria!",
+    "raw_ingredients": "Frango desidratado 18,5%, frango desossado preparado fresco 15,3%, arroz extrudido, ervilhas inteiras, peru desidratado 10%, óleo de frango (protegido com tocoferóis naturais) 4,6%, pato desossado preparado fresco 4%, peru desossado preparado fresco 3,9% , fígado de frango preparado fresco 3,9%, fígado de peru preparado fresco 3,9%, óleo de peixe (protegido com tocoferóis naturais) 2,3%, fígado de frango hidrolisado 2%, arroz integral 1,8%, sementes de linhaça (fonte natural de ácidos gordos ω3) 0,5%, polpa de beterraba, fibra de maçã, leveduras (Saccharomyces cerevisiae), minerais, brócolo fresco 1000 mg/kg, abóbora fresca 1000 mg/kg, cenoura fresca 1000 mg/kg, maçãs frescas 1000 mg/kg, parede celular de levedura hidrolisada (fonte de MOS ) 1000 mg/kg, chicória (fonte de FOS) 1000 mg/kg, glucosamina 600 mg/kg, extrato de tangerina 500 mg/kg, condroitina 350 mg/kg, Yucca schidigera 200 mg/kg, algas marinhas 30 mg/kg, mirtilos inteiros 30 mg/kg, rosa mosqueta (rica em vitamina C) 30 mg/kg, chá verde 30 mg/kg, açafrão 30 mg/kg.",
+    "raw_nutrition_raw": "proteína bruta 36,00%, gordura bruta 20,00%, ácidos gordos ômega-3 0,80%, ácidos gordos ômega-6 2,95%, EPA + DHA 2100 mg/kg, fibra bruta 2,50%, cinza bruta 8,50%, cálcio 1,70% , fósforo 1,20%. Energia metabolizável 4049 kcal/kg.",
+    "raw_classification": "complete",
+    "formulation_id": "harper_bone_quinta_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.043053+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "7830231",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 38.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 16.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Frango fresco desossado (25%)",
+    "meat_pct": 52,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "has_organs": false,
+    "composition_ingredient_count": 7,
+    "animal_species_count": 4,
+    "is_extreme_complexity": false,
+    "value_ratio": 9.54,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 38.0,
+    "fat": 16.0,
+    "carbs": 27.5,
+    "shared_assessment": {
+      "formulation_id": "harper_bone_quinta_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (52%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -2
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (7 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 8.0
+  },
+  {
+    "pid": "7630689",
+    "name": "Ração para Gato Adulto Wild Instinct Natural Greatness",
+    "brand": "Natural Greatness",
+    "price": 49.89,
+    "unit_price_str": "8,32€/kg",
+    "unit_price_kg": 8.32,
+    "unit_price_l": null,
+    "pack_size": "emb. 6 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689.html",
+    "retailer": "Continente",
+    "ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
+    "nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
+    "description": "Excelente receita hipoalergénica formulada sem cereais ou grãos para satisfazer as necessidades nutricionais de todas as raças em todas as etapas da vida, com uma percentagem muito elevada de carne e baixa em hidratos de carbono que proporcionam um elevado nível de proteínas adequado para gatinhos, gatas gestantes e gatos adultos.",
+    "raw_ingredients": "Carne fresca de frango, Carne desidratada de frango, Carne desidratada de Peru, Batata, Óleo de frango, Hidrolisado de fígado de frango, Ervilhas, Peixe desidratado, Polpa de beterraba, Óleo de peixe, Leveduras, Ovo inteiro desidratado, Chicória, Carbonato Cálcico, Fosfato monocálcico, Extrato de malte, Inulina (fonte de FOS). Manano-oligossacarídeos (MOS). Alecrim, Glucosamina, Condroitina.\n\nTotal de ingredientes à base de carne: 86%",
+    "raw_nutrition_raw": "Proteína bruta 41%, Óleos e gorduras brutos 21%, Fibra bruta 1,5%, Cinzas brutas, 7,2% Carboidratos 20,6%, Cálcio 1,4%, Fósforo 1,1%, Magnésio 0,1%, Ácidos gordos omega 30,5%, Ácidos gordos omega 6 3,6%, Taurina 2.500 mg / kg, Metionina 2.400 mg / kg",
+    "raw_classification": "complete",
+    "formulation_id": "natural_greatness_wild_instinct_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.042089+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "7630689",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 41.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 21.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.2,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.4,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.1,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.27
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de frango (40%)",
+    "meat_pct": 75,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "has_organs": true,
+    "composition_ingredient_count": 9,
+    "animal_species_count": 3,
+    "is_extreme_complexity": false,
+    "value_ratio": 9.5,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "protein": 41.0,
+    "fat": 21.0,
+    "carbs": 21.3,
+    "shared_assessment": {
+      "formulation_id": "natural_greatness_wild_instinct_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Teor elevado de carne (75%)",
+        12
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (21.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (21.3%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.2%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -23
+      ],
+      [
+        "Complexidade (9 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (21.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 1.5,
+    "ash": 7.2
   },
   {
     "pid": "7306915",
@@ -5752,6 +4942,176 @@
     "ash": 8.0
   },
   {
+    "pid": "7631352",
+    "name": "Ração para Gato Adulto Realm Diet Natural Greatness",
+    "brand": "Natural Greatness",
+    "price": 14.89,
+    "unit_price_str": "9,93€/kg",
+    "unit_price_kg": 9.93,
+    "unit_price_l": null,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-realm-diet-natural-greatness-7631352.html",
+    "retailer": "Continente",
+    "ingredients": "Carne fresca de coelho (25%), carne desidratada de pato e peru (24%), ervilhas, batata, gordura de pato (7%), carne fresca de pato (5%), fígado de coelho (3%), óleo de salmão.",
+    "nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
+    "description": "Realm Diet é um excelente alimento hipoalergénico formulado para gatos de todas as raças e idades. É elaborado com carne de frango fresca e desidratada, uma carne com baixo teor de gordura e alto valor nutricional, ideal para uma alimentação saudável e natural. Esta receita não contém cereais nem batatas, pelo que é indicada para gatos com alergias ou intolerância a estes alimentos.",
+    "raw_ingredients": "Carne de frango desidratada (42 %), carne de frango fresca (15 %), ervilhas, tapioca, óleo de frango (7 %), fígado de frango hidrolisado (3 %), óleo de salmão (2,2 %), proteína de ervilha, levedura de cerveja, polpa de maçã , Alfarroba, Minerais, Frutas (pêra, maçã e mirtilos) (3000 mg/kg), Legumes (abóbora, cenoura, espinafre, brócolis e gengibre) (3000 mg/kg), Alecrim, Extrato de malte (500 mg/kg).",
+    "raw_nutrition_raw": "Proteína bruta: 37.0%, Gordura bruta: 18.0%, Fibra bruta: 2.5%, Cinza bruta: 7.0%",
+    "raw_classification": "complete",
+    "formulation_id": "natural_greatness_realm_diet_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.042231+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "7631352",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 37.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 18.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de coelho (25%)",
+    "meat_pct": 61,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "has_organs": true,
+    "composition_ingredient_count": 8,
+    "animal_species_count": 3,
+    "is_extreme_complexity": false,
+    "value_ratio": 7.96,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 37.0,
+    "fat": 18.0,
+    "carbs": 27.5,
+    "shared_assessment": {
+      "formulation_id": "natural_greatness_realm_diet_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (61%)",
+        6
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -6
+      ],
+      [
+        "Complexidade (8 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (18.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 7.0
+  },
+  {
     "pid": "6100985",
     "name": "Ração para Gato Adulto Esterilizado Salmão Affinity Ultima Nature",
     "brand": "Affinity Ultima Nature",
@@ -5770,7 +5130,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_nature_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.104466+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.048575+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -6240,6 +5600,176 @@
     ],
     "fiber": 3.0,
     "ash": 9.0
+  },
+  {
+    "pid": "7631351",
+    "name": "Ração para Gato Adulto Wild Instinct Natural Greatness",
+    "brand": "Natural Greatness",
+    "price": 21.89,
+    "unit_price_str": "10,95€/kg",
+    "unit_price_kg": 10.95,
+    "unit_price_l": null,
+    "pack_size": "emb. 2 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-wild-instinct-natural-greatness-7631351.html",
+    "retailer": "Continente",
+    "ingredients": "Carne fresca de frango (40%), carne desidratada de frango e peru (30%), batata, gordura de frango (7,5%), fígado de frango hidrolisado (5%), ervilhas, salmão desidratado (2,5%), polpa de beterraba, óleo de salmão (0,8%).",
+    "nutrition_raw": "Proteína bruta: 41.0%, Gordura bruta: 21.0%, Fibra bruta: 1.5%, Cinza bruta: 7.2%, Cálcio: 1.4%, Fósforo: 1.1%",
+    "description": "Excelente receita hipoalergénica formulada sem cereais ou grãos para satisfazer as necessidades nutricionais de todas as raças em todas as etapas da vida, com uma percentagem muito elevada de carne e baixa em hidratos de carbono que proporcionam um elevado nível de proteínas adequado para gatinhos, gatas gestantes e gatos adultos.",
+    "raw_ingredients": "Carne fresca de frango, Carne desidratada de frango, Carne desidratada de Peru, Batata, Óleo de frango, Hidrolisado de fígado de frango, Ervilhas, Peixe desidratado, Polpa de beterraba, Óleo de peixe, Leveduras, Ovo inteiro desidratado, Chicória, Carbonato Cálcico, Fosfato monocálcico, Extrato de malte, Inulina (fonte de FOS). Manano-oligossacarídeos (MOS). Alecrim, Glucosamina, Condroitina.\n\nTotal de ingredientes à base de carne: 86%",
+    "raw_nutrition_raw": "Proteína bruta 41%, Óleos e gorduras brutos 21%, Fibra bruta 1,5%, Cinzas brutas, 7,2% Carboidratos 20,6%, Cálcio 1,4%, Fósforo 1,1%, Magnésio 0,1%, Ácidos gordos omega 30,5%, Ácidos gordos omega 6 3,6%, Taurina 2.500 mg / kg, Metionina 2.400 mg / kg",
+    "raw_classification": "complete",
+    "formulation_id": "natural_greatness_wild_instinct_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.042380+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "7631351",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 41.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 21.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.2,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.4,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.1,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.27
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carne fresca de frango (40%)",
+    "meat_pct": 75,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "has_organs": true,
+    "composition_ingredient_count": 9,
+    "animal_species_count": 3,
+    "is_extreme_complexity": false,
+    "value_ratio": 7.21,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "protein": 41.0,
+    "fat": 21.0,
+    "carbs": 21.3,
+    "shared_assessment": {
+      "formulation_id": "natural_greatness_wild_instinct_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Teor elevado de carne (75%)",
+        12
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (21.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (21.3%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.2%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -23
+      ],
+      [
+        "Complexidade (9 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (21.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 1.5,
+    "ash": 7.2
   },
   {
     "pid": "7306909",
@@ -7232,7 +6762,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_nature_no_grain_peru_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.106399+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.050478+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7394,7 +6924,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_original_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.106604+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.050693+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7568,7 +7098,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_fit_trim_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.106767+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.050858+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7718,6 +7248,172 @@
     ],
     "fiber": 6.0,
     "ash": 10.0
+  },
+  {
+    "pid": "6225884",
+    "name": "Ração para Gato Adulto Six Fish Orijen",
+    "brand": "Orijen",
+    "price": 73.29,
+    "unit_price_str": "13,57€/kg",
+    "unit_price_kg": 13.57,
+    "unit_price_l": null,
+    "pack_size": "emb. 5,4 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225884.html",
+    "retailer": "Continente",
+    "ingredients": "Sardinha inteira fresca (18%), cavala inteira fresca (13%), pescada inteira fresca (8%), linguado fresco (6%), peixe-vermelho fresco (5%), linguado fresco (5%), cavala desidratada (5%), arenque desidratado (5%).",
+    "nutrition_raw": "Proteína bruta: 40.0%, Gordura bruta: 20.0%, Fibra bruta: 3.0%, Cinza bruta: 9.0%, Cálcio: 1.5%, Fósforo: 1.3%, Taurina: 0.3%",
+    "description": "Ajude o seu gato a prosperar com receitas ricas em proteínas que nutrem como a natureza pretende. Como carnívoros, os gatos modernos são semelhantes aos seus ancestrais e beneficiam com uma dieta Biologicamente Adequada, rica em proteínas e gordura proveniente de uma variedade de ingredientes animais. A receita ORIJEN Six Fish é feita com peixes, órgãos e ossos comestíveis de cavala inteira crua, arenque inteiro, solha, sardinha e pescada prateada. Com ricas inclusões de animais Wholeprey, as receitas ORIJEN são feitas com as partes mais densas em nutrientes e suculentas da presa para fornecer a nutrição de que os gatos precisam. Ótima digestão, Níveis de energia estáveis, Pele e pelo saudáveis, Articulações protegidas, Sitema imunitário fortalecido, Fezes firmes e em menor quantidade, Bem-estar geral e uma vida mais feliz",
+    "raw_ingredients": "Sardinha crua inteira (28%), pescada inteira crua (7%), cavala inteira crua (6%), linguado cru (5%), peixe-lobo inteiro cru (5%), solha inteira crua (5%), cavala desidratada (5%), arenque desidratado (5%), verdinho desidratado (5%), óleo de escamudo (5%), peixe branco desidratado (5%), sardinha desidratada (4%), óleo de girassol, lentilhas vermelhas inteiras, lentilhas verdes inteiras, ervilhas inteiras, fibra de lentilha, grão-de-bico inteiro, feijão catarino inteiro, amido de ervilha, alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, curgete fresca inteira, cenouras inteiras frescas, maçãs inteiras frescas, peras frescas inteiras, raiz de chicória desidratada, couve fresca, espinafres frescos, folhas de beterraba frescas, nabos frescos, arandos inteiros, mirtilos inteiros, bagas de saskatoon inteiras, curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
+    "raw_nutrition_raw": "Proteína bruta 42 % Matéria gorda bruta 20 % Cinza bruta 8 % Fibra bruta 3 % Teor de humidade 10 % Cálcio 1,4 % Fósforo 1,1 % Ácidos gordos Ómega-6 2,5 % Ácidos gordos Ómega-3 1,8 % DHA / EPA 1,8 % / 1 % Taurina - 0,25% Magnésio 0,09% ph 5",
+    "raw_classification": "complete",
+    "formulation_id": "orijen_six_fish_cat_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.043237+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "6225884",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 40.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 20.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 9.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 3.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.3,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 0.3,
+        "unit": "%",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.15
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Sardinha inteira fresca (18%)",
+    "meat_pct": 49,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": false,
+    "composition_ingredient_count": 8,
+    "animal_species_count": 4,
+    "is_extreme_complexity": false,
+    "value_ratio": 5.82,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "protein": 40.0,
+    "fat": 20.0,
+    "carbs": 20.0,
+    "shared_assessment": {
+      "formulation_id": "orijen_six_fish_cat_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (49%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (20.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.15)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Complexidade (8 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (20.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 3.0,
+    "ash": 9.0
   },
   {
     "pid": "477272",
@@ -8734,7 +8430,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_guardian_8_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.108286+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.052364+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9564,7 +9260,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_kitten_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.109291+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.053358+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9738,7 +9434,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_original_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.109452+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.053513+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9912,7 +9608,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_fit_trim_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.109662+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.053706+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10082,7 +9778,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_guardian_8_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.109869+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.053901+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10234,6 +9930,172 @@
     "ash": 9.0
   },
   {
+    "pid": "6225876",
+    "name": "Ração para Gato Adulto Six Fish Orijen",
+    "brand": "Orijen",
+    "price": 37.74,
+    "unit_price_str": "20,97€/kg",
+    "unit_price_kg": 20.97,
+    "unit_price_l": null,
+    "pack_size": "emb. 1,8 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-six-fish-orijen-6225876.html",
+    "retailer": "Continente",
+    "ingredients": "Sardinha inteira fresca (18%), cavala inteira fresca (13%), pescada inteira fresca (8%), linguado fresco (6%), peixe-vermelho fresco (5%), linguado fresco (5%), cavala desidratada (5%), arenque desidratado (5%).",
+    "nutrition_raw": "Proteína bruta: 40.0%, Gordura bruta: 20.0%, Fibra bruta: 3.0%, Cinza bruta: 9.0%, Cálcio: 1.5%, Fósforo: 1.3%, Taurina: 0.3%",
+    "description": "Ajude o seu gato a prosperar com receitas ricas em proteínas que nutrem como a natureza pretende. Como carnívoros, os gatos modernos são semelhantes aos seus ancestrais e beneficiam com uma dieta Biologicamente Adequada, rica em proteínas e gordura proveniente de uma variedade de ingredientes animais. A receita ORIJEN Six Fish é feita com peixes, órgãos e ossos comestíveis de cavala inteira crua, arenque inteiro, solha, sardinha e pescada prateada. Com ricas inclusões de animais Wholeprey, as receitas ORIJEN são feitas com as partes mais densas em nutrientes e suculentas da presa para fornecer a nutrição de que os gatos precisam. Ótima digestão, Níveis de energia estáveis, Pele e pelo saudáveis, Articulações protegidas, Sitema imunitário fortalecido, Fezes firmes e em menor quantidade, Bem-estar geral e uma vida mais feliz",
+    "raw_ingredients": "Sardinha crua inteira (28%), pescada inteira crua (7%), cavala inteira crua (6%), linguado cru (5%), peixe-lobo inteiro cru (5%), solha inteira crua (5%), cavala desidratada (5%), arenque desidratado (5%), verdinho desidratado (5%), óleo de escamudo (5%), peixe branco desidratado (5%), sardinha desidratada (4%), óleo de girassol, lentilhas vermelhas inteiras, lentilhas verdes inteiras, ervilhas inteiras, fibra de lentilha, grão-de-bico inteiro, feijão catarino inteiro, amido de ervilha, alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, curgete fresca inteira, cenouras inteiras frescas, maçãs inteiras frescas, peras frescas inteiras, raiz de chicória desidratada, couve fresca, espinafres frescos, folhas de beterraba frescas, nabos frescos, arandos inteiros, mirtilos inteiros, bagas de saskatoon inteiras, curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
+    "raw_nutrition_raw": "Proteína bruta 42 % Matéria gorda bruta 20 % Cinza bruta 8 % Fibra bruta 3 % Teor de humidade 10 % Cálcio 1,4 % Fósforo 1,1 % Ácidos gordos Ómega-6 2,5 % Ácidos gordos Ómega-3 1,8 % DHA / EPA 1,8 % / 1 % Taurina - 0,25% Magnésio 0,09% ph 5",
+    "raw_classification": "complete",
+    "formulation_id": "orijen_six_fish_cat_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.043400+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "6225876",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 40.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 20.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 9.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 3.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.3,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 0.3,
+        "unit": "%",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.15
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Sardinha inteira fresca (18%)",
+    "meat_pct": 49,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": false,
+    "composition_ingredient_count": 8,
+    "animal_species_count": 4,
+    "is_extreme_complexity": false,
+    "value_ratio": 3.77,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "protein": 40.0,
+    "fat": 20.0,
+    "carbs": 20.0,
+    "shared_assessment": {
+      "formulation_id": "orijen_six_fish_cat_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (49%)",
+        6
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (20.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.15)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Complexidade (8 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (20.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 3.0,
+    "ash": 9.0
+  },
+  {
     "pid": "7646588",
     "name": "Ração para Gato Júnior Orijen",
     "brand": "Orijen",
@@ -10252,7 +10114,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_kitten_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.110031+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.054050+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10426,7 +10288,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_original_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.110242+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.054241+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10580,6 +10442,180 @@
     ],
     "fiber": 3.0,
     "ash": 8.0
+  },
+  {
+    "pid": "6225878",
+    "name": "Ração para Gato Adulto Regional Red Orijen",
+    "brand": "Orijen",
+    "price": 42.76,
+    "unit_price_str": "23,76€/kg",
+    "unit_price_kg": 23.76,
+    "unit_price_l": null,
+    "pack_size": "emb. 1,8 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-adulto-regional-red-orijen-6225878.html",
+    "retailer": "Continente",
+    "ingredients": "Vaca fresca (11%), javali fresco (8%), borrego fresco (8%), fígado de vaca fresco (7%), sardinha inteira fresca (6%), porco fresco (5%), fígado de javali fresco (5%), carne de borrego desidratada (4%), carne de vaca desidratada (4%).",
+    "nutrition_raw": "Proteína bruta: 40.0%, Gordura bruta: 20.0%, Fibra bruta: 3.0%, Cinza bruta: 9.5%, Cálcio: 2.1%, Fósforo: 1.4%, Taurina: 0.2%",
+    "description": "Ajude o seu gato a prosperar com receitas ricas em proteínas que nutrem como a natureza pretende. Como carnívoros, os gatos modernos são semelhantes aos seus ancestrais e beneficiam com uma dieta Biologicamente Adequada, rica em proteínas e gordura proveniente de uma variedade de ingredientes animais. A receita ORIJEN Regional Red é feita com carne, órgãos, cartilagem e osso comestível de carne bovina fresca ou crua criada em ranchos, porco Yorkshire, cavala inteira, javali, cabra Boer e cordeiro. Com ricas inclusões de animais Wholeprey, as receitas ORIJEN são feitas com as partes mais densas em nutrientes e suculentas da presa para fornecer a nutrição de que os gatos precisam. Ótima digestão, Níveis de energia estáveis, Pele e pelo saudáveis, Articulações protegidas, Sitema imunitário fortalecido, Fezes firmes e em menor quantidade, Bem-estar geral e uma vida mais feliz",
+    "raw_ingredients": "Carne de vaca crua (11%), sardinha crua inteira (11%), javali selvagem cru (5%), bisonte cru (5%), borrego cru (5%), porco cru (5%), fígado de vaca cru (4%), fígado de porco cru (4%), ovos frescos (4%), borrego desidratado (4%), carne de vaca desidratada (4%), arenque desidratado (4%), sardinha desidratada (4%), carneiro desidratado (4%), porco desidratado (4%), óleo de canola, lentilhas vermelhas inteiras, ervilhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, amido de ervilha, fígado de borrego cru (2%), peixe branco desidratado (2%), óleo de escamudo (2%), feijão catarino inteiro, feijão branco, fibra de lentilha, rim de borrego cru (0,5%), tripa de borrego crua (0,5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, curgete fresca inteira.",
+    "raw_nutrition_raw": "proteína bruta (mín.) 40%, teor de gordura (mín.) 20%, matéria inorgânica (máx.) 9,5%, fibra bruta (máx.) 3%, umidade (máx.) 10%, cálcio ( min.) 2,1%, fósforo (min.) 1,6%, magnésio (máx.) 0,1%, taurina (min.) 0,2%, ácidos graxos ômega-3 * (min.) 1,1%, ácidos graxos ômega-6 * ( min.) 2,5%, DHA (ácido docosahexaenóico) (min.) 0,25%, EPA (ácido eicosapentaenóico) (min.) 0,2%",
+    "raw_classification": "complete",
+    "formulation_id": "orijen_regional_red_cat_dry",
+    "is_reconciled": true,
+    "reconciliation_timestamp": "2026-12-06T10:45:21.043555+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "reconciliation_sources": {
+      "retailer": "continente",
+      "pid": "6225878",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 40.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 20.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 9.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 3.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 2.1,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.4,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 0.2,
+        "unit": "%",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.5
+    },
+    "score": 79,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Vaca fresca (11%)",
+    "meat_pct": 50,
+    "is_grain_free": true,
+    "has_grains": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": true,
+    "composition_ingredient_count": 9,
+    "animal_species_count": 4,
+    "is_extreme_complexity": false,
+    "value_ratio": 3.32,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "protein": 40.0,
+    "fat": 20.0,
+    "carbs": 19.5,
+    "shared_assessment": {
+      "formulation_id": "orijen_regional_red_cat_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (50%)",
+        6
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (19.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.5)",
+        4
+      ],
+      [
+        "Fósforo elevado (1.4%)",
+        -8
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -9
+      ],
+      [
+        "Complexidade (9 ingr., 4 esp.)",
+        -3
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (20.0%)",
+        "cap 79"
+      ]
+    ],
+    "fiber": 3.0,
+    "ash": 9.5
   },
   {
     "pid": "7306678",
@@ -10768,7 +10804,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_guardian_8_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.110607+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.054587+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10938,7 +10974,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_gastrointestinal_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.110834+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.054784+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11096,7 +11132,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_gastrointestinal_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.110978+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.054923+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -12010,7 +12046,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_senior_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.112080+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.056145+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13044,7 +13080,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.113671+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.057652+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13190,7 +13226,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.113850+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.057796+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13340,7 +13376,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_junior_frango_ovos_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.113999+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.057942+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13494,7 +13530,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_premium_esterilizado_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.114355+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.058293+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13652,7 +13688,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.114552+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.058479+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13806,7 +13842,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.114728+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.058663+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13964,7 +14000,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.114897+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.058845+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14122,7 +14158,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_junior_frango_ovos_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.115103+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.059033+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14276,7 +14312,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_junior_frango_ovos_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.115302+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.059228+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14578,7 +14614,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_senior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.115690+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.059611+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14732,7 +14768,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.115823+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.059756+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14882,7 +14918,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.115965+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.059897+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15028,7 +15064,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.116105+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060027+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15178,7 +15214,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.116296+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060215+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15332,7 +15368,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.116465+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060397+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15490,7 +15526,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.116639+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060540+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15644,7 +15680,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.116795+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060677+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15790,7 +15826,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.116946+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060819+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15940,7 +15976,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.117084+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.060949+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -16086,7 +16122,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.117224+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.061082+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -16236,7 +16272,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.117354+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.061223+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -17398,7 +17434,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.119236+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.063080+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -17552,7 +17588,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.119429+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.063276+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -17706,7 +17742,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.119634+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.063459+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -19004,7 +19040,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.121733+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.065497+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -19150,7 +19186,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.121871+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.065639+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -21892,7 +21928,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.126440+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070070+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22046,7 +22082,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.126583+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070208+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22200,7 +22236,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_senior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.126731+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070337+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22354,7 +22390,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_senior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.126862+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070464+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22508,7 +22544,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.127000+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070591+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22654,7 +22690,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.127140+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070718+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22800,7 +22836,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.127318+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.070889+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23242,7 +23278,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_pro_plus_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.127961+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.071469+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23400,7 +23436,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_pro_plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.128104+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.071599+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23702,7 +23738,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_premium_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.128707+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.072144+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23984,7 +24020,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_peru_menta_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.129095+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.072508+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24134,7 +24170,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.129233+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.072635+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24556,7 +24592,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.129862+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.073228+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24854,7 +24890,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.130255+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.073610+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -25004,7 +25040,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.130405+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.073758+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -25854,7 +25890,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.131807+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.075104+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26140,7 +26176,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.132174+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.075459+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26286,7 +26322,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.132309+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.075586+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26432,7 +26468,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.132445+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.075719+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27666,7 +27702,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.134369+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.077619+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27812,7 +27848,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.134511+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.077760+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27958,7 +27994,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.134650+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.077884+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28104,7 +28140,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.134786+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078011+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28250,7 +28286,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.134927+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078148+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28396,7 +28432,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.135125+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078340+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28538,7 +28574,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.135310+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078513+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28680,7 +28716,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_adulto_frango_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.135457+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078663+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28830,7 +28866,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.135626+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078815+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28980,7 +29016,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_adulto_frango_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.135776+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.078962+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29130,7 +29166,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.135921+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.079106+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29280,7 +29316,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_adulto_frango_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.136072+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.079257+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29430,7 +29466,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.136223+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.079393+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -30240,7 +30276,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_renal_oxalate_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.137658+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.080777+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -30390,7 +30426,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_renal_oxalate_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.137803+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.080920+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -31480,7 +31516,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.138970+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.082832+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -34442,7 +34478,7 @@
     "raw_classification": "complete",
     "formulation_id": "purina_friskies_adult_vaca_frango_legumes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.145142+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.088016+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -34596,7 +34632,7 @@
     "raw_classification": "complete",
     "formulation_id": "purina_friskies_adult_vaca_frango_legumes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.145544+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.088383+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -34746,7 +34782,7 @@
     "raw_classification": "complete",
     "formulation_id": "purina_friskies_adult_vaca_frango_legumes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.145929+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.088752+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35036,7 +35072,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.146356+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089148+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35182,7 +35218,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.146502+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089282+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35328,7 +35364,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.146647+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089415+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35474,7 +35510,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.146787+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089560+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35620,7 +35656,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.146924+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089704+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35766,7 +35802,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.147066+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089848+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35912,7 +35948,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.147209+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.089979+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -36914,7 +36950,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_adulto_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.148938+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.091677+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -37068,7 +37104,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_delicious_peixes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.149122+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.091855+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -37222,7 +37258,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_delicious_aves_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:40:02.149312+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:45:21.092020+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,

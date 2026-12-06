@@ -174,188 +174,6 @@
     "conf": false
   },
   {
-    "id": "8872249",
-    "n": "Ração para Gato Adulto Mini Carne Vermelha Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 24.64,
-    "pkg": null,
-    "fi": "Carne fresca de javali (20%)",
-    "fresh": true,
-    "meat_pct": 53,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 95,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 16.0,
-    "fib": 2.5,
-    "ash": 8.0,
-    "carb": 29.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (53%)",
-        6
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura moderada (16.0%)",
-        1
-      ],
-      [
-        "Hidratos equilibrados (29.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-mini-carne-vermelha-wilder-purenatural-8872249",
-    "r": "ZU",
-    "fid": "purenatural_wilder_carne_vermelha_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "8872248",
-    "n": "Ração para Gato Adulto Carne Vermelha Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 39.09,
-    "pkg": null,
-    "fi": "Carne fresca de javali (20%)",
-    "fresh": true,
-    "meat_pct": 53,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 95,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 16.0,
-    "fib": 2.5,
-    "ash": 8.0,
-    "carb": 29.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Bom teor de carne (53%)",
-        6
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura moderada (16.0%)",
-        1
-      ],
-      [
-        "Hidratos equilibrados (29.5%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -13
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248",
-    "r": "ZU",
-    "fid": "purenatural_wilder_carne_vermelha_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "8031173",
     "n": "Ração para Gato Esterilizado Just Grain Free Ownat",
     "b": "Ownat",
@@ -443,101 +261,6 @@
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-just-grain-free-ownat-8031173",
     "r": "ZU",
     "fid": "ownat_just_grain_free_sterilized_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "7630689",
-    "n": "Ração para Gato Adulto Wild Instinct Natural Greatness",
-    "b": "Natural Greatness",
-    "p": 49.89,
-    "pkg": 8.32,
-    "fi": "Carne fresca de frango (40%)",
-    "fresh": true,
-    "meat_pct": 75,
-    "k": true,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 94,
-    "vr": 11.3,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 41.0,
-    "fat": 21.0,
-    "fib": 1.5,
-    "ash": 7.2,
-    "carb": 21.3,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        18
-      ],
-      [
-        "Teor elevado de carne (75%)",
-        12
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (21.3%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.2%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -29
-      ],
-      [
-        "Complexidade (9 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689",
-    "r": "ZU",
-    "fid": "natural_greatness_wild_instinct_dry",
     "rec": true,
     "conf": false
   },
@@ -809,85 +532,6 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-author-grain-free-frango-ownat-8031179",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7723265",
-    "n": "Ração para Gato Adulto Borrego Purina Pro Plan",
-    "b": "Purina Pro Plan",
-    "p": 25.41,
-    "pkg": 8.47,
-    "fi": "Carne e subprodutos animais (carne de porco e de aves)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": false,
-    "t": "Tier S (Ultra-Premium)",
-    "s": 80,
-    "vr": 9.45,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 55.0,
-    "fat": 19.0,
-    "fib": 1.0,
-    "ash": 8.5,
-    "carb": 8.5,
-    "cb": "<=15% (Baixo / Ideal) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 2,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -5
-      ],
-      [
-        "Fórmula simples e limpa (2 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína excelente (55.0%)",
-        12
-      ],
-      [
-        "Gordura fora do limite seguro (19.0%)",
-        -9
-      ],
-      [
-        "Hidratos baixos (8.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-borrego-purina-pro-plan-7723265",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -1507,6 +1151,188 @@
     "conf": false
   },
   {
+    "id": "7630689",
+    "n": "Ração para Gato Adulto Wild Instinct Natural Greatness",
+    "b": "Natural Greatness",
+    "p": 49.89,
+    "pkg": 8.32,
+    "fi": "Carne fresca de frango (40%)",
+    "fresh": true,
+    "meat_pct": 75,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 9.5,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 41.0,
+    "fat": 21.0,
+    "fib": 1.5,
+    "ash": 7.2,
+    "carb": 21.3,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Teor elevado de carne (75%)",
+        12
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (21.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (21.3%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.2%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -23
+      ],
+      [
+        "Complexidade (9 ingr., 3 esp.)",
+        -1
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (21.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-wild-instinct-natural-greatness-7630689",
+    "r": "ZU",
+    "fid": "natural_greatness_wild_instinct_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7723265",
+    "n": "Ração para Gato Adulto Borrego Purina Pro Plan",
+    "b": "Purina Pro Plan",
+    "p": 25.41,
+    "pkg": 8.47,
+    "fi": "Carne e subprodutos animais (carne de porco e de aves)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": 9.33,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 55.0,
+    "fat": 19.0,
+    "fib": 1.0,
+    "ash": 8.5,
+    "carb": 8.5,
+    "cb": "<=15% (Baixo / Ideal) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 2,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -5
+      ],
+      [
+        "Fórmula simples e limpa (2 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína excelente (55.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (8.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (19.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-borrego-purina-pro-plan-7723265",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "8642838",
     "n": "Ração para Gato Júnior Pato Purenatural",
     "b": "Purenatural",
@@ -1571,8 +1397,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (28.5%)",
@@ -2568,8 +2394,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.5%)",
@@ -3142,8 +2968,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (20.8%)",
@@ -3159,7 +2985,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -7
+        -1
       ],
       [
         "Limite Tier A (máx. 79): Amidos/proteínas fracionadas",
@@ -3502,6 +3328,196 @@
     "conf": false
   },
   {
+    "id": "8872249",
+    "n": "Ração para Gato Adulto Mini Carne Vermelha Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 24.64,
+    "pkg": null,
+    "fi": "Carne fresca de javali (20%)",
+    "fresh": true,
+    "meat_pct": 53,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": null,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 16.0,
+    "fib": 2.5,
+    "ash": 8.0,
+    "carb": 29.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (53%)",
+        6
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (29.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-mini-carne-vermelha-wilder-purenatural-8872249",
+    "r": "ZU",
+    "fid": "purenatural_wilder_carne_vermelha_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8872248",
+    "n": "Ração para Gato Adulto Carne Vermelha Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 39.09,
+    "pkg": null,
+    "fi": "Carne fresca de javali (20%)",
+    "fresh": true,
+    "meat_pct": 53,
+    "k": false,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 79,
+    "vr": null,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 16.0,
+    "fib": 2.5,
+    "ash": 8.0,
+    "carb": 29.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        18
+      ],
+      [
+        "Bom teor de carne (53%)",
+        6
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura moderada (16.0%)",
+        1
+      ],
+      [
+        "Hidratos equilibrados (29.5%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -13
+      ],
+      [
+        "Limite Tier A (máx. 79): Gordura > 15% (16.0%)",
+        "cap 79"
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248",
+    "r": "ZU",
+    "fid": "purenatural_wilder_carne_vermelha_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "8375243",
     "n": "Ração para Gato Júnior Frango Smaak",
     "b": "Smaak",
@@ -3560,6 +3576,10 @@
       [
         "Proteína ideal (38.0%)",
         7
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (23.5%)",
@@ -3743,85 +3763,6 @@
     "conf": false
   },
   {
-    "id": "5757979",
-    "n": "Ração para Gato Júnior Frango Libra",
-    "b": "Libra",
-    "p": 8.03,
-    "pkg": 5.35,
-    "fi": "Carnes e subprodutos animais (frango 18%)",
-    "fresh": false,
-    "meat_pct": 18,
-    "k": true,
-    "st": false,
-    "t": "Tier A (Excelente / Alto Teor Carne)",
-    "s": 75,
-    "vr": 14.02,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 41.0,
-    "fat": 18.0,
-    "fib": 2.0,
-    "ash": 7.0,
-    "carb": 24.0,
-    "cb": "15-25% (Moderado)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 7,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -5
-      ],
-      [
-        "Fórmula simples e limpa (7 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos baixos (24.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.4)",
-        4
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-libra-5757979",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "7306926",
     "n": "Ração para Gato Adulto Bountiful Catch Acana",
     "b": "Acana",
@@ -3921,6 +3862,168 @@
     "conf": false
   },
   {
+    "id": "3690303",
+    "n": "Ração para Gato Júnior Frango Purina Cat Chow",
+    "b": "Purina Cat Chow",
+    "p": 8.0,
+    "pkg": 5.33,
+    "fi": "Carnes e subprodutos animais (33%, dos quais 14% Frango)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 66,
+    "vr": 12.38,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 40.0,
+    "fat": 12.0,
+    "fib": 2.5,
+    "ash": 8.5,
+    "carb": 29.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -5
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos equilibrados (29.0%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-purina-cat-chow-458154",
+    "r": "ZU",
+    "fid": "cat_chow_junior_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "5757979",
+    "n": "Ração para Gato Júnior Frango Libra",
+    "b": "Libra",
+    "p": 8.03,
+    "pkg": 5.35,
+    "fi": "Carnes e subprodutos animais (frango 18%)",
+    "fresh": false,
+    "meat_pct": 18,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 65,
+    "vr": 12.15,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 41.0,
+    "fat": 18.0,
+    "fib": 2.0,
+    "ash": 7.0,
+    "carb": 24.0,
+    "cb": "15-25% (Moderado)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 7,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -5
+      ],
+      [
+        "Fórmula simples e limpa (7 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos baixos (24.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.4)",
+        4
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-libra-5757979",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "8872236",
     "n": "Ração para Gato Kitten Pato Purenatural",
     "b": "Purenatural",
@@ -3985,8 +4088,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos moderados-altos (32.5%)",
@@ -4621,89 +4724,6 @@
     "conf": false
   },
   {
-    "id": "3690303",
-    "n": "Ração para Gato Júnior Frango Purina Cat Chow",
-    "b": "Purina Cat Chow",
-    "p": 8.0,
-    "pkg": 5.33,
-    "fi": "Carnes e subprodutos animais (33%, dos quais 14% Frango)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier B (Médio-Alto / Boa Relação)",
-    "s": 54,
-    "vr": 10.13,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 40.0,
-    "fat": 12.0,
-    "fib": 2.5,
-    "ash": 8.5,
-    "carb": 29.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -5
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (29.0%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-purina-cat-chow-458154",
-    "r": "ZU",
-    "fid": "cat_chow_junior_frango_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "8045096",
     "n": "Ração para Gato Adulto Hypoallergenic Ovo e Insetos Hill'S Science Plan",
     "b": "Hill's Science Plan",
@@ -4926,8 +4946,8 @@
         -16
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (34.0%)",
@@ -5175,8 +5195,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.0%)",
@@ -5436,6 +5456,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -5689,6 +5713,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.0%)",
         12
       ],
@@ -5699,10 +5727,6 @@
       [
         "Rácio Ca:P ideal (1.18)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -5863,8 +5887,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -6310,8 +6334,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -7168,8 +7192,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -7251,8 +7275,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (15.8%)",
-        5
+        "Gordura moderada (15.8%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.8%)",
@@ -7421,6 +7445,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.0%)",
         12
       ],
@@ -7431,10 +7459,6 @@
       [
         "Rácio Ca:P ideal (1.18)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -8046,8 +8070,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (15.5%)",
@@ -8063,85 +8087,6 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-diabetes-management-purina-pro-plan-veterinary-diets-458142",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7735704",
-    "n": "Ração para Gato Júnior Mother & Babydog Royal Canin",
-    "b": "Royal Canin",
-    "p": 116.65,
-    "pkg": 11.67,
-    "fi": "proteínas de aves de capoeira desidratadas",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 4.2,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 25.0,
-    "fib": 1.7,
-    "ash": 7.3,
-    "carb": 24.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 16,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (24.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.3%)",
-        2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-mother-babydog-royal-canin-7735704",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -8643,8 +8588,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.5%)",
@@ -9161,8 +9106,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.0%)",
-        -3
+        "Gordura fora do limite seguro (23.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.7%)",
@@ -9465,89 +9410,6 @@
     "conf": false
   },
   {
-    "id": "7400259",
-    "n": "Ração para Gato Júnior Live Clear Peru Purina Pro Plan",
-    "b": "Purina Pro Plan",
-    "p": 18.89,
-    "pkg": 13.49,
-    "fi": "Peru (16%)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 3.63,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 20.0,
-    "fib": 1.5,
-    "ash": 7.5,
-    "carb": 23.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 16,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Hidratos baixos (23.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-live-clear-peru-purina-pro-plan-7400259",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "7400260",
     "n": "Ração para Gato Adulto Esterilizado Live Clear Peru Purina Pro Plan",
     "b": "Purina Pro Plan",
@@ -9807,93 +9669,6 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-ageing-7-live-clear-peru-purina-pro-plan-7400262",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "3691476",
-    "n": "Ração para Gato Júnior Royal Canin",
-    "b": "Royal Canin",
-    "p": 6.37,
-    "pkg": 13.54,
-    "fi": "proteínas de aves desidratadas",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 3.62,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 18.0,
-    "fib": 2.3,
-    "ash": 7.7,
-    "carb": 28.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 19,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (28.0%)",
-        4
-      ],
-      [
-        "Cinza mineral equilibrada (7.7%)",
-        2
-      ],
-      [
-        "Complexidade (19 ingr., 0 esp.)",
-        -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-royal-canin-458158",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -10597,8 +10372,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.5%)",
-        -3
+        "Gordura fora do limite seguro (23.5%)",
+        -9
       ],
       [
         "Hidratos baixos (21.1%)",
@@ -10834,6 +10609,93 @@
     "conf": false
   },
   {
+    "id": "5453982",
+    "n": "Ração para Gato Esterilizado Júnior Royal Canin",
+    "b": "Royal Canin",
+    "p": 6.37,
+    "pkg": 15.93,
+    "fi": "proteínas de aves desidratadas",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": true,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 49,
+    "vr": 3.08,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 34.0,
+    "fat": 12.0,
+    "fib": 9.8,
+    "ash": 7.4,
+    "carb": 28.8,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos equilibrados (28.8%)",
+        4
+      ],
+      [
+        "Fibra excessiva (9.8%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (7.4%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.09)",
+        4
+      ],
+      [
+        "Complexidade (20 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-junior-royal-canin-458144",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "5450209",
     "n": "Ração para Gato Fibre Response Royal Canin Veterinary Diets",
     "b": "Royal Canin Veterinary Diets",
@@ -10925,39 +10787,39 @@
     "conf": false
   },
   {
-    "id": "3691470",
-    "n": "Ração para Gato First Age Mother & Babycat Royal Canin",
+    "id": "3691472",
+    "n": "Ração para Gato Adulto Pelo e Pele Royal Canin",
     "b": "Royal Canin",
-    "p": 6.55,
-    "pkg": 16.38,
-    "fi": "proteínas de aves de capoeira desidratadas",
+    "p": 6.63,
+    "pkg": 16.58,
+    "fi": "Proteína de carne de aves (desidratada)",
     "fresh": false,
     "meat_pct": null,
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
     "s": 49,
-    "vr": 2.99,
+    "vr": 2.96,
     "ir": true,
     "ur": [],
     "gf": false,
     "grn": true,
     "sug": false,
     "fr": false,
-    "cg": true,
+    "cg": false,
     "col": false,
-    "tau": false,
+    "tau": true,
     "omg": true,
     "org": false,
-    "prot": 34.0,
-    "fat": 25.0,
-    "fib": 1.7,
-    "ash": 7.3,
-    "carb": 24.0,
-    "cb": "15-25% (Moderado) (Est.)",
+    "prot": 30.0,
+    "fat": 15.0,
+    "fib": 4.1,
+    "ash": 8.1,
+    "carb": 37.3,
+    "cb": ">35% (Muito Alto)",
     "simp": false,
     "ext": false,
-    "comp_cnt": 16,
+    "comp_cnt": 17,
     "sp_cnt": 0,
     "sb": [
       [
@@ -10973,31 +10835,43 @@
         -16
       ],
       [
-        "Glúten/proteína de milho",
-        -12
+        "Taurina declarada",
+        3
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         3
       ],
       [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
+        "Proteína baixa (30.0%)",
+        -8
       ],
       [
-        "Hidratos baixos (24.0%)",
-        12
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
-        "Cinza mineral equilibrada (7.3%)",
+        "Excesso de amido/hidratos (37.3%)",
+        -14
+      ],
+      [
+        "Fibra ideal (4.1%)",
         2
       ],
       [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
+        "Cinza mineral equilibrada (8.1%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.04)",
+        4
       ]
     ],
-    "u": "https://www.zu.pt/products/racao-para-gato-first-age-mother-babycat-royal-canin-458145",
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-pelo-e-pele-royal-canin-458122",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -11091,93 +10965,6 @@
     "conf": false
   },
   {
-    "id": "3691469",
-    "n": "Ração para Gato Júnior Persa Royal Canin",
-    "b": "Royal Canin",
-    "p": 6.82,
-    "pkg": 17.05,
-    "fi": "Proteínas de aves desidratadas",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 2.87,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 32.0,
-    "fat": 22.0,
-    "fib": 2.8,
-    "ash": 7.9,
-    "carb": 27.3,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína baixa (32.0%)",
-        -8
-      ],
-      [
-        "Gordura muito alta Júnior (22.0%)",
-        -3
-      ],
-      [
-        "Hidratos equilibrados (27.3%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.9%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.2)",
-        4
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-persa-royal-canin-458157",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "5454192",
     "n": "Ração para Gato Júnior British Shorthair Royal Canin",
     "b": "Royal Canin",
@@ -11238,6 +11025,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.8%)",
         12
       ],
@@ -11248,10 +11039,6 @@
       [
         "Complexidade (21 ingr., 0 esp.)",
         -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-british-shorthair-royal-canin-5454192",
@@ -11325,8 +11112,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (30.9%)",
@@ -11610,8 +11397,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.7%)",
-        -3
+        "Gordura fora do limite seguro (21.7%)",
+        -9
       ],
       [
         "Hidratos baixos (22.4%)",
@@ -11811,40 +11598,40 @@
     "conf": false
   },
   {
-    "id": "3691472",
-    "n": "Ração para Gato Adulto Pelo e Pele Royal Canin",
-    "b": "Royal Canin",
-    "p": 6.63,
-    "pkg": 16.58,
-    "fi": "Proteína de carne de aves (desidratada)",
+    "id": "7400259",
+    "n": "Ração para Gato Júnior Live Clear Peru Purina Pro Plan",
+    "b": "Purina Pro Plan",
+    "p": 18.89,
+    "pkg": 13.49,
+    "fi": "Peru (16%)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 16,
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
     "s": 48,
-    "vr": 2.9,
+    "vr": 3.56,
     "ir": true,
     "ur": [],
     "gf": false,
     "grn": true,
     "sug": false,
-    "fr": false,
-    "cg": false,
+    "fr": true,
+    "cg": true,
     "col": false,
-    "tau": true,
+    "tau": false,
     "omg": true,
     "org": false,
-    "prot": 30.0,
-    "fat": 15.0,
-    "fib": 4.1,
-    "ash": 8.1,
-    "carb": 37.3,
-    "cb": ">35% (Muito Alto)",
+    "prot": 40.0,
+    "fat": 20.0,
+    "fib": 1.5,
+    "ash": 7.5,
+    "carb": 23.0,
+    "cb": "15-25% (Moderado) (Est.)",
     "simp": false,
     "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 0,
+    "comp_cnt": 16,
+    "sp_cnt": 2,
     "sb": [
       [
         "Base inicial",
@@ -11859,43 +11646,35 @@
         -16
       ],
       [
-        "Taurina declarada",
-        3
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         3
       ],
       [
-        "Proteína baixa (30.0%)",
-        -8
+        "Proteína excelente (40.0%)",
+        12
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
-        "Excesso de amido/hidratos (37.3%)",
-        -14
+        "Hidratos baixos (23.0%)",
+        12
       ],
       [
-        "Fibra ideal (4.1%)",
+        "Cinza mineral equilibrada (7.5%)",
         2
-      ],
-      [
-        "Cinza mineral equilibrada (8.1%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.04)",
-        4
       ]
     ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-pelo-e-pele-royal-canin-458122",
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-live-clear-peru-purina-pro-plan-7400259",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -12550,6 +12329,89 @@
     "conf": false
   },
   {
+    "id": "3691469",
+    "n": "Ração para Gato Júnior Persa Royal Canin",
+    "b": "Royal Canin",
+    "p": 6.82,
+    "pkg": 17.05,
+    "fi": "Proteínas de aves desidratadas",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 46,
+    "vr": 2.7,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 32.0,
+    "fat": 22.0,
+    "fib": 2.8,
+    "ash": 7.9,
+    "carb": 27.3,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 17,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína baixa (32.0%)",
+        -8
+      ],
+      [
+        "Gordura fora do limite seguro (22.0%)",
+        -9
+      ],
+      [
+        "Hidratos equilibrados (27.3%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.9%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        4
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-persa-royal-canin-458157",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "7992365",
     "n": "Ração para Gato Classic Hairball Ownat",
     "b": "Ownat",
@@ -12712,6 +12574,89 @@
     "conf": false
   },
   {
+    "id": "3691476",
+    "n": "Ração para Gato Júnior Royal Canin",
+    "b": "Royal Canin",
+    "p": 6.37,
+    "pkg": 13.54,
+    "fi": "proteínas de aves desidratadas",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 45,
+    "vr": 3.32,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 18.0,
+    "fib": 2.3,
+    "ash": 7.7,
+    "carb": 28.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 19,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (28.0%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.7%)",
+        2
+      ],
+      [
+        "Complexidade (19 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-royal-canin-458158",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "7416737",
     "n": "Ração para Gato Adulto Sphynx 33 Royal Canin",
     "b": "Royal Canin",
@@ -12789,6 +12734,156 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-sphynx-33-royal-canin-7416737",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "7735704",
+    "n": "Ração para Gato Júnior Mother & Babydog Royal Canin",
+    "b": "Royal Canin",
+    "p": 116.65,
+    "pkg": 11.67,
+    "fi": "proteínas de aves de capoeira desidratadas",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 44,
+    "vr": 3.77,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 34.0,
+    "fat": 25.0,
+    "fib": 1.7,
+    "ash": 7.3,
+    "carb": 24.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 16,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (25.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (24.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        2
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-mother-babydog-royal-canin-7735704",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "3691470",
+    "n": "Ração para Gato First Age Mother & Babycat Royal Canin",
+    "b": "Royal Canin",
+    "p": 6.55,
+    "pkg": 16.38,
+    "fi": "proteínas de aves de capoeira desidratadas",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 44,
+    "vr": 2.69,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 34.0,
+    "fat": 25.0,
+    "fib": 1.7,
+    "ash": 7.3,
+    "carb": 24.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 16,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (25.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (24.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        2
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-first-age-mother-babycat-royal-canin-458145",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -13876,93 +13971,6 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-british-shorthair-royal-canin-5454119",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "5453982",
-    "n": "Ração para Gato Esterilizado Júnior Royal Canin",
-    "b": "Royal Canin",
-    "p": 6.37,
-    "pkg": 15.93,
-    "fi": "proteínas de aves desidratadas",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": true,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 37,
-    "vr": 2.32,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 12.0,
-    "fib": 9.8,
-    "ash": 7.4,
-    "carb": 28.8,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (28.8%)",
-        4
-      ],
-      [
-        "Fibra excessiva (9.8%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (7.4%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.09)",
-        4
-      ],
-      [
-        "Complexidade (20 ingr., 0 esp.)",
-        -2
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-junior-royal-canin-458144",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -15870,93 +15878,6 @@
     "conf": false
   },
   {
-    "id": "5997660",
-    "n": "Ração para Gato Obesity Management Purina Pro Plan Veterinary Diets",
-    "b": "Purina Pro Plan Veterinary Diets",
-    "p": 46.61,
-    "pkg": 9.32,
-    "fi": "Glúten de trigo",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 24,
-    "vr": 2.58,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 48.0,
-    "fat": 8.0,
-    "fib": 8.0,
-    "ash": 8.0,
-    "carb": 20.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (48.0%)",
-        12
-      ],
-      [
-        "Gordura baixa p/ crescimento (8.0%)",
-        -6
-      ],
-      [
-        "Hidratos baixos (20.0%)",
-        12
-      ],
-      [
-        "Fibra excessiva (8.0%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-obesity-management-purina-pro-plan-veterinary-diets-5997660",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "5450270",
     "n": "Ração para Gato Adulto Urinary S/O Royal Canin Veterinary Diets",
     "b": "Royal Canin Veterinary Diets",
@@ -16427,19 +16348,19 @@
     "conf": false
   },
   {
-    "id": "5997603",
-    "n": "Ração para Gato Adulto Obesity Management Purina Pro Plan Veterinary Diets",
+    "id": "5997660",
+    "n": "Ração para Gato Obesity Management Purina Pro Plan Veterinary Diets",
     "b": "Purina Pro Plan Veterinary Diets",
-    "p": 18.45,
-    "pkg": 12.3,
-    "fi": "glúten de trigo",
+    "p": 46.61,
+    "pkg": 9.32,
+    "fi": "Glúten de trigo",
     "fresh": false,
     "meat_pct": null,
     "k": true,
     "st": false,
     "t": "Tier D (Evitar / Baixa Qualidade)",
     "s": 21,
-    "vr": 1.71,
+    "vr": 2.25,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16448,14 +16369,14 @@
     "fr": false,
     "cg": true,
     "col": false,
-    "tau": false,
+    "tau": true,
     "omg": true,
     "org": false,
     "prot": 48.0,
     "fat": 8.0,
-    "fib": 7.5,
+    "fib": 8.0,
     "ash": 8.0,
-    "carb": 20.5,
+    "carb": 20.0,
     "cb": "15-25% (Moderado) (Est.)",
     "simp": false,
     "ext": false,
@@ -16479,6 +16400,10 @@
         -12
       ],
       [
+        "Taurina declarada",
+        3
+      ],
+      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         3
       ],
@@ -16487,15 +16412,15 @@
         12
       ],
       [
-        "Gordura baixa p/ crescimento (8.0%)",
-        -6
+        "Gordura fora do limite seguro (8.0%)",
+        -9
       ],
       [
-        "Hidratos baixos (20.5%)",
+        "Hidratos baixos (20.0%)",
         12
       ],
       [
-        "Fibra excessiva (7.5%)",
+        "Fibra excessiva (8.0%)",
         -4
       ],
       [
@@ -16503,7 +16428,90 @@
         2
       ]
     ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-obesity-management-purina-pro-plan-veterinary-diets-5997603",
+    "u": "https://www.zu.pt/products/racao-para-gato-obesity-management-purina-pro-plan-veterinary-diets-5997660",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "5923268",
+    "n": "Ração para Gato Adulto Urinary Frango Purina Pro Plan Veterinary Diets",
+    "b": "Purina Pro Plan Veterinary Diets",
+    "p": 17.42,
+    "pkg": 11.61,
+    "fi": "Arroz",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 21,
+    "vr": 1.81,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 1.5,
+    "ash": 8.0,
+    "carb": 35.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 16,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Excesso de amido/hidratos (35.5%)",
+        -14
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.0)",
+        4
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-purina-pro-plan-veterinary-diets-458135",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -16769,6 +16777,89 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-care-hill-s-prescription-diet-8044892",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "5997603",
+    "n": "Ração para Gato Adulto Obesity Management Purina Pro Plan Veterinary Diets",
+    "b": "Purina Pro Plan Veterinary Diets",
+    "p": 18.45,
+    "pkg": 12.3,
+    "fi": "glúten de trigo",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 18,
+    "vr": 1.46,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 48.0,
+    "fat": 8.0,
+    "fib": 7.5,
+    "ash": 8.0,
+    "carb": 20.5,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (48.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (8.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (20.5%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.5%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-obesity-management-purina-pro-plan-veterinary-diets-5997603",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -18000,6 +18091,176 @@
     "conf": false
   },
   {
+    "id": "5923274",
+    "n": "Ração para Gato Adulto Urinary Peixe Purina Pro Plan Veterinary Diets",
+    "b": "Purina Pro Plan Veterinary Diets",
+    "p": 17.42,
+    "pkg": 11.61,
+    "fi": "Arroz",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 13,
+    "vr": 1.12,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 1.5,
+    "ash": 8.0,
+    "carb": 35.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Excesso de amido/hidratos (35.5%)",
+        -14
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.0)",
+        4
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-peixe-purina-pro-plan-veterinary-diets-5923274",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "8378417",
+    "n": "Ração para Gato Gastroenteric Sensitive Affinity Advance Veterinary Diets",
+    "b": "Advance Veterinary Diets",
+    "p": 34.99,
+    "pkg": 12.72,
+    "fi": "Arroz (34%)",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 12,
+    "vr": 0.94,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 35.0,
+    "fat": 14.0,
+    "fib": 1.5,
+    "ash": 7.5,
+    "carb": 42.0,
+    "cb": ">35% (Muito Alto)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 13,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (14.0%)",
+        6
+      ],
+      [
+        "Excesso de amido/hidratos (42.0%)",
+        -14
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        4
+      ],
+      [
+        "Complexidade (13 ingr., 3 esp.)",
+        -1
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-gastroenteric-sensitive-affinity-advance-veterinary-diets-8378417",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "3690375",
     "n": "Ração para Gato Adulto Bolas de Pelo Frango Purina Cat Chow",
     "b": "Purina Cat Chow",
@@ -18069,89 +18330,6 @@
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-bolas-de-pelo-frango-purina-cat-chow-3690375",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8378417",
-    "n": "Ração para Gato Gastroenteric Sensitive Affinity Advance Veterinary Diets",
-    "b": "Advance Veterinary Diets",
-    "p": 34.99,
-    "pkg": 12.72,
-    "fi": "Arroz (34%)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 11,
-    "vr": 0.86,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 35.0,
-    "fat": 14.0,
-    "fib": 1.5,
-    "ash": 7.5,
-    "carb": 42.0,
-    "cb": ">35% (Muito Alto)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 13,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura ideal Júnior (14.0%)",
-        5
-      ],
-      [
-        "Excesso de amido/hidratos (42.0%)",
-        -14
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        4
-      ],
-      [
-        "Complexidade (13 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-gastroenteric-sensitive-affinity-advance-veterinary-diets-8378417",
     "r": "ZU",
     "fid": null,
     "rec": false,
@@ -19056,184 +19234,6 @@
     "conf": false
   },
   {
-    "id": "5923268",
-    "n": "Ração para Gato Adulto Urinary Frango Purina Pro Plan Veterinary Diets",
-    "b": "Purina Pro Plan Veterinary Diets",
-    "p": 17.42,
-    "pkg": 11.61,
-    "fi": "Arroz",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 10,
-    "vr": 0.86,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 1.5,
-    "ash": 8.0,
-    "carb": 35.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 16,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Excesso de amido/hidratos (35.5%)",
-        -14
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.0)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        1
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-purina-pro-plan-veterinary-diets-458135",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "5923274",
-    "n": "Ração para Gato Adulto Urinary Peixe Purina Pro Plan Veterinary Diets",
-    "b": "Purina Pro Plan Veterinary Diets",
-    "p": 17.42,
-    "pkg": 11.61,
-    "fi": "Arroz",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 10,
-    "vr": 0.86,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 1.5,
-    "ash": 8.0,
-    "carb": 35.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Excesso de amido/hidratos (35.5%)",
-        -14
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.0)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        9
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-peixe-purina-pro-plan-veterinary-diets-5923274",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "5923267",
     "n": "Ração para Gato Adulto Renal Function Purina Pro Plan Veterinary Diets",
     "b": "Purina Pro Plan Veterinary Diets",
@@ -19298,8 +19298,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Excesso de amido/hidratos (41.5%)",
@@ -19311,7 +19311,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        25
+        29
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-renal-function-purina-pro-plan-veterinary-diets-458126",
