@@ -506,7 +506,7 @@
       } else {
         content.innerHTML = `
           <p>
-            Para um gatinho em fase de crescimento rápido, a ração seca deve conter <strong>pelo menos 36–40% de proteína bruta</strong> e <strong>18–22% de matéria gorda</strong>. 
+            Para um gatinho em fase de crescimento rápido, a ração seca deve conter <strong>pelo menos 36–40% de proteína bruta</strong> e <strong>gordura equilibrada (11–15% ideal para estômagos sensíveis)</strong>, ajustando a dose diária para suprir as necessidades calóricas. 
             <strong>Evite rações para gatos adultos esterilizados</strong> nesta fase, pois têm restrição de gordura e calorias essenciais para o desenvolvimento esquelético e dos órgãos.
           </p>
         `;
@@ -803,17 +803,10 @@
       }
       if (p.fat != null) {
         let cls = BADGE_INFO, lbl = 'Moderada';
-        if (p.k) {
-          if (p.fat >= 14 && p.fat <= 18) { cls = BADGE_POS; lbl = 'Ideal Júnior'; }
-          else if (p.fat > 20) { cls = BADGE_WARN; lbl = 'Muito Alta'; }
-          else if (p.fat < 14) { cls = BADGE_WARN; lbl = 'Baixa Júnior'; }
-          else { cls = BADGE_INFO; lbl = 'Alta Júnior'; }
-        } else {
-          if (p.fat >= 11 && p.fat <= 15) { cls = BADGE_POS; lbl = 'Baixa/Ideal'; }
-          else if ((p.fat >= 9 && p.fat < 11) || (p.fat > 15 && p.fat <= 16)) { cls = BADGE_INFO; lbl = 'Moderada'; }
-          else if (p.fat > 16 && p.fat <= 18.5) { cls = BADGE_WARN; lbl = 'Elevada'; }
-          else { cls = BADGE_NEG; lbl = p.fat < 9 ? 'Muito Baixa' : 'Muito Alta'; }
-        }
+        if (p.fat >= 11 && p.fat <= 15) { cls = BADGE_POS; lbl = 'Baixa/Ideal'; }
+        else if ((p.fat >= 9 && p.fat < 11) || (p.fat > 15 && p.fat <= 16)) { cls = BADGE_INFO; lbl = 'Moderada'; }
+        else if (p.fat > 16 && p.fat <= 18.5) { cls = BADGE_WARN; lbl = 'Elevada'; }
+        else { cls = BADGE_NEG; lbl = p.fat < 9 ? 'Muito Baixa' : 'Muito Alta'; }
         pills.push(`<span class="px-1.5 py-0.5 rounded text-[10px] ${cls} font-medium">Gord ${p.fat}% • ${lbl}</span>`);
       }
       if (p.carb != null) {

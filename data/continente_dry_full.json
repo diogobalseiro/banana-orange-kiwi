@@ -18,7 +18,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_adult_grain_free_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.306457+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.086853+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -172,7 +172,7 @@
     "raw_classification": "complete",
     "formulation_id": "harper_bone_sterilised_fresh_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.298076+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.088570+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -334,7 +334,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_sensitive_indoor_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.294481+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.089115+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -496,7 +496,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_adult_grain_free_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.306629+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.089479+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -654,7 +654,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_adult_grain_free_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.306788+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.089833+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -766,8 +766,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (31.5%)",
@@ -780,6 +780,10 @@
       [
         "Cinza mineral equilibrada (8.5%)",
         2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -8
       ]
     ],
     "fiber": 3.0,
@@ -804,7 +808,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_sensitive_indoor_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.295079+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.090173+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -966,7 +970,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_realm_diet_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.294659+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.090511+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1132,7 +1136,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_wild_instinct_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.294800+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.090849+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1252,8 +1256,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.3%)",
@@ -1269,7 +1273,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -23
       ],
       [
         "Complexidade (9 ingr., 3 esp.)",
@@ -1298,7 +1302,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_realm_diet_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.294943+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.091206+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1464,7 +1468,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_wild_instinct_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.295213+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.091549+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1584,8 +1588,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.3%)",
@@ -1601,7 +1605,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -23
       ],
       [
         "Complexidade (9 ingr., 3 esp.)",
@@ -1630,7 +1634,7 @@
     "raw_classification": "complete",
     "formulation_id": "harper_bone_quinta_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.296157+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.092452+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1750,8 +1754,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -1767,7 +1771,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -10
+        -6
       ],
       [
         "Complexidade (7 ingr., 4 esp.)",
@@ -1796,7 +1800,7 @@
     "raw_classification": "complete",
     "formulation_id": "harper_bone_quinta_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.296494+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.093378+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1916,8 +1920,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -1933,7 +1937,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -10
+        -6
       ],
       [
         "Complexidade (7 ingr., 4 esp.)",
@@ -1962,7 +1966,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_six_fish_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.295413+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.093938+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2124,7 +2128,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_six_fish_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.295569+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.094335+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2286,7 +2290,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_regional_red_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.295730+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.094895+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2456,7 +2460,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_adult_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.308550+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.095705+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2910,150 +2914,6 @@
     ],
     "fiber": 4.5,
     "ash": 7.5
-  },
-  {
-    "pid": "8607605",
-    "name": "Ração para Gato Júnior Salmão Continente Pet Premium",
-    "brand": "Continente Pet Premium",
-    "price": 3.29,
-    "unit_price_str": "4,11€/kg",
-    "unit_price_kg": 4.11,
-    "unit_price_l": null,
-    "pack_size": "emb. 800 g",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
-    "retailer": "Continente",
-    "ingredients": "Carnes e derivados de animais (frango desidratado no mínimo 20%), cereais, pescados e derivados de pescado (salmão fresco no mínimo 15%), óleos e gorduras, extratos de proteínas vegetais, derivados de origem vegetal (lignocelulose, farinha de alfarroba), fibra de maçã, extrato da Yucca schidigera), substâncias minerais, leveduras (Saccharomyces cerevisiae 650 mg/kg) fonte de MOS).",
-    "nutrition_raw": "Aditivos nutricionais: Vitamina A 28000 UI, Vitamina D3 1850 UI; Vitamina E 370 mg. L-carnitina 30 mg, Taurina 2100 mg; Ferro (sulfato de ferro(II) monohidratado) 100 mg; Iodo (iodeto de potássio) 2 mg. Cobre (sulfato de cobre(II) pentahidratado) 12 mg; Manganês (óxido de manganês(II)) 8 mg; Zinco (óxido de zinco) 110 mg; Zinco quelado (quelato de zinco de hidrato de glicina sólido) 10 mg; Selénio (selenito de sódio) 0,2 mg. Aditivos tecnológicos: Antioxidantes e Acidificantes. Constituintes analíticos: Energia 3615 kcal/kg; Proteína Bruta 36,0%;  Fibra Bruta 2,5%; Matéria Gorda Bruta 17,0%; Cinza Bruta 8,5%; Humidade 10,0%",
-    "description": "Reforço Imunitário, Crescimento Equilibrado, Proteína Fresca, Suporte ao Coração e Cognição e Controlo da Glicémia graças à Taurina e ao Ómega 3.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Carnes e derivados de animais (frango desidratado no mínimo 20%), cereais, pescados e derivados de pescado (salmão fresco no mínimo 15%), óleos e gorduras, extratos de proteínas vegetais, derivados de origem vegetal (lignocelulose, farinha de alfarroba), fibra de maçã, extrato da Yucca schidigera), substâncias minerais, leveduras (Saccharomyces cerevisiae 650 mg/kg) fonte de MOS).",
-    "raw_nutrition_raw": "Aditivos nutricionais: Vitamina A 28000 UI, Vitamina D3 1850 UI; Vitamina E 370 mg. L-carnitina 30 mg, Taurina 2100 mg; Ferro (sulfato de ferro(II) monohidratado) 100 mg; Iodo (iodeto de potássio) 2 mg. Cobre (sulfato de cobre(II) pentahidratado) 12 mg; Manganês (óxido de manganês(II)) 8 mg; Zinco (óxido de zinco) 110 mg; Zinco quelado (quelato de zinco de hidrato de glicina sólido) 10 mg; Selénio (selenito de sódio) 0,2 mg. Aditivos tecnológicos: Antioxidantes e Acidificantes. Constituintes analíticos: Energia 3615 kcal/kg; Proteína Bruta 36,0%;  Fibra Bruta 2,5%; Matéria Gorda Bruta 17,0%; Cinza Bruta 8,5%; Humidade 10,0%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 36.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 17.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 10.0,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 8.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 2100.0,
-        "unit": "mg/kg",
-        "status": "valid"
-      },
-      "dm_pct": 90.0,
-      "protein_dmb": 40.0,
-      "fat_dmb": 18.9,
-      "carbs_nfe": 26.0,
-      "carbs_dmb": 28.9,
-      "ca_p_ratio": null
-    },
-    "score": 79,
-    "tier": "Tier A (Excelente / Alto Teor Carne)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carnes e derivados de animais (frango desidratado no mínimo 20%)",
-    "meat_pct": null,
-    "is_grain_free": false,
-    "has_grains": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": false,
-    "composition_ingredient_count": 8,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "value_ratio": 19.22,
-    "carb_band": "25-35% (Elevado)",
-    "protein": 36.0,
-    "fat": 17.0,
-    "carbs": 26.0,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (17.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (26.0%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 8.5
   },
   {
     "pid": "7391320",
@@ -3702,7 +3562,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_sterilised_sardinha_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.297721+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.098412+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -4796,7 +4656,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.299328+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.102991+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -4912,6 +4772,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -4950,7 +4814,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_adult_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.308713+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.103217+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -5116,7 +4980,7 @@
     "raw_classification": "complete",
     "formulation_id": "smaak_adult_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.308874+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.103372+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -5716,16 +5580,16 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.3%)",
         12
       ],
       [
         "Cinza mineral equilibrada (8.0%)",
         2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -5
       ],
       [
         "Complexidade (20 ingr., 2 esp.)",
@@ -5864,16 +5728,16 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.3%)",
         12
       ],
       [
         "Cinza mineral equilibrada (8.0%)",
         2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -5
       ],
       [
         "Complexidade (20 ingr., 2 esp.)",
@@ -5906,7 +5770,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_nature_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.309999+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.104466+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -6510,8 +6374,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -6528,10 +6392,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -7372,7 +7232,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_nature_no_grain_peru_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.301766+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.106399+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7534,7 +7394,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_original_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.301981+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.106604+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7708,7 +7568,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_fit_trim_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.302137+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.106767+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7992,8 +7852,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -8010,10 +7870,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -8160,8 +8016,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -8178,10 +8034,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -8882,7 +8734,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_guardian_8_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.303628+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.108286+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9712,7 +9564,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_kitten_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.304415+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.109291+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9836,6 +9688,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (20.0%)",
         12
       ],
@@ -9849,7 +9705,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -20
       ],
       [
         "Complexidade (8 ingr., 6 esp.)",
@@ -9882,7 +9738,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_original_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.304574+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.109452+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10056,7 +9912,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_fit_trim_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.304785+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.109662+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10226,7 +10082,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_guardian_8_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.304996+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.109869+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10396,7 +10252,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_kitten_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.305158+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.110031+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10520,6 +10376,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (20.0%)",
         12
       ],
@@ -10533,7 +10393,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -20
       ],
       [
         "Complexidade (8 ingr., 6 esp.)",
@@ -10566,7 +10426,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_original_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.305365+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.110242+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10908,7 +10768,7 @@
     "raw_classification": "complete",
     "formulation_id": "orijen_guardian_8_cat_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.305762+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.110607+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11078,7 +10938,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_gastrointestinal_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.306125+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.110834+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11236,7 +11096,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_gastrointestinal_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.306290+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.110978+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11521,6 +11381,146 @@
       ]
     ],
     "fiber": 5.0,
+    "ash": 8.5
+  },
+  {
+    "pid": "8607605",
+    "name": "Ração para Gato Júnior Salmão Continente Pet Premium",
+    "brand": "Continente Pet Premium",
+    "price": 3.29,
+    "unit_price_str": "4,11€/kg",
+    "unit_price_kg": 4.11,
+    "unit_price_l": null,
+    "pack_size": "emb. 800 g",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
+    "retailer": "Continente",
+    "ingredients": "Carnes e derivados de animais (frango desidratado no mínimo 20%), cereais, pescados e derivados de pescado (salmão fresco no mínimo 15%), óleos e gorduras, extratos de proteínas vegetais, derivados de origem vegetal (lignocelulose, farinha de alfarroba), fibra de maçã, extrato da Yucca schidigera), substâncias minerais, leveduras (Saccharomyces cerevisiae 650 mg/kg) fonte de MOS).",
+    "nutrition_raw": "Aditivos nutricionais: Vitamina A 28000 UI, Vitamina D3 1850 UI; Vitamina E 370 mg. L-carnitina 30 mg, Taurina 2100 mg; Ferro (sulfato de ferro(II) monohidratado) 100 mg; Iodo (iodeto de potássio) 2 mg. Cobre (sulfato de cobre(II) pentahidratado) 12 mg; Manganês (óxido de manganês(II)) 8 mg; Zinco (óxido de zinco) 110 mg; Zinco quelado (quelato de zinco de hidrato de glicina sólido) 10 mg; Selénio (selenito de sódio) 0,2 mg. Aditivos tecnológicos: Antioxidantes e Acidificantes. Constituintes analíticos: Energia 3615 kcal/kg; Proteína Bruta 36,0%;  Fibra Bruta 2,5%; Matéria Gorda Bruta 17,0%; Cinza Bruta 8,5%; Humidade 10,0%",
+    "description": "Reforço Imunitário, Crescimento Equilibrado, Proteína Fresca, Suporte ao Coração e Cognição e Controlo da Glicémia graças à Taurina e ao Ómega 3.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Carnes e derivados de animais (frango desidratado no mínimo 20%), cereais, pescados e derivados de pescado (salmão fresco no mínimo 15%), óleos e gorduras, extratos de proteínas vegetais, derivados de origem vegetal (lignocelulose, farinha de alfarroba), fibra de maçã, extrato da Yucca schidigera), substâncias minerais, leveduras (Saccharomyces cerevisiae 650 mg/kg) fonte de MOS).",
+    "raw_nutrition_raw": "Aditivos nutricionais: Vitamina A 28000 UI, Vitamina D3 1850 UI; Vitamina E 370 mg. L-carnitina 30 mg, Taurina 2100 mg; Ferro (sulfato de ferro(II) monohidratado) 100 mg; Iodo (iodeto de potássio) 2 mg. Cobre (sulfato de cobre(II) pentahidratado) 12 mg; Manganês (óxido de manganês(II)) 8 mg; Zinco (óxido de zinco) 110 mg; Zinco quelado (quelato de zinco de hidrato de glicina sólido) 10 mg; Selénio (selenito de sódio) 0,2 mg. Aditivos tecnológicos: Antioxidantes e Acidificantes. Constituintes analíticos: Energia 3615 kcal/kg; Proteína Bruta 36,0%;  Fibra Bruta 2,5%; Matéria Gorda Bruta 17,0%; Cinza Bruta 8,5%; Humidade 10,0%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 36.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 17.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 10.0,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 8.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 2100.0,
+        "unit": "mg/kg",
+        "status": "valid"
+      },
+      "dm_pct": 90.0,
+      "protein_dmb": 40.0,
+      "fat_dmb": 18.9,
+      "carbs_nfe": 26.0,
+      "carbs_dmb": 28.9,
+      "ca_p_ratio": null
+    },
+    "score": 72,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carnes e derivados de animais (frango desidratado no mínimo 20%)",
+    "meat_pct": null,
+    "is_grain_free": false,
+    "has_grains": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": false,
+    "composition_ingredient_count": 8,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "value_ratio": 17.52,
+    "carb_band": "25-35% (Elevado)",
+    "protein": 36.0,
+    "fat": 17.0,
+    "carbs": 26.0,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (17.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (26.0%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ]
+    ],
+    "fiber": 2.5,
     "ash": 8.5
   },
   {
@@ -12010,7 +12010,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_mediterraneum_cat_senior_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.309207+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.112080+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -12418,8 +12418,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -12566,8 +12566,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -12714,8 +12714,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -13044,7 +13044,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.319405+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.113671+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13190,7 +13190,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.319548+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.113850+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13340,7 +13340,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_junior_frango_ovos_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.315097+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.113999+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13456,8 +13456,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -13494,7 +13494,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_premium_esterilizado_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.327912+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.114355+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13652,7 +13652,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.313792+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.114552+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13806,7 +13806,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.329294+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.114728+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13964,7 +13964,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.329472+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.114897+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14122,7 +14122,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_junior_frango_ovos_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.315301+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.115103+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14238,8 +14238,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -14276,7 +14276,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_junior_frango_ovos_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.315498+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.115302+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14392,8 +14392,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -14578,7 +14578,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_senior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.313937+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.115690+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14732,7 +14732,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.320820+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.115823+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14882,7 +14882,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.320961+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.115965+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15028,7 +15028,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.321096+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.116105+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15178,7 +15178,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.314119+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.116296+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15332,7 +15332,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.330016+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.116465+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15490,7 +15490,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.311492+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.116639+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15606,8 +15606,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -15616,10 +15616,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -15648,7 +15644,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.321234+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.116795+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15794,7 +15790,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.321382+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.116946+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15944,7 +15940,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.321512+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.117084+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -16090,7 +16086,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.321650+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.117224+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -16240,7 +16236,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.321789+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.117354+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -16494,6 +16490,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -17398,7 +17398,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.314310+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.119236+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -17552,7 +17552,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.314496+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.119429+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -17706,7 +17706,7 @@
     "raw_classification": "complete",
     "formulation_id": "perfect_fit_sterilised_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.314678+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.119634+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -17822,8 +17822,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (31.2%)",
@@ -17964,6 +17964,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -19000,7 +19004,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.323240+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.121733+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -19146,7 +19150,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_trato_urinario_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.323394+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.121871+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -19402,6 +19406,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.5%)",
         12
       ],
@@ -19542,6 +19550,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -19680,6 +19692,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -21876,7 +21892,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.312711+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.126440+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -21992,8 +22008,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -22002,10 +22018,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -22034,7 +22046,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.312856+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.126583+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22150,8 +22162,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -22160,10 +22172,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -22192,7 +22200,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_senior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.314819+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.126731+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22346,7 +22354,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_senior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.314958+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.126862+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22500,7 +22508,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.324402+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.127000+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22646,7 +22654,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_hairball_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.324536+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.127140+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22792,7 +22800,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_adult_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.324720+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.127318+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23234,7 +23242,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_pro_plus_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.326966+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.127961+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23392,7 +23400,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_pro_plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.327098+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.128104+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23694,7 +23702,7 @@
     "raw_classification": "complete",
     "formulation_id": "happyone_premium_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.316201+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.128707+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23976,7 +23984,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_peru_menta_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.318301+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.129095+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24126,7 +24134,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.329823+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.129233+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24548,7 +24556,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.330151+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.129862+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24846,7 +24854,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.332312+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.130255+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24996,7 +25004,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.332462+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.130405+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -25846,7 +25854,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.332607+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.131807+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26132,7 +26140,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.332758+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.132174+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26278,7 +26286,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.332910+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.132309+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26424,7 +26432,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.333042+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.132445+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27658,7 +27666,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.333899+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.134369+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27804,7 +27812,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.334037+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.134511+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27950,7 +27958,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.334176+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.134650+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28096,7 +28104,7 @@
     "raw_classification": "complete",
     "formulation_id": "ultima_esterilizado_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.334316+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.134786+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28242,7 +28250,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.335183+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.134927+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28301,7 +28309,7 @@
       "carbs_dmb": null,
       "ca_p_ratio": null
     },
-    "score": 42,
+    "score": 43,
     "tier": "Tier C (Básico / Cereais e Subprodutos)",
     "is_kitten": true,
     "is_sterilised": false,
@@ -28321,7 +28329,7 @@
     "composition_ingredient_count": 5,
     "animal_species_count": 1,
     "is_extreme_complexity": false,
-    "value_ratio": 6.35,
+    "value_ratio": 6.51,
     "carb_band": "25-35% (Elevado) (Est.)",
     "protein": 35.0,
     "fat": 14.0,
@@ -28354,8 +28362,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -28388,7 +28396,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.335381+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.135125+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28447,7 +28455,7 @@
       "carbs_dmb": null,
       "ca_p_ratio": null
     },
-    "score": 42,
+    "score": 43,
     "tier": "Tier C (Básico / Cereais e Subprodutos)",
     "is_kitten": true,
     "is_sterilised": false,
@@ -28467,7 +28475,7 @@
     "composition_ingredient_count": 5,
     "animal_species_count": 1,
     "is_extreme_complexity": false,
-    "value_ratio": 5.75,
+    "value_ratio": 5.89,
     "carb_band": "25-35% (Elevado) (Est.)",
     "protein": 35.0,
     "fat": 14.0,
@@ -28496,8 +28504,8 @@
         -10
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -28530,7 +28538,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_junior_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.335576+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.135310+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28589,7 +28597,7 @@
       "carbs_dmb": null,
       "ca_p_ratio": null
     },
-    "score": 42,
+    "score": 43,
     "tier": "Tier C (Básico / Cereais e Subprodutos)",
     "is_kitten": true,
     "is_sterilised": false,
@@ -28609,7 +28617,7 @@
     "composition_ingredient_count": 5,
     "animal_species_count": 1,
     "is_extreme_complexity": false,
-    "value_ratio": 5.75,
+    "value_ratio": 5.89,
     "carb_band": "25-35% (Elevado) (Est.)",
     "protein": 35.0,
     "fat": 14.0,
@@ -28638,8 +28646,8 @@
         -10
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -28672,7 +28680,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_adulto_frango_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.319701+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.135457+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28784,8 +28792,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -28822,7 +28830,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.319853+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.135626+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -28934,8 +28942,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -28972,7 +28980,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_adulto_frango_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.319999+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.135776+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29084,8 +29092,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -29122,7 +29130,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.320144+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.135921+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29234,8 +29242,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -29272,7 +29280,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_adulto_frango_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.320294+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.136072+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29384,8 +29392,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -29422,7 +29430,7 @@
     "raw_classification": "complete",
     "formulation_id": "weego_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.320444+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.136223+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -29534,8 +29542,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -30232,7 +30240,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_renal_oxalate_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.315694+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.137658+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -30382,7 +30390,7 @@
     "raw_classification": "complete",
     "formulation_id": "natural_greatness_renal_oxalate_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.315843+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.137803+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -30512,6 +30520,402 @@
     ],
     "fiber": 3.5,
     "ash": 5.5
+  },
+  {
+    "pid": "2601696",
+    "name": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "brand": "Purina Friskies",
+    "price": 6.28,
+    "unit_price_str": "4,19€/kg",
+    "unit_price_kg": 4.19,
+    "unit_price_l": null,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
+    "retailer": "Continente",
+    "ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\n** Conteúdo total no produto: 3.9% legumes reidratados\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
+    "nutrition_raw": "ADITIVOS:\nADITIVOS NUTRITIVOS:\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\nCorantes (1) e antioxidantes\n(1) sem corantes artificiais.\n\nCONSTITUINTES ANALÍTICOS:\nProteína bruta: 35%,\nMatéria gorda bruta: 12%,\nCinza bruta: 8%,\nFibra bruta: 2%,\nÁcidos gordos essenciais: 1,9%.",
+    "description": "Os gatinhos são exploradores naturais, despertos e atentos a tudo no seu mundo. Gastam muita energia em novas aventuras todos os dias e por isso têm necessidades físicas específicas. É por isso que os especialistas Purina® desenvolveram Friskies® Junior: uma deliciosa alimentação para gatos, cuidadosamente equilibrada para satisfazer as necessidades únicas dos gatinhos com uma nutrição específica para o início saudável e feliz de uma vida de aventuras e cheia de vitalidade. Sem corantes, aromatizantes ou conservantes artificiais adicionados. Há décadas que Friskies® alimenta gatos com uma nutrição saudável e completa. Enchemos milhões de taças e esta honra traz uma grande responsabilidade. É por isso que as receitas Friskies® são preparadas sem corantes, aromatizantes ou conservantes artificiais adicionados. Assim, pode continuar a dar ao seu gato a deliciosa alimentação que ele adora e sentir-se orgulhoso por isso. Com Friskies, o mundo da descoberta do seu gatinho começa com a alimentação certa: - Nutrição 100% completa e equilibrada. - Especialmente formulado para gatinhos até 1 ano, com todos os nutrientes que precisam para um crescimento feliz e saudável. - Com o nível certo de vitamina E para suportar as suas defesas naturais. - Friskies Junior fornece ao seu pequeno explorador todos os nutrientes que precisa para assegurar uma boa transição do leite materno para a comida sólida.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\n** Conteúdo total no produto: 3.9% legumes reidratados\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
+    "raw_nutrition_raw": "ADITIVOS:\nADITIVOS NUTRITIVOS:\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\nCorantes (1) e antioxidantes\n(1) sem corantes artificiais.\n\nCONSTITUINTES ANALÍTICOS:\nProteína bruta: 35%,\nMatéria gorda bruta: 12%,\nCinza bruta: 8%,\nFibra bruta: 2%,\nÁcidos gordos essenciais: 1,9%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 35.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 1150.0,
+        "unit": "mg/kg",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 31,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Cereais",
+    "meat_pct": 4,
+    "is_grain_free": false,
+    "has_grains": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": false,
+    "composition_ingredient_count": 10,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "value_ratio": 7.4,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 35.0,
+    "fat": 12.0,
+    "carbs": 35.0,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "fiber": 2.0,
+    "ash": 8.0
+  },
+  {
+    "pid": "468816",
+    "name": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "brand": "Purina Friskies",
+    "price": 2.49,
+    "unit_price_str": "6,23€/kg",
+    "unit_price_kg": 6.23,
+    "unit_price_l": null,
+    "pack_size": "emb. 1 un",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
+    "retailer": "Continente",
+    "ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
+    "nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
+    "description": "Friskies® Júnior é um alimento completo e equilibrado especialmente formulado para o desenvolvimento saudável do seu gatinho. Feito com frango, legumes, vitaminas e minerais, Friskies oferece ao seu gatinho todos os nutrientes que garantem uma boa transição entre o leite materno e um alimento sólido, até que atinja o seu primeiro ano de idade. Com Friskies, o mundo da descoberta do seu gatinho começa com a alimentação certa: - Nutrição 100% completa e equilibrada. - Especialmente formulado para gatinhos até 1 ano, com todos os nutrientes que precisam para um crescimento feliz e saudável. - Com o nível certo de vitamina E para suportar as suas defesas naturais. - Friskies Junior fornece ao seu pequeno explorador todos os nutrientes que precisa para assegurar uma boa transição do leite materno para a comida sólida.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
+    "raw_nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 35.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 1150.0,
+        "unit": "mg/kg",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 31,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Cereais",
+    "meat_pct": 4,
+    "is_grain_free": false,
+    "has_grains": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": false,
+    "composition_ingredient_count": 10,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "value_ratio": 4.98,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 35.0,
+    "fat": 12.0,
+    "carbs": 35.0,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "fiber": 2.0,
+    "ash": 8.0
+  },
+  {
+    "pid": "2230936",
+    "name": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "brand": "Purina Friskies",
+    "price": 2.49,
+    "unit_price_str": "6,23€/kg",
+    "unit_price_kg": 6.23,
+    "unit_price_l": null,
+    "pack_size": "emb. 400 g",
+    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
+    "retailer": "Continente",
+    "ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
+    "nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
+    "description": "Friskies® Júnior é um alimento completo e equilibrado especialmente formulado para o desenvolvimento saudável do seu gatinho. Feito com frango, legumes, vitaminas e minerais, Friskies oferece ao seu gatinho todos os nutrientes que garantem uma boa transição entre o leite materno e um alimento sólido, até que atinja o seu primeiro ano de idade. Com Friskies, o mundo da descoberta do seu gatinho começa com a alimentação certa: - Nutrição 100% completa e equilibrada. - Especialmente formulado para gatinhos até 1 ano, com todos os nutrientes que precisam para um crescimento feliz e saudável. - Com o nível certo de vitamina E para suportar as suas defesas naturais. - Friskies Junior fornece ao seu pequeno explorador todos os nutrientes que precisa para assegurar uma boa transição do leite materno para a comida sólida.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
+    "raw_nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 35.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": 1150.0,
+        "unit": "mg/kg",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 31,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Cereais",
+    "meat_pct": 4,
+    "is_grain_free": false,
+    "has_grains": true,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_sugar": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "has_organs": false,
+    "composition_ingredient_count": 10,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "value_ratio": 4.98,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "protein": 35.0,
+    "fat": 12.0,
+    "carbs": 35.0,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "fiber": 2.0,
+    "ash": 8.0
   },
   {
     "pid": "8971292",
@@ -31076,7 +31480,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_esterilizado_salmao_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.341737+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.138970+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -31346,402 +31750,6 @@
     ],
     "fiber": 3.0,
     "ash": 7.5
-  },
-  {
-    "pid": "2601696",
-    "name": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "brand": "Purina Friskies",
-    "price": 6.28,
-    "unit_price_str": "4,19€/kg",
-    "unit_price_kg": 4.19,
-    "unit_price_l": null,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
-    "retailer": "Continente",
-    "ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\n** Conteúdo total no produto: 3.9% legumes reidratados\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
-    "nutrition_raw": "ADITIVOS:\nADITIVOS NUTRITIVOS:\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\nCorantes (1) e antioxidantes\n(1) sem corantes artificiais.\n\nCONSTITUINTES ANALÍTICOS:\nProteína bruta: 35%,\nMatéria gorda bruta: 12%,\nCinza bruta: 8%,\nFibra bruta: 2%,\nÁcidos gordos essenciais: 1,9%.",
-    "description": "Os gatinhos são exploradores naturais, despertos e atentos a tudo no seu mundo. Gastam muita energia em novas aventuras todos os dias e por isso têm necessidades físicas específicas. É por isso que os especialistas Purina® desenvolveram Friskies® Junior: uma deliciosa alimentação para gatos, cuidadosamente equilibrada para satisfazer as necessidades únicas dos gatinhos com uma nutrição específica para o início saudável e feliz de uma vida de aventuras e cheia de vitalidade. Sem corantes, aromatizantes ou conservantes artificiais adicionados. Há décadas que Friskies® alimenta gatos com uma nutrição saudável e completa. Enchemos milhões de taças e esta honra traz uma grande responsabilidade. É por isso que as receitas Friskies® são preparadas sem corantes, aromatizantes ou conservantes artificiais adicionados. Assim, pode continuar a dar ao seu gato a deliciosa alimentação que ele adora e sentir-se orgulhoso por isso. Com Friskies, o mundo da descoberta do seu gatinho começa com a alimentação certa: - Nutrição 100% completa e equilibrada. - Especialmente formulado para gatinhos até 1 ano, com todos os nutrientes que precisam para um crescimento feliz e saudável. - Com o nível certo de vitamina E para suportar as suas defesas naturais. - Friskies Junior fornece ao seu pequeno explorador todos os nutrientes que precisa para assegurar uma boa transição do leite materno para a comida sólida.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\n** Conteúdo total no produto: 3.9% legumes reidratados\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
-    "raw_nutrition_raw": "ADITIVOS:\nADITIVOS NUTRITIVOS:\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\nCorantes (1) e antioxidantes\n(1) sem corantes artificiais.\n\nCONSTITUINTES ANALÍTICOS:\nProteína bruta: 35%,\nMatéria gorda bruta: 12%,\nCinza bruta: 8%,\nFibra bruta: 2%,\nÁcidos gordos essenciais: 1,9%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 35.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 1150.0,
-        "unit": "mg/kg",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 19,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Cereais",
-    "meat_pct": 4,
-    "is_grain_free": false,
-    "has_grains": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": false,
-    "composition_ingredient_count": 10,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "value_ratio": 4.53,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 35.0,
-    "fat": 12.0,
-    "carbs": 35.0,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "fiber": 2.0,
-    "ash": 8.0
-  },
-  {
-    "pid": "468816",
-    "name": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "brand": "Purina Friskies",
-    "price": 2.49,
-    "unit_price_str": "6,23€/kg",
-    "unit_price_kg": 6.23,
-    "unit_price_l": null,
-    "pack_size": "emb. 1 un",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
-    "retailer": "Continente",
-    "ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
-    "nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
-    "description": "Friskies® Júnior é um alimento completo e equilibrado especialmente formulado para o desenvolvimento saudável do seu gatinho. Feito com frango, legumes, vitaminas e minerais, Friskies oferece ao seu gatinho todos os nutrientes que garantem uma boa transição entre o leite materno e um alimento sólido, até que atinja o seu primeiro ano de idade. Com Friskies, o mundo da descoberta do seu gatinho começa com a alimentação certa: - Nutrição 100% completa e equilibrada. - Especialmente formulado para gatinhos até 1 ano, com todos os nutrientes que precisam para um crescimento feliz e saudável. - Com o nível certo de vitamina E para suportar as suas defesas naturais. - Friskies Junior fornece ao seu pequeno explorador todos os nutrientes que precisa para assegurar uma boa transição do leite materno para a comida sólida.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
-    "raw_nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 35.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 1150.0,
-        "unit": "mg/kg",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 19,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Cereais",
-    "meat_pct": 4,
-    "is_grain_free": false,
-    "has_grains": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": false,
-    "composition_ingredient_count": 10,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "value_ratio": 3.05,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 35.0,
-    "fat": 12.0,
-    "carbs": 35.0,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "fiber": 2.0,
-    "ash": 8.0
-  },
-  {
-    "pid": "2230936",
-    "name": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "brand": "Purina Friskies",
-    "price": 2.49,
-    "unit_price_str": "6,23€/kg",
-    "unit_price_kg": 6.23,
-    "unit_price_l": null,
-    "pack_size": "emb. 400 g",
-    "pdp_url": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
-    "retailer": "Continente",
-    "ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
-    "nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
-    "description": "Friskies® Júnior é um alimento completo e equilibrado especialmente formulado para o desenvolvimento saudável do seu gatinho. Feito com frango, legumes, vitaminas e minerais, Friskies oferece ao seu gatinho todos os nutrientes que garantem uma boa transição entre o leite materno e um alimento sólido, até que atinja o seu primeiro ano de idade. Com Friskies, o mundo da descoberta do seu gatinho começa com a alimentação certa: - Nutrição 100% completa e equilibrada. - Especialmente formulado para gatinhos até 1 ano, com todos os nutrientes que precisam para um crescimento feliz e saudável. - Com o nível certo de vitamina E para suportar as suas defesas naturais. - Friskies Junior fornece ao seu pequeno explorador todos os nutrientes que precisa para assegurar uma boa transição do leite materno para a comida sólida.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "COMPOSIÇÃO: Cereais, Carnes e subprodutos animais (20%, dos quais 2% frango e 2% peru nos croquetes em forma de Y*), Extractos de proteína vegetal, Óleos e gorduras, Peixes e subprodutos de peixes, Legumes (0.9% legumes desidratados, equivalente a 4% legumes reidratados nos croquetes em forma de Y**), Substâncias minerais, Leveduras, Leite e produtos lácteos (0.7% leite desnatado em pó, equivalente a 4% leite desnatado em pó nos croquetes redondos***), .\r\n* Conteúdo total no produto: 1.8% frango e 1.8% peru\r\n** Conteúdo total no produto: 3.9% legumes reidratados\r\n*** Conteúdo total no produto: 0.26% leite desnatado reidratado\r\nComposição típica do produto: 90% croquetes em forma de Y; 10% croquetes redondos.",
-    "raw_nutrition_raw": "ADITIVOS:\r\nADITIVOS NUTRITIVOS:\r\nUI/kg: Vit A: 16 500; Vit D3: 1 300; Vit E: 110;\r\nmg/kg: Sulfato de ferro (II) mono-hidratado: (Fe: 62); Iodato de cálcio anidro: (I: 2.0); Sulfato de cobre (II) penta-hidratado: (Cu: 11); Sulfato de manganês mono-hidratado: (Mn: 6.7); Sulfato de zinco mono-hidratado: (Zn: 88); Selenito de sódio: (Se: 0.14); Taurina: 1 150.\r\nCorantes (1) e antioxidantes\r\n(1) sem corantes artificiais.\r\n\r\nCONSTITUINTES ANALÍTICOS:\r\nProteína bruta: 35%,\r\nMatéria gorda bruta: 12%,\r\nCinza bruta: 8%,\r\nFibra bruta: 2%,\r\nÁcidos gordos essenciais: 1,9%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 35.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 1150.0,
-        "unit": "mg/kg",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 19,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Cereais",
-    "meat_pct": 4,
-    "is_grain_free": false,
-    "has_grains": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_sugar": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "has_organs": false,
-    "composition_ingredient_count": 10,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "value_ratio": 3.05,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "protein": 35.0,
-    "fat": 12.0,
-    "carbs": 35.0,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "fiber": 2.0,
-    "ash": 8.0
   },
   {
     "pid": "8480247",
@@ -34434,7 +34442,7 @@
     "raw_classification": "complete",
     "formulation_id": "purina_friskies_adult_vaca_frango_legumes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.341314+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.145142+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -34588,7 +34596,7 @@
     "raw_classification": "complete",
     "formulation_id": "purina_friskies_adult_vaca_frango_legumes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.343020+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.145544+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -34738,7 +34746,7 @@
     "raw_classification": "complete",
     "formulation_id": "purina_friskies_adult_vaca_frango_legumes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.343402+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.145929+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35028,7 +35036,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.343984+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.146356+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35174,7 +35182,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.344117+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.146502+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35320,7 +35328,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.344263+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.146647+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35466,7 +35474,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.344411+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.146787+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35612,7 +35620,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.346407+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.146924+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35758,7 +35766,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_frango_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.346553+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.147066+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -35904,7 +35912,7 @@
     "raw_classification": "complete",
     "formulation_id": "whiskas_1plus_atum_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.346696+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.147209+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -36906,7 +36914,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_adulto_vaca_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.341899+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.148938+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -37060,7 +37068,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_delicious_peixes_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.344573+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.149122+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -37214,7 +37222,7 @@
     "raw_classification": "complete",
     "formulation_id": "affinity_brekkies_delicious_aves_dry",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-06T10:30:51.344750+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:02.149312+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "has_conflicts": false,

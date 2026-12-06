@@ -80,7 +80,7 @@
     "value_ratio": 13.32,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.960846+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.801901+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -232,7 +232,7 @@
     "value_ratio": 12.98,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.956944+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.802163+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -391,7 +391,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.960383+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.802317+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -552,7 +552,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.960558+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.802474+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -714,7 +714,7 @@
     "value_ratio": 16.07,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.957582+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.802617+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -874,7 +874,7 @@
     "value_ratio": 11.3,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.957198+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.802792+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -930,8 +930,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.3%)",
@@ -947,7 +947,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -23
       ],
       [
         "Complexidade (9 ingr., 3 esp.)",
@@ -1200,7 +1200,7 @@
     "value_ratio": 10.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.957926+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.803161+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1672,7 +1672,7 @@
     "value_ratio": 16.92,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.962365+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.803757+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1836,7 +1836,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.963603+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.803927+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2131,7 +2131,7 @@
     "value_ratio": 11.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.963971+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.804351+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2434,7 +2434,7 @@
     "value_ratio": 10.33,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.962840+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.804791+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2590,7 +2590,7 @@
     "value_ratio": 10.26,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.958333+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.804999+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2742,7 +2742,7 @@
     "value_ratio": 9.32,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.958489+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.805169+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2798,8 +2798,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (28.5%)",
@@ -2898,7 +2898,7 @@
     "value_ratio": 9.29,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.962987+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.805316+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3050,7 +3050,7 @@
     "value_ratio": 8.98,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.964136+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.805471+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3202,7 +3202,7 @@
     "value_ratio": 8.47,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.964304+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.805635+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3354,7 +3354,7 @@
     "value_ratio": 8.47,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.964471+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.805800+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4296,7 +4296,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.963432+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.807158+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4456,7 +4456,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.964836+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.807513+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4504,8 +4504,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.5%)",
@@ -4608,7 +4608,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.965210+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.807882+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4760,7 +4760,7 @@
     "value_ratio": 6.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.965379+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.808048+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5238,7 +5238,7 @@
     "value_ratio": 5.94,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.959340+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.808668+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5453,8 +5453,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (20.8%)",
@@ -5470,7 +5470,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -7
+        -1
       ],
       [
         "Limite Tier A (máx. 79): Amidos/proteínas fracionadas",
@@ -6065,7 +6065,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.960715+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.809719+00:00",
     "ingredients": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%), aveia, amido de batata, salmão fresco (3%), polpa de beterraba, fibra vegetal, linhaça em pó, minerais, vitaminas, algas marinhas, mananoligossacarídeos, frutoligossacarídeos, arando, extrato de Yucca Schidigera.",
     "nutrition_raw": "Constituintes analíticos: Proteína bruta 38%, Matéria Gorda Bruta 20,0%, Cinzas 7%, Fibra bruta 3,5%, Humidade 8%, Cálcio 1,7%, Fósforo 1,1%",
     "classification": "complete",
@@ -6109,6 +6109,10 @@
       [
         "Proteína ideal (38.0%)",
         7
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (23.5%)",
@@ -6401,141 +6405,6 @@
     "ash": 8.4
   },
   {
-    "pid": "5757979",
-    "name": "Ração para Gato Júnior Frango Libra",
-    "brand": "Libra",
-    "price": 8.03,
-    "unit_price_kg": 5.35,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-libra-5757979",
-    "retailer": "ZU",
-    "ingredients": "Composição: Carnes e subprodutos animais (frango 18%), cereais (arroz 10%), extratos de proteínas vegetais, legumes, óleos e gorduras, subprodutos de origem vegetal, substâncias minerais.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína 41%; Matéria gorda bruta 18%; Fibra bruta 2%; Matéria inorgânica 7%; Cálcio 1,4%; Fósforo 1%; Humidade 8%.",
-    "description": "Caraterísticas\nSabor:\nFrango",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: Carnes e subprodutos animais (frango 18%), cereais (arroz 10%), extratos de proteínas vegetais, legumes, óleos e gorduras, subprodutos de origem vegetal, substâncias minerais.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 41%; Matéria gorda bruta 18%; Fibra bruta 2%; Matéria inorgânica 7%; Cálcio 1,4%; Fósforo 1%; Humidade 8%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 41.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 18.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 7.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.4,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.0,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": 92.0,
-      "protein_dmb": 44.6,
-      "fat_dmb": 19.6,
-      "carbs_nfe": 24.0,
-      "carbs_dmb": 26.1,
-      "ca_p_ratio": 1.4
-    },
-    "score": 75,
-    "tier": "Tier A (Excelente / Alto Teor Carne)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carnes e subprodutos animais (frango 18%)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": false,
-    "value_ratio": 14.02,
-    "carb_band": "15-25% (Moderado)",
-    "has_material_conflict": false,
-    "protein": 41.0,
-    "fat": 18.0,
-    "carbs": 24.0,
-    "meat_pct": 18,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 7,
-    "animal_species_count": 1,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -5
-      ],
-      [
-        "Fórmula simples e limpa (7 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        12
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos baixos (24.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.4)",
-        4
-      ]
-    ],
-    "fiber": 2.0,
-    "ash": 7.0
-  },
-  {
     "pid": "7306926",
     "name": "Ração para Gato Adulto Bountiful Catch Acana",
     "brand": "Acana",
@@ -6691,6 +6560,293 @@
     "ash": 9.0
   },
   {
+    "pid": "3690303",
+    "name": "Ração para Gato Júnior Frango Purina Cat Chow",
+    "brand": "Purina Cat Chow",
+    "price": 8.0,
+    "unit_price_kg": 5.33,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-purina-cat-chow-458154",
+    "retailer": "ZU",
+    "ingredients": "Carnes e subprodutos animais (33%, dos quais 14% Frango), Cereais (32% cereais integrais), Extratos de proteínas vegetais, Óleos e gorduras, Subprodutos de origem vegetal, Legumes (raiz de chicória desidratada 2%, cenouras 0,27%, espinafres 0,27%), Substâncias minerais, Leveduras.",
+    "nutrition_raw": "Proteína bruta: 40.0%, Matéria gorda bruta: 12.0%, Cinza bruta: 8.5%, Fibra bruta: 2.5%",
+    "description": "Caraterísticas\nDescrição:\nPurina® Cat Chow® Urinary Tract Health é um alimento completo para gatos que inclui Naturium¿ ajuda a manter o pH urinário e promove a saúde do trato urinário devido ao nível equilibrado de minerais. Contém óleo de peixe que ajuda a prevenir a inflamação do trato urinário.\nSabor:\nFrango",
+    "is_reconciled": true,
+    "formulation_id": "cat_chow_junior_frango_dry",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Composição: Carne e subprodutos animais (carnes 14%, frango 4%), cereais*, extratos de proteínas vegetais, óleos e gorduras, peixe e subprodutos de peixes, substâncias minerais, verduras* (cenoura 1,3%, espinafre 1,3%, ervilha 1,3%), leveduras*, subprodutos de origem vegetal (salsa* 0,4%).\n*Ingredientes naturais.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 40,0%; Óleos e gorduras brutas 12,0%; Cinza bruta 9,5%; Fibras brutas 1,5%; DHA 0,03%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 40.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 66,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carnes e subprodutos animais (33%, dos quais 14% Frango)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": false,
+    "value_ratio": 12.38,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.812536+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "3690303",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "cat_chow_junior_frango_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 40.0,
+    "fat": 12.0,
+    "carbs": 29.0,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 8,
+    "animal_species_count": 1,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -5
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos equilibrados (29.0%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ]
+    ],
+    "fiber": 2.5,
+    "ash": 8.5
+  },
+  {
+    "pid": "5757979",
+    "name": "Ração para Gato Júnior Frango Libra",
+    "brand": "Libra",
+    "price": 8.03,
+    "unit_price_kg": 5.35,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-libra-5757979",
+    "retailer": "ZU",
+    "ingredients": "Composição: Carnes e subprodutos animais (frango 18%), cereais (arroz 10%), extratos de proteínas vegetais, legumes, óleos e gorduras, subprodutos de origem vegetal, substâncias minerais.",
+    "nutrition_raw": "Constituintes Analíticos: Proteína 41%; Matéria gorda bruta 18%; Fibra bruta 2%; Matéria inorgânica 7%; Cálcio 1,4%; Fósforo 1%; Humidade 8%.",
+    "description": "Caraterísticas\nSabor:\nFrango",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: Carnes e subprodutos animais (frango 18%), cereais (arroz 10%), extratos de proteínas vegetais, legumes, óleos e gorduras, subprodutos de origem vegetal, substâncias minerais.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 41%; Matéria gorda bruta 18%; Fibra bruta 2%; Matéria inorgânica 7%; Cálcio 1,4%; Fósforo 1%; Humidade 8%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 41.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 18.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 7.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.4,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.0,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": 92.0,
+      "protein_dmb": 44.6,
+      "fat_dmb": 19.6,
+      "carbs_nfe": 24.0,
+      "carbs_dmb": 26.1,
+      "ca_p_ratio": 1.4
+    },
+    "score": 65,
+    "tier": "Tier A (Excelente / Alto Teor Carne)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Carnes e subprodutos animais (frango 18%)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": false,
+    "value_ratio": 12.15,
+    "carb_band": "15-25% (Moderado)",
+    "has_material_conflict": false,
+    "protein": 41.0,
+    "fat": 18.0,
+    "carbs": 24.0,
+    "meat_pct": 18,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 7,
+    "animal_species_count": 1,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -5
+      ],
+      [
+        "Fórmula simples e limpa (7 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        12
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos baixos (24.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.4)",
+        4
+      ]
+    ],
+    "fiber": 2.0,
+    "ash": 7.0
+  },
+  {
     "pid": "8872236",
     "name": "Ração para Gato Kitten Pato Purenatural",
     "brand": "Purenatural",
@@ -6829,8 +6985,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos moderados-altos (32.5%)",
@@ -6929,7 +7085,7 @@
     "value_ratio": 7.13,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.965756+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.810939+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7867,158 +8023,6 @@
     "ash": 5.9
   },
   {
-    "pid": "3690303",
-    "name": "Ração para Gato Júnior Frango Purina Cat Chow",
-    "brand": "Purina Cat Chow",
-    "price": 8.0,
-    "unit_price_kg": 5.33,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-purina-cat-chow-458154",
-    "retailer": "ZU",
-    "ingredients": "Carnes e subprodutos animais (33%, dos quais 14% Frango), Cereais (32% cereais integrais), Extratos de proteínas vegetais, Óleos e gorduras, Subprodutos de origem vegetal, Legumes (raiz de chicória desidratada 2%, cenouras 0,27%, espinafres 0,27%), Substâncias minerais, Leveduras.",
-    "nutrition_raw": "Proteína bruta: 40.0%, Matéria gorda bruta: 12.0%, Cinza bruta: 8.5%, Fibra bruta: 2.5%",
-    "description": "Caraterísticas\nDescrição:\nPurina® Cat Chow® Urinary Tract Health é um alimento completo para gatos que inclui Naturium¿ ajuda a manter o pH urinário e promove a saúde do trato urinário devido ao nível equilibrado de minerais. Contém óleo de peixe que ajuda a prevenir a inflamação do trato urinário.\nSabor:\nFrango",
-    "is_reconciled": true,
-    "formulation_id": "cat_chow_junior_frango_dry",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Composição: Carne e subprodutos animais (carnes 14%, frango 4%), cereais*, extratos de proteínas vegetais, óleos e gorduras, peixe e subprodutos de peixes, substâncias minerais, verduras* (cenoura 1,3%, espinafre 1,3%, ervilha 1,3%), leveduras*, subprodutos de origem vegetal (salsa* 0,4%).\n*Ingredientes naturais.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 40,0%; Óleos e gorduras brutas 12,0%; Cinza bruta 9,5%; Fibras brutas 1,5%; DHA 0,03%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 54,
-    "tier": "Tier B (Médio-Alto / Boa Relação)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Carnes e subprodutos animais (33%, dos quais 14% Frango)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": false,
-    "value_ratio": 10.13,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.993519+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "3690303",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "cat_chow_junior_frango_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 40.0,
-    "fat": 12.0,
-    "carbs": 29.0,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 8,
-    "animal_species_count": 1,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -5
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (29.0%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ]
-    ],
-    "fiber": 2.5,
-    "ash": 8.5
-  },
-  {
     "pid": "8045096",
     "name": "Ração para Gato Adulto Hypoallergenic Ovo e Insetos Hill'S Science Plan",
     "brand": "Hill's Science Plan",
@@ -8381,7 +8385,7 @@
     "value_ratio": 11.09,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.984758+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.813156+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8425,8 +8429,8 @@
         -16
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (34.0%)",
@@ -8842,8 +8846,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.0%)",
@@ -9286,6 +9290,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -9698,7 +9706,7 @@
     "value_ratio": 8.03,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.968239+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.815155+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9750,6 +9758,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.0%)",
         12
       ],
@@ -9760,10 +9772,6 @@
       [
         "Rácio Ca:P ideal (1.18)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -9997,7 +10005,7 @@
     "value_ratio": 7.23,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.978130+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.815568+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -10049,8 +10057,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -10323,7 +10331,7 @@
     "value_ratio": 5.88,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.968861+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.815952+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -10804,8 +10812,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -11062,7 +11070,7 @@
     "value_ratio": 5.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.976118+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.817145+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -11218,7 +11226,7 @@
     "value_ratio": 5.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.976266+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.817282+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12308,8 +12316,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -12408,7 +12416,7 @@
     "value_ratio": 4.36,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.970628+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.819180+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12460,8 +12468,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (15.8%)",
-        5
+        "Gordura moderada (15.8%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.8%)",
@@ -12564,7 +12572,7 @@
     "value_ratio": 4.36,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.976897+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.819316+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12716,7 +12724,7 @@
     "value_ratio": 4.32,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.970767+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.819444+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12768,6 +12776,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.0%)",
         12
       ],
@@ -12778,10 +12790,6 @@
       [
         "Rácio Ca:P ideal (1.18)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -12872,7 +12880,7 @@
     "value_ratio": 4.32,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.977034+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.819578+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -13828,8 +13836,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (15.5%)",
@@ -13846,141 +13854,6 @@
     ],
     "fiber": 1.5,
     "ash": 8.0
-  },
-  {
-    "pid": "7735704",
-    "name": "Ração para Gato Júnior Mother & Babydog Royal Canin",
-    "brand": "Royal Canin",
-    "price": 116.65,
-    "unit_price_kg": 11.67,
-    "pack_size": "emb. 10 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-mother-babydog-royal-canin-7735704",
-    "retailer": "ZU",
-    "ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
-    "description": "Caraterísticas\nDescrição:\nDurante as suas primeiras 3 semanas, os gatinhos dependem do leite da sua mãe. A partir daí, começam a mostrar interesse pelo alimento semi-sólido, primeiro lambendo o que a mãe está a comer e depois aprendendo a mastigar. O ROYAL CANIN® Mother & Babycat é indicado para gatas gestantes ou lactantes e gatinhos até aos 4 meses. A fórmula responde às elevadas necessidades energéticas desta fase e contém vitaminas C e E para apoiar o sistema imunitário. Enriquecida com ácidos gordos Ómega-3 (DHA), contribui para o desenvolvimento cerebral e visual dos gatinhos. A combinação de prebióticos MOS e proteínas altamente digestíveis favorece a saúde digestiva e intestinal. O croquete é fácil de reidratar, ideal para o desmame e para apoiar hidratação.\nNo curto espaço de 4 meses, necessitarão de um alimento especialmente adaptado para satisfazer as suas necessidades nutricionais durante a próxima fase de crescimento. Nesta fase, pode fazer a transição para os alimentos ROYAL CANIN® Kitten.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 34.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 25.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.3,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.7,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 49,
-    "tier": "Tier C (Básico / Cereais e Subprodutos)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "proteínas de aves de capoeira desidratadas",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": true,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 4.2,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 34.0,
-    "fat": 25.0,
-    "carbs": 24.0,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 16,
-    "animal_species_count": 0,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (24.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.3%)",
-        2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "fiber": 1.7,
-    "ash": 7.3
   },
   {
     "pid": "8045094",
@@ -14847,8 +14720,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.5%)",
@@ -15716,8 +15589,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.0%)",
-        -3
+        "Gordura fora do limite seguro (23.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.7%)",
@@ -16215,145 +16088,6 @@
     "ash": 8.1
   },
   {
-    "pid": "7400259",
-    "name": "Ração para Gato Júnior Live Clear Peru Purina Pro Plan",
-    "brand": "Purina Pro Plan",
-    "price": 18.89,
-    "unit_price_kg": 13.49,
-    "pack_size": "emb. 1,4 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-live-clear-peru-purina-pro-plan-7400259",
-    "retailer": "ZU",
-    "ingredients": "Composição: Peru (16%), arroz, proteína de peru desidratada, proteína de soja em pó, proteína de ervilha, gordura de porco, farinha de proteína de milho, amido de milho, raíz de chicória desidratada, (2%), substâncias minerais, ovo desidratado, vísceras organoléticas, gema de ovo em pó (0,6%), óleo de peixe, leveduras.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína 40%; Matéria gorda bruta 20%; Cinza bruta 7,5%; Fibra bruta 1,5%; DHA 0,5%;",
-    "description": "Caraterísticas\nDescrição:\nComo funciona?\n1. Todos os gatos produzem um alergénio comum, Fel d1, na sua saliva.\n2. Quado os gatos comem Pro Plan LiveClear, uma proteína chave proveniente do ovo, liga-se ao Fel d1 e neutraliza-o.\n3. Quando oferecido diariamente, o alimento para gatos Pro Plan LiveClear reduz significativamente os alergénios no pelo e pele descamada do gato.\n4. O alimento Pro Plan LiveClear atua de forma simples e segura, numa dieta de manutenção para gatos, completa e equilibrada.\nSabor:\nPeru",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: Peru (16%), arroz, proteína de peru desidratada, proteína de soja em pó, proteína de ervilha, gordura de porco, farinha de proteína de milho, amido de milho, raíz de chicória desidratada, (2%), substâncias minerais, ovo desidratado, vísceras organoléticas, gema de ovo em pó (0,6%), óleo de peixe, leveduras.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 40%; Matéria gorda bruta 20%; Cinza bruta 7,5%; Fibra bruta 1,5%; DHA 0,5%;",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 20.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 49,
-    "tier": "Tier C (Básico / Cereais e Subprodutos)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Peru (16%)",
-    "is_grain_free": false,
-    "is_fractionated": true,
-    "has_corn_gluten": true,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 3.63,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 40.0,
-    "fat": 20.0,
-    "carbs": 23.0,
-    "meat_pct": 16,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 16,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Hidratos baixos (23.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 7.5
-  },
-  {
     "pid": "7400260",
     "name": "Ração para Gato Adulto Esterilizado Live Clear Peru Purina Pro Plan",
     "brand": "Purina Pro Plan",
@@ -16785,149 +16519,6 @@
     ],
     "fiber": 3.0,
     "ash": 6.5
-  },
-  {
-    "pid": "3691476",
-    "name": "Ração para Gato Júnior Royal Canin",
-    "brand": "Royal Canin",
-    "price": 6.37,
-    "unit_price_kg": 13.54,
-    "pack_size": "emb. 2 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-royal-canin-458158",
-    "retailer": "ZU",
-    "ingredients": "Composição: proteínas de aves desidratadas, arroz, isolado de proteína vegetal*, gorduras animais, farinha de milho, hidrolisado de proteínas animais, farinha de trigo, glúten de milho, leveduras e produtos semelhantes, polpa de beterraba, fibras vegetais, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos (0,38%), tegumento e sementes de psyllium, hidrolisado de leveduras (fonte de mano-oligossacarídeos), extratos de leveduras (fonte de betaglucanos), extrato de flor de tagete (fonte de luteína).",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 36% - Matéria gorda bruta: 18% - Cinza bruta: 7,7% - Fibra bruta: 2,3% - Cálcio: 1,2%.",
-    "description": "Caraterísticas\nDescrição:\nO crescimento é uma fase essencial na vida do seu gatinho, marcada por grandes mudanças físicas e comportamentais. O ROYAL CANIN® Kitten foi formulado para apoiar o crescimento saudável e o desenvolvimento do sistema imunitário. Contém um complexo patenteado de antioxidantes, incluindo vitamina E, para ajudar a reforçar as defesas naturais. A fórmula inclui proteínas L.I.P. de elevada digestibilidade e prebióticos como FOS para apoiar a saúde digestiva. O teor energético e o equilíbrio de vitaminas e minerais, como vitamina D e cálcio, são adaptados a esta fase.\nPara satisfazer as preferências individuais de cada gato, o ROYAL CANIN® Kitten também está disponível sob a forma de alimento húmido num delicioso molho ou numa suculenta geleia. Se está a pensar em alimentação mista, basta seguir as nossas orientações de alimentação presentes na embalagem para garantir que o seu gato recebe a quantidade precisa de alimento seco e de alimento húmido para um máximo benefício.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: proteínas de aves desidratadas, arroz, isolado de proteína vegetal*, gorduras animais, farinha de milho, hidrolisado de proteínas animais, farinha de trigo, glúten de milho, leveduras e produtos semelhantes, polpa de beterraba, fibras vegetais, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos (0,38%), tegumento e sementes de psyllium, hidrolisado de leveduras (fonte de mano-oligossacarídeos), extratos de leveduras (fonte de betaglucanos), extrato de flor de tagete (fonte de luteína).",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 36% - Matéria gorda bruta: 18% - Cinza bruta: 7,7% - Fibra bruta: 2,3% - Cálcio: 1,2%.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 36.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 18.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.7,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.3,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.2,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 49,
-    "tier": "Tier C (Básico / Cereais e Subprodutos)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "proteínas de aves desidratadas",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": true,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 3.62,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 36.0,
-    "fat": 18.0,
-    "carbs": 28.0,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 19,
-    "animal_species_count": 0,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (28.0%)",
-        4
-      ],
-      [
-        "Cinza mineral equilibrada (7.7%)",
-        2
-      ],
-      [
-        "Complexidade (19 ingr., 0 esp.)",
-        -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "fiber": 2.3,
-    "ash": 7.7
   },
   {
     "pid": "5450207",
@@ -18183,8 +17774,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.5%)",
-        -3
+        "Gordura fora do limite seguro (23.5%)",
+        -9
       ],
       [
         "Hidratos baixos (21.1%)",
@@ -18559,6 +18150,149 @@
     "ash": 8.1
   },
   {
+    "pid": "5453982",
+    "name": "Ração para Gato Esterilizado Júnior Royal Canin",
+    "brand": "Royal Canin",
+    "price": 6.37,
+    "unit_price_kg": 15.93,
+    "pack_size": "emb. 400 g",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-esterilizado-junior-royal-canin-458144",
+    "retailer": "ZU",
+    "ingredients": "Composição: proteínas de aves desidratadas, glúten de trigo*, fibras vegetais, farinha de trigo, gorduras animais, proteínas de aves de capoeira hidrolisadas, farinha de milho, arroz, milho, glúten de milho, polpa de beterraba, sais minerais, óleo de soja, produtos de leveduras, tegumentos e sementes de psyllium, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,27%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
+    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 12,0% - Cinza bruta: 7,4% - Fibra bruta: 9,8% - Cálcio: 1,04% - Fósforo: 0,95% - Ácido gordo ómega-3 (DHA): 0,14% - Vitamina E: 420 mg/kg - Vitamina C: 180 mg/kg.",
+    "description": "Caraterísticas\nDescrição:\nO alimento ROYAL CANIN® Kitten Sterilised fornece uma combinação especial de vitaminas, sais minerais e um complexo patenteado de antioxidantes para suportar as defesas do seu gatinho ao longo desta etapa da vida.\nOs gatinhos esterilizados tendem a comer mais e, por isso, o alimento esterilizado ROYAL CANIN® Kitten Sterilised inclui um nível mais baixo de gordura para ajudar a controlar adequadamente os níveis ideais de peso sem comprometer um crescimento saudável.\nEste alimento possui proteínas e prebióticos com uma elevada digestibilidade, concebido para ser macio o suficiente para ser facilmente mastigável pelo seu gatinho. Além disso, o alimento esterilizado ROYAL CANIN® Kitten Sterilised foi concebido para ajudar a manter a saúde do sistema urinário do seu gato.\nPara satisfazer as preferências individuais de cada gato, o ROYAL CANIN® Kitten Sterilised também está disponível sob a forma de alimento húmido seja num delicioso molho ou numa suculenta geleia.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: proteínas de aves desidratadas, glúten de trigo*, fibras vegetais, farinha de trigo, gorduras animais, proteínas de aves de capoeira hidrolisadas, farinha de milho, arroz, milho, glúten de milho, polpa de beterraba, sais minerais, óleo de soja, produtos de leveduras, tegumentos e sementes de psyllium, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,27%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 12,0% - Cinza bruta: 7,4% - Fibra bruta: 9,8% - Cálcio: 1,04% - Fósforo: 0,95% - Ácido gordo ómega-3 (DHA): 0,14% - Vitamina E: 420 mg/kg - Vitamina C: 180 mg/kg.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 34.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.4,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 9.8,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.04,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 0.95,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.09
+    },
+    "score": 49,
+    "tier": "Tier C (Básico / Cereais e Subprodutos)",
+    "is_kitten": true,
+    "is_sterilised": true,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "proteínas de aves desidratadas",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": true,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 3.08,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 34.0,
+    "fat": 12.0,
+    "carbs": 28.8,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 20,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos equilibrados (28.8%)",
+        4
+      ],
+      [
+        "Fibra excessiva (9.8%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (7.4%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.09)",
+        4
+      ],
+      [
+        "Complexidade (20 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "fiber": 9.8,
+    "ash": 7.4
+  },
+  {
     "pid": "5450209",
     "name": "Ração para Gato Fibre Response Royal Canin Veterinary Diets",
     "brand": "Royal Canin Veterinary Diets",
@@ -18721,17 +18455,17 @@
     "ash": 8.1
   },
   {
-    "pid": "3691470",
-    "name": "Ração para Gato First Age Mother & Babycat Royal Canin",
+    "pid": "3691472",
+    "name": "Ração para Gato Adulto Pelo e Pele Royal Canin",
     "brand": "Royal Canin",
-    "price": 6.55,
-    "unit_price_kg": 16.38,
+    "price": 6.63,
+    "unit_price_kg": 16.58,
     "pack_size": "emb. 400 g",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-first-age-mother-babycat-royal-canin-458145",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-pelo-e-pele-royal-canin-458122",
     "retailer": "ZU",
-    "ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
-    "description": "Caraterísticas\nDescrição:\nDurante as suas primeiras 3 semanas, os gatinhos dependem do leite da sua mãe. A partir daí, começam a mostrar interesse pelo alimento semi-sólido, primeiro lambendo o que a mãe está a comer e depois aprendendo a mastigar.\nO ROYAL CANIN® Mother & Babycat é indicado para gatas gestantes ou lactantes e para gatinhos até aos 4 meses. A fórmula responde às elevadas necessidades energéticas da mãe e apoia o desenvolvimento saudável dos gatinhos. Contém vitaminas C e E para reforçar o sistema imunitário, DHA para o desenvolvimento cerebral e visual, e uma combinação de prebióticos MOS e proteínas altamente digestíveis para a saúde digestiva. O croquete é fácil de reidratar, formando uma papa ideal para o desmame.\nEm 4 meses, precisarão de reajustar a alimentação e podem transitar para os alimentos ROYAL CANIN® Kitten. Disponíveis em alimento seco ou alimento húmido em diferentes texturas: pedaços em molho, pedaços em geleia e patê.",
+    "ingredients": "Composição: Proteína de carne de aves (desidratada), milho, arroz, isolado de proteínas vegetais*, trigo, gordura de origem animal, proteína de origem animal (hidrolisada), farinha de trigo, lignocelulose, óleo de soja, polpa de beterraba desidratada, minerais, leveduras e subprodutos, óleo de peixe, fruto-oligossacarídeos, psílio (cascas e sementes) (0,5 %), óleo de borragem. L.I.P.: seleção de proteínas pela sua fácil assimilação. Aditivos: Aditivos nutricionais: Vitamina A (22 000 UI/kg), vitamina D3 (800 UI/kg), E1 [ferro] (37 mg/kg), E2 [iodo] (3,7 mg/kg), E4 [cobre] (11 mg/kg), E5 [manganês] (48 mg/kg], E6 [zinco] (145 mg/kg), E8 [selénio] (0,06 mg/kg). Aditivos tecnológicos: Clinoptilolite de origem sedimentar (10 g/kg). Conservantes, antioxidantes.",
+    "nutrition_raw": "Proteína: 30.0%; Gordura: 15.0%; Fibra: 4.1%; Cinza: 8.1%; Cálcio: 1.14%; Fósforo: 1.1%; Magnésio: 0.08%; Ácido araquidônico: 0.07%; Biotina (vitamina H): 3.37mg; Cloreto: 0.72%; Colina: 2.5mg; Ferro: 238.0mg; Humidade: 5.5%; Ácido fólico: 12.6mg; Iodo: 5.3mg; Potássio: 0.7%; Cobre: 11.0mg; L-carnitina: 50.0mg; Ácido linoleíco: 3.99%; Cistina: 0.68g; Sódio: 0.6%; Niacina (vitamina B3): 174.6mg; Ácidos gordos Omega-3: 0.84%; Ácidos gordos Omega-6: 4.23%; Ácido pantoténico: 61.8mg; Fibras vegetais: 11.3%; Selénio: 0.33mg; Amido: 25.2%; Taurina: 0.2%; Zinco: 222.0mg; Vitamina A: 22.0IU; Vitamina B1 (tiamina): 15.7mg; Vitamina B12 (cobalamina): 0.16mg; Vitamina B2 (riboflavina): 56.4mg; Vitamina B6 (piridoxina): 44.7mg; Vitamina C (ácido ascórbico): 200.0mg; Vitamina D3: 900.0mg; Vitamina E (tocoferol): 500.0mg; Energia metabolizável: 3.85kcal; Fibras alimentares: 11.3%; EPA / DHA: 0.31mg; Arginina: 1.8%; L-lisina: 1.43%; DL-Metionina: 0.87%; Metionina / Cistina: 1.52%; Extrativos não nitrogenados: 32.4mg",
+    "description": "Caraterísticas\nDescrição:\nOs ácidos gordos essenciais (como o ómega 3 e o ómega 6) são altamente benéficos para saúde da pele e da pelagem do seu gato. Um fornecimento insuficiente de determinados aminoácidos pode originar sinais clínicos que indicam que uma mudança na dieta do seu gato pode ser a ação acertada a tomar.  O ROYAL CANIN® Hair & Skin Care é um complexo exclusivo de nutrientes que ajudam a suportar a função de barreira da pele. Contém proteínas de elevada qualidade, incluindo aminoácidos específicos, para manter o crescimento saudável do pelo e a renovação da pele.  O ROYAL CANIN® Hair & Skin Care também inclui uma combinação essencial de ácidos gordos ómega 3 e ómega 6 devido aos seus efeitos benéficos sobre a saúde da pele e a condição da pelagem. A fórmula também contém óleo de soja e de borragem (rico em ácidos gama-linolénicos), assim como óleo de peixe, para contribuir para uma pelagem saudável e brilhante.",
     "is_reconciled": false,
     "formulation_id": null,
     "has_conflicts": false,
@@ -18739,53 +18473,53 @@
     "reconciliation_notes": [
       "No formulation match found"
     ],
-    "raw_ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
+    "raw_ingredients": "Composição: Proteína de carne de aves (desidratada), milho, arroz, isolado de proteínas vegetais*, trigo, gordura de origem animal, proteína de origem animal (hidrolisada), farinha de trigo, lignocelulose, óleo de soja, polpa de beterraba desidratada, minerais, leveduras e subprodutos, óleo de peixe, fruto-oligossacarídeos, psílio (cascas e sementes) (0,5 %), óleo de borragem. L.I.P.: seleção de proteínas pela sua fácil assimilação. Aditivos: Aditivos nutricionais: Vitamina A (22 000 UI/kg), vitamina D3 (800 UI/kg), E1 [ferro] (37 mg/kg), E2 [iodo] (3,7 mg/kg), E4 [cobre] (11 mg/kg), E5 [manganês] (48 mg/kg], E6 [zinco] (145 mg/kg), E8 [selénio] (0,06 mg/kg). Aditivos tecnológicos: Clinoptilolite de origem sedimentar (10 g/kg). Conservantes, antioxidantes.",
+    "raw_nutrition_raw": "Proteína: 30.0%; Gordura: 15.0%; Fibra: 4.1%; Cinza: 8.1%; Cálcio: 1.14%; Fósforo: 1.1%; Magnésio: 0.08%; Ácido araquidônico: 0.07%; Biotina (vitamina H): 3.37mg; Cloreto: 0.72%; Colina: 2.5mg; Ferro: 238.0mg; Humidade: 5.5%; Ácido fólico: 12.6mg; Iodo: 5.3mg; Potássio: 0.7%; Cobre: 11.0mg; L-carnitina: 50.0mg; Ácido linoleíco: 3.99%; Cistina: 0.68g; Sódio: 0.6%; Niacina (vitamina B3): 174.6mg; Ácidos gordos Omega-3: 0.84%; Ácidos gordos Omega-6: 4.23%; Ácido pantoténico: 61.8mg; Fibras vegetais: 11.3%; Selénio: 0.33mg; Amido: 25.2%; Taurina: 0.2%; Zinco: 222.0mg; Vitamina A: 22.0IU; Vitamina B1 (tiamina): 15.7mg; Vitamina B12 (cobalamina): 0.16mg; Vitamina B2 (riboflavina): 56.4mg; Vitamina B6 (piridoxina): 44.7mg; Vitamina C (ácido ascórbico): 200.0mg; Vitamina D3: 900.0mg; Vitamina E (tocoferol): 500.0mg; Energia metabolizável: 3.85kcal; Fibras alimentares: 11.3%; EPA / DHA: 0.31mg; Arginina: 1.8%; L-lisina: 1.43%; DL-Metionina: 0.87%; Metionina / Cistina: 1.52%; Extrativos não nitrogenados: 32.4mg",
     "nutrition_parsed": {
       "status": "valid",
       "protein": {
-        "value": 34.0,
+        "value": 30.0,
         "status": "valid"
       },
       "fat": {
-        "value": 25.0,
+        "value": 15.0,
         "status": "valid"
       },
       "moisture": {
-        "value": null,
-        "status": "missing"
+        "value": 5.5,
+        "status": "valid"
       },
       "ash": {
-        "value": 7.3,
+        "value": 8.1,
         "status": "valid"
       },
       "fiber": {
-        "value": 1.7,
+        "value": 4.1,
         "status": "valid"
       },
       "calcium": {
-        "value": null,
-        "status": "missing"
+        "value": 1.14,
+        "status": "valid"
       },
       "phosphorus": {
-        "value": null,
-        "status": "missing"
+        "value": 1.1,
+        "status": "valid"
       },
       "magnesium": {
-        "value": null,
-        "status": "missing"
+        "value": 0.08,
+        "status": "valid"
       },
       "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
+        "value": 0.2,
+        "unit": "%",
+        "status": "valid"
       },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
+      "dm_pct": 94.5,
+      "protein_dmb": 31.7,
+      "fat_dmb": 15.9,
+      "carbs_nfe": 37.3,
+      "carbs_dmb": 39.5,
+      "ca_p_ratio": 1.04
     },
     "score": 49,
     "tier": "Tier C (Básico / Cereais e Subprodutos)",
@@ -18793,24 +18527,39 @@
     "is_sterilised": false,
     "is_ranked": true,
     "unranked_reasons": [],
-    "first_ingredient": "proteínas de aves de capoeira desidratadas",
+    "first_ingredient": "Proteína de carne de aves (desidratada)",
     "is_grain_free": false,
     "is_fractionated": false,
-    "has_corn_gluten": true,
+    "has_corn_gluten": false,
     "has_colorants": false,
-    "has_taurine": false,
+    "has_taurine": true,
     "has_marine_omega": true,
-    "value_ratio": 2.99,
-    "carb_band": "15-25% (Moderado) (Est.)",
+    "value_ratio": 2.96,
+    "carb_band": ">35% (Muito Alto)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.383908+00:00",
+    "classification": "complete",
     "has_material_conflict": false,
-    "protein": 34.0,
-    "fat": 25.0,
-    "carbs": 24.0,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "3691472",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "zoo_royal_canin_royal_canin_indoor_long_hair_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 30.0,
+    "fat": 15.0,
+    "carbs": 37.3,
     "meat_pct": null,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
-    "composition_ingredient_count": 16,
+    "composition_ingredient_count": 17,
     "animal_species_count": 0,
     "is_extreme_complexity": false,
     "is_simple_formula": false,
@@ -18828,32 +18577,44 @@
         -16
       ],
       [
-        "Glúten/proteína de milho",
-        -12
+        "Taurina declarada",
+        3
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         3
       ],
       [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
+        "Proteína baixa (30.0%)",
+        -8
       ],
       [
-        "Hidratos baixos (24.0%)",
-        12
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
-        "Cinza mineral equilibrada (7.3%)",
+        "Excesso de amido/hidratos (37.3%)",
+        -14
+      ],
+      [
+        "Fibra ideal (4.1%)",
         2
       ],
       [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
+        "Cinza mineral equilibrada (8.1%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.04)",
+        4
       ]
     ],
-    "fiber": 1.7,
-    "ash": 7.3
+    "fiber": 4.1,
+    "ash": 8.1
   },
   {
     "pid": "5450195",
@@ -19014,149 +18775,6 @@
     "ash": 6.4
   },
   {
-    "pid": "3691469",
-    "name": "Ração para Gato Júnior Persa Royal Canin",
-    "brand": "Royal Canin",
-    "price": 6.82,
-    "unit_price_kg": 17.05,
-    "pack_size": "emb. 400 g",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-persa-royal-canin-458157",
-    "retailer": "ZU",
-    "ingredients": "Composição: Proteínas de aves desidratadas, arroz, gorduras animais, milho, isolato de proteína vegetal, hidrolisado de proteínas animais, fibras vegetais, polpa de beterraba, leveduras e produtos semelhantes, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos, tegumento e sementes de psyllium (0,5%), hidrolisado de leveduras (fonte de mano-oligossacarídeos), óleo de borragem, extrato de flor de tagete (fonte de luteína).",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta 32%; Matéria gorda bruta 22%; Cinza bruta 7,9%; Fibra bruta 2,8%; Cálcio 1,2%; Fósforo 1%; Ácidos gordos Ómega 6 49,4g; Ácidos gordos Ómega 3 10,8g.",
-    "description": "Caraterísticas\nDescrição:\nO gatinho Persa tem características típicas da raça que têm de ser levadas em conta quando escolhe a sua alimentação. O bem-estar e o crescimento do seu gatinho Persa merecem uma atenção especial, especialmente enquanto o seu sistema imunitário ainda está em desenvolvimento. O ROYAL CANIN® Persian Kitten é formulado tendo em conta as necessidades específicas do seu gatinho Persa. Ao dar-lhe alimento com o melhor suporte nutricional, está a dar-lhe um início de vida mais saudável. À medida que cresce, o seu gatinho Persa começa a desenvolver as características da raça: pelo comprido, denso e sedoso. uma pelagem que precisa de suporte nutricional e de uma correta nutrição desde o início. O ROYAL CANIN® Persian Kitten tem um teor proteico adaptado, assim como vitaminas e sais minerais equilibradas, que contribuem não só para a saúde do seu gatinho, mas também para uma pelagem bonita e uma pele saudável.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: Proteínas de aves desidratadas, arroz, gorduras animais, milho, isolato de proteína vegetal, hidrolisado de proteínas animais, fibras vegetais, polpa de beterraba, leveduras e produtos semelhantes, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos, tegumento e sementes de psyllium (0,5%), hidrolisado de leveduras (fonte de mano-oligossacarídeos), óleo de borragem, extrato de flor de tagete (fonte de luteína).",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 32%; Matéria gorda bruta 22%; Cinza bruta 7,9%; Fibra bruta 2,8%; Cálcio 1,2%; Fósforo 1%; Ácidos gordos Ómega 6 49,4g; Ácidos gordos Ómega 3 10,8g.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 32.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 22.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.9,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 2.8,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.2,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.0,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.2
-    },
-    "score": 49,
-    "tier": "Tier C (Básico / Cereais e Subprodutos)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Proteínas de aves desidratadas",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 2.87,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 32.0,
-    "fat": 22.0,
-    "carbs": 27.3,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 17,
-    "animal_species_count": 0,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína baixa (32.0%)",
-        -8
-      ],
-      [
-        "Gordura muito alta Júnior (22.0%)",
-        -3
-      ],
-      [
-        "Hidratos equilibrados (27.3%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.9%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.2)",
-        4
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "fiber": 2.8,
-    "ash": 7.9
-  },
-  {
     "pid": "5454192",
     "name": "Ração para Gato Júnior British Shorthair Royal Canin",
     "brand": "Royal Canin",
@@ -19291,6 +18909,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.8%)",
         12
       ],
@@ -19301,10 +18923,6 @@
       [
         "Complexidade (21 ingr., 0 esp.)",
         -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
       ]
     ],
     "fiber": 2.2,
@@ -19434,8 +19052,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (30.9%)",
@@ -19933,8 +19551,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.7%)",
-        -3
+        "Gordura fora do limite seguro (21.7%)",
+        -9
       ],
       [
         "Hidratos baixos (22.4%)",
@@ -20259,17 +19877,17 @@
     "ash": 6.5
   },
   {
-    "pid": "3691472",
-    "name": "Ração para Gato Adulto Pelo e Pele Royal Canin",
-    "brand": "Royal Canin",
-    "price": 6.63,
-    "unit_price_kg": 16.58,
-    "pack_size": "emb. 400 g",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-pelo-e-pele-royal-canin-458122",
+    "pid": "7400259",
+    "name": "Ração para Gato Júnior Live Clear Peru Purina Pro Plan",
+    "brand": "Purina Pro Plan",
+    "price": 18.89,
+    "unit_price_kg": 13.49,
+    "pack_size": "emb. 1,4 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-live-clear-peru-purina-pro-plan-7400259",
     "retailer": "ZU",
-    "ingredients": "Composição: Proteína de carne de aves (desidratada), milho, arroz, isolado de proteínas vegetais*, trigo, gordura de origem animal, proteína de origem animal (hidrolisada), farinha de trigo, lignocelulose, óleo de soja, polpa de beterraba desidratada, minerais, leveduras e subprodutos, óleo de peixe, fruto-oligossacarídeos, psílio (cascas e sementes) (0,5 %), óleo de borragem. L.I.P.: seleção de proteínas pela sua fácil assimilação. Aditivos: Aditivos nutricionais: Vitamina A (22 000 UI/kg), vitamina D3 (800 UI/kg), E1 [ferro] (37 mg/kg), E2 [iodo] (3,7 mg/kg), E4 [cobre] (11 mg/kg), E5 [manganês] (48 mg/kg], E6 [zinco] (145 mg/kg), E8 [selénio] (0,06 mg/kg). Aditivos tecnológicos: Clinoptilolite de origem sedimentar (10 g/kg). Conservantes, antioxidantes.",
-    "nutrition_raw": "Proteína: 30.0%; Gordura: 15.0%; Fibra: 4.1%; Cinza: 8.1%; Cálcio: 1.14%; Fósforo: 1.1%; Magnésio: 0.08%; Ácido araquidônico: 0.07%; Biotina (vitamina H): 3.37mg; Cloreto: 0.72%; Colina: 2.5mg; Ferro: 238.0mg; Humidade: 5.5%; Ácido fólico: 12.6mg; Iodo: 5.3mg; Potássio: 0.7%; Cobre: 11.0mg; L-carnitina: 50.0mg; Ácido linoleíco: 3.99%; Cistina: 0.68g; Sódio: 0.6%; Niacina (vitamina B3): 174.6mg; Ácidos gordos Omega-3: 0.84%; Ácidos gordos Omega-6: 4.23%; Ácido pantoténico: 61.8mg; Fibras vegetais: 11.3%; Selénio: 0.33mg; Amido: 25.2%; Taurina: 0.2%; Zinco: 222.0mg; Vitamina A: 22.0IU; Vitamina B1 (tiamina): 15.7mg; Vitamina B12 (cobalamina): 0.16mg; Vitamina B2 (riboflavina): 56.4mg; Vitamina B6 (piridoxina): 44.7mg; Vitamina C (ácido ascórbico): 200.0mg; Vitamina D3: 900.0mg; Vitamina E (tocoferol): 500.0mg; Energia metabolizável: 3.85kcal; Fibras alimentares: 11.3%; EPA / DHA: 0.31mg; Arginina: 1.8%; L-lisina: 1.43%; DL-Metionina: 0.87%; Metionina / Cistina: 1.52%; Extrativos não nitrogenados: 32.4mg",
-    "description": "Caraterísticas\nDescrição:\nOs ácidos gordos essenciais (como o ómega 3 e o ómega 6) são altamente benéficos para saúde da pele e da pelagem do seu gato. Um fornecimento insuficiente de determinados aminoácidos pode originar sinais clínicos que indicam que uma mudança na dieta do seu gato pode ser a ação acertada a tomar.  O ROYAL CANIN® Hair & Skin Care é um complexo exclusivo de nutrientes que ajudam a suportar a função de barreira da pele. Contém proteínas de elevada qualidade, incluindo aminoácidos específicos, para manter o crescimento saudável do pelo e a renovação da pele.  O ROYAL CANIN® Hair & Skin Care também inclui uma combinação essencial de ácidos gordos ómega 3 e ómega 6 devido aos seus efeitos benéficos sobre a saúde da pele e a condição da pelagem. A fórmula também contém óleo de soja e de borragem (rico em ácidos gama-linolénicos), assim como óleo de peixe, para contribuir para uma pelagem saudável e brilhante.",
+    "ingredients": "Composição: Peru (16%), arroz, proteína de peru desidratada, proteína de soja em pó, proteína de ervilha, gordura de porco, farinha de proteína de milho, amido de milho, raíz de chicória desidratada, (2%), substâncias minerais, ovo desidratado, vísceras organoléticas, gema de ovo em pó (0,6%), óleo de peixe, leveduras.",
+    "nutrition_raw": "Constituintes Analíticos: Proteína 40%; Matéria gorda bruta 20%; Cinza bruta 7,5%; Fibra bruta 1,5%; DHA 0,5%;",
+    "description": "Caraterísticas\nDescrição:\nComo funciona?\n1. Todos os gatos produzem um alergénio comum, Fel d1, na sua saliva.\n2. Quado os gatos comem Pro Plan LiveClear, uma proteína chave proveniente do ovo, liga-se ao Fel d1 e neutraliza-o.\n3. Quando oferecido diariamente, o alimento para gatos Pro Plan LiveClear reduz significativamente os alergénios no pelo e pele descamada do gato.\n4. O alimento Pro Plan LiveClear atua de forma simples e segura, numa dieta de manutenção para gatos, completa e equilibrada.\nSabor:\nPeru",
     "is_reconciled": false,
     "formulation_id": null,
     "has_conflicts": false,
@@ -20277,53 +19895,53 @@
     "reconciliation_notes": [
       "No formulation match found"
     ],
-    "raw_ingredients": "Composição: Proteína de carne de aves (desidratada), milho, arroz, isolado de proteínas vegetais*, trigo, gordura de origem animal, proteína de origem animal (hidrolisada), farinha de trigo, lignocelulose, óleo de soja, polpa de beterraba desidratada, minerais, leveduras e subprodutos, óleo de peixe, fruto-oligossacarídeos, psílio (cascas e sementes) (0,5 %), óleo de borragem. L.I.P.: seleção de proteínas pela sua fácil assimilação. Aditivos: Aditivos nutricionais: Vitamina A (22 000 UI/kg), vitamina D3 (800 UI/kg), E1 [ferro] (37 mg/kg), E2 [iodo] (3,7 mg/kg), E4 [cobre] (11 mg/kg), E5 [manganês] (48 mg/kg], E6 [zinco] (145 mg/kg), E8 [selénio] (0,06 mg/kg). Aditivos tecnológicos: Clinoptilolite de origem sedimentar (10 g/kg). Conservantes, antioxidantes.",
-    "raw_nutrition_raw": "Proteína: 30.0%; Gordura: 15.0%; Fibra: 4.1%; Cinza: 8.1%; Cálcio: 1.14%; Fósforo: 1.1%; Magnésio: 0.08%; Ácido araquidônico: 0.07%; Biotina (vitamina H): 3.37mg; Cloreto: 0.72%; Colina: 2.5mg; Ferro: 238.0mg; Humidade: 5.5%; Ácido fólico: 12.6mg; Iodo: 5.3mg; Potássio: 0.7%; Cobre: 11.0mg; L-carnitina: 50.0mg; Ácido linoleíco: 3.99%; Cistina: 0.68g; Sódio: 0.6%; Niacina (vitamina B3): 174.6mg; Ácidos gordos Omega-3: 0.84%; Ácidos gordos Omega-6: 4.23%; Ácido pantoténico: 61.8mg; Fibras vegetais: 11.3%; Selénio: 0.33mg; Amido: 25.2%; Taurina: 0.2%; Zinco: 222.0mg; Vitamina A: 22.0IU; Vitamina B1 (tiamina): 15.7mg; Vitamina B12 (cobalamina): 0.16mg; Vitamina B2 (riboflavina): 56.4mg; Vitamina B6 (piridoxina): 44.7mg; Vitamina C (ácido ascórbico): 200.0mg; Vitamina D3: 900.0mg; Vitamina E (tocoferol): 500.0mg; Energia metabolizável: 3.85kcal; Fibras alimentares: 11.3%; EPA / DHA: 0.31mg; Arginina: 1.8%; L-lisina: 1.43%; DL-Metionina: 0.87%; Metionina / Cistina: 1.52%; Extrativos não nitrogenados: 32.4mg",
+    "raw_ingredients": "Composição: Peru (16%), arroz, proteína de peru desidratada, proteína de soja em pó, proteína de ervilha, gordura de porco, farinha de proteína de milho, amido de milho, raíz de chicória desidratada, (2%), substâncias minerais, ovo desidratado, vísceras organoléticas, gema de ovo em pó (0,6%), óleo de peixe, leveduras.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 40%; Matéria gorda bruta 20%; Cinza bruta 7,5%; Fibra bruta 1,5%; DHA 0,5%;",
     "nutrition_parsed": {
       "status": "valid",
       "protein": {
-        "value": 30.0,
+        "value": 40.0,
         "status": "valid"
       },
       "fat": {
-        "value": 15.0,
+        "value": 20.0,
         "status": "valid"
       },
       "moisture": {
-        "value": 5.5,
-        "status": "valid"
+        "value": null,
+        "status": "missing"
       },
       "ash": {
-        "value": 8.1,
+        "value": 7.5,
         "status": "valid"
       },
       "fiber": {
-        "value": 4.1,
+        "value": 1.5,
         "status": "valid"
       },
       "calcium": {
-        "value": 1.14,
-        "status": "valid"
+        "value": null,
+        "status": "missing"
       },
       "phosphorus": {
-        "value": 1.1,
-        "status": "valid"
+        "value": null,
+        "status": "missing"
       },
       "magnesium": {
-        "value": 0.08,
-        "status": "valid"
+        "value": null,
+        "status": "missing"
       },
       "taurine": {
-        "value": 0.2,
-        "unit": "%",
-        "status": "valid"
+        "value": null,
+        "unit": null,
+        "status": "missing"
       },
-      "dm_pct": 94.5,
-      "protein_dmb": 31.7,
-      "fat_dmb": 15.9,
-      "carbs_nfe": 37.3,
-      "carbs_dmb": 39.5,
-      "ca_p_ratio": 1.04
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
     },
     "score": 48,
     "tier": "Tier C (Básico / Cereais e Subprodutos)",
@@ -20331,40 +19949,25 @@
     "is_sterilised": false,
     "is_ranked": true,
     "unranked_reasons": [],
-    "first_ingredient": "Proteína de carne de aves (desidratada)",
+    "first_ingredient": "Peru (16%)",
     "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
+    "is_fractionated": true,
+    "has_corn_gluten": true,
     "has_colorants": false,
-    "has_taurine": true,
+    "has_taurine": false,
     "has_marine_omega": true,
-    "value_ratio": 2.9,
-    "carb_band": ">35% (Muito Alto)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.383908+00:00",
-    "classification": "complete",
+    "value_ratio": 3.56,
+    "carb_band": "15-25% (Moderado) (Est.)",
     "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "3691472",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "zoo_royal_canin_royal_canin_indoor_long_hair_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 30.0,
-    "fat": 15.0,
-    "carbs": 37.3,
-    "meat_pct": null,
+    "protein": 40.0,
+    "fat": 20.0,
+    "carbs": 23.0,
+    "meat_pct": 16,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
-    "composition_ingredient_count": 17,
-    "animal_species_count": 0,
+    "composition_ingredient_count": 16,
+    "animal_species_count": 2,
     "is_extreme_complexity": false,
     "is_simple_formula": false,
     "score_breakdown": [
@@ -20381,44 +19984,36 @@
         -16
       ],
       [
-        "Taurina declarada",
-        3
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         3
       ],
       [
-        "Proteína baixa (30.0%)",
-        -8
+        "Proteína excelente (40.0%)",
+        12
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
-        "Excesso de amido/hidratos (37.3%)",
-        -14
+        "Hidratos baixos (23.0%)",
+        12
       ],
       [
-        "Fibra ideal (4.1%)",
+        "Cinza mineral equilibrada (7.5%)",
         2
-      ],
-      [
-        "Cinza mineral equilibrada (8.1%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.04)",
-        4
       ]
     ],
-    "fiber": 4.1,
-    "ash": 8.1
+    "fiber": 1.5,
+    "ash": 7.5
   },
   {
     "pid": "7932794",
@@ -20501,7 +20096,7 @@
     "value_ratio": 6.41,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.983397+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.831674+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21070,7 +20665,7 @@
     "value_ratio": 14.11,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.992866+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.832611+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21218,7 +20813,7 @@
     "value_ratio": 13.94,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.993002+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.832738+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21516,7 +21111,7 @@
     "value_ratio": 9.77,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.993372+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.833101+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21582,6 +21177,145 @@
     ],
     "fiber": 2.2,
     "ash": 7.5
+  },
+  {
+    "pid": "3691469",
+    "name": "Ração para Gato Júnior Persa Royal Canin",
+    "brand": "Royal Canin",
+    "price": 6.82,
+    "unit_price_kg": 17.05,
+    "pack_size": "emb. 400 g",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-persa-royal-canin-458157",
+    "retailer": "ZU",
+    "ingredients": "Composição: Proteínas de aves desidratadas, arroz, gorduras animais, milho, isolato de proteína vegetal, hidrolisado de proteínas animais, fibras vegetais, polpa de beterraba, leveduras e produtos semelhantes, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos, tegumento e sementes de psyllium (0,5%), hidrolisado de leveduras (fonte de mano-oligossacarídeos), óleo de borragem, extrato de flor de tagete (fonte de luteína).",
+    "nutrition_raw": "Constituintes Analíticos: Proteína bruta 32%; Matéria gorda bruta 22%; Cinza bruta 7,9%; Fibra bruta 2,8%; Cálcio 1,2%; Fósforo 1%; Ácidos gordos Ómega 6 49,4g; Ácidos gordos Ómega 3 10,8g.",
+    "description": "Caraterísticas\nDescrição:\nO gatinho Persa tem características típicas da raça que têm de ser levadas em conta quando escolhe a sua alimentação. O bem-estar e o crescimento do seu gatinho Persa merecem uma atenção especial, especialmente enquanto o seu sistema imunitário ainda está em desenvolvimento. O ROYAL CANIN® Persian Kitten é formulado tendo em conta as necessidades específicas do seu gatinho Persa. Ao dar-lhe alimento com o melhor suporte nutricional, está a dar-lhe um início de vida mais saudável. À medida que cresce, o seu gatinho Persa começa a desenvolver as características da raça: pelo comprido, denso e sedoso. uma pelagem que precisa de suporte nutricional e de uma correta nutrição desde o início. O ROYAL CANIN® Persian Kitten tem um teor proteico adaptado, assim como vitaminas e sais minerais equilibradas, que contribuem não só para a saúde do seu gatinho, mas também para uma pelagem bonita e uma pele saudável.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: Proteínas de aves desidratadas, arroz, gorduras animais, milho, isolato de proteína vegetal, hidrolisado de proteínas animais, fibras vegetais, polpa de beterraba, leveduras e produtos semelhantes, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos, tegumento e sementes de psyllium (0,5%), hidrolisado de leveduras (fonte de mano-oligossacarídeos), óleo de borragem, extrato de flor de tagete (fonte de luteína).",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 32%; Matéria gorda bruta 22%; Cinza bruta 7,9%; Fibra bruta 2,8%; Cálcio 1,2%; Fósforo 1%; Ácidos gordos Ómega 6 49,4g; Ácidos gordos Ómega 3 10,8g.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 32.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 22.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.9,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.8,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.2,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.0,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.2
+    },
+    "score": 46,
+    "tier": "Tier C (Básico / Cereais e Subprodutos)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Proteínas de aves desidratadas",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 2.7,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 32.0,
+    "fat": 22.0,
+    "carbs": 27.3,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 17,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína baixa (32.0%)",
+        -8
+      ],
+      [
+        "Gordura fora do limite seguro (22.0%)",
+        -9
+      ],
+      [
+        "Hidratos equilibrados (27.3%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.9%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        4
+      ]
+    ],
+    "fiber": 2.8,
+    "ash": 7.9
   },
   {
     "pid": "7992365",
@@ -21664,7 +21398,7 @@
     "value_ratio": 12.1,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.988644+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.833226+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21886,6 +21620,145 @@
     "ash": 5.5
   },
   {
+    "pid": "3691476",
+    "name": "Ração para Gato Júnior Royal Canin",
+    "brand": "Royal Canin",
+    "price": 6.37,
+    "unit_price_kg": 13.54,
+    "pack_size": "emb. 2 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-royal-canin-458158",
+    "retailer": "ZU",
+    "ingredients": "Composição: proteínas de aves desidratadas, arroz, isolado de proteína vegetal*, gorduras animais, farinha de milho, hidrolisado de proteínas animais, farinha de trigo, glúten de milho, leveduras e produtos semelhantes, polpa de beterraba, fibras vegetais, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos (0,38%), tegumento e sementes de psyllium, hidrolisado de leveduras (fonte de mano-oligossacarídeos), extratos de leveduras (fonte de betaglucanos), extrato de flor de tagete (fonte de luteína).",
+    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 36% - Matéria gorda bruta: 18% - Cinza bruta: 7,7% - Fibra bruta: 2,3% - Cálcio: 1,2%.",
+    "description": "Caraterísticas\nDescrição:\nO crescimento é uma fase essencial na vida do seu gatinho, marcada por grandes mudanças físicas e comportamentais. O ROYAL CANIN® Kitten foi formulado para apoiar o crescimento saudável e o desenvolvimento do sistema imunitário. Contém um complexo patenteado de antioxidantes, incluindo vitamina E, para ajudar a reforçar as defesas naturais. A fórmula inclui proteínas L.I.P. de elevada digestibilidade e prebióticos como FOS para apoiar a saúde digestiva. O teor energético e o equilíbrio de vitaminas e minerais, como vitamina D e cálcio, são adaptados a esta fase.\nPara satisfazer as preferências individuais de cada gato, o ROYAL CANIN® Kitten também está disponível sob a forma de alimento húmido num delicioso molho ou numa suculenta geleia. Se está a pensar em alimentação mista, basta seguir as nossas orientações de alimentação presentes na embalagem para garantir que o seu gato recebe a quantidade precisa de alimento seco e de alimento húmido para um máximo benefício.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: proteínas de aves desidratadas, arroz, isolado de proteína vegetal*, gorduras animais, farinha de milho, hidrolisado de proteínas animais, farinha de trigo, glúten de milho, leveduras e produtos semelhantes, polpa de beterraba, fibras vegetais, óleo de peixe, óleo de soja, sais minerais, fruto-oligossacarídeos (0,38%), tegumento e sementes de psyllium, hidrolisado de leveduras (fonte de mano-oligossacarídeos), extratos de leveduras (fonte de betaglucanos), extrato de flor de tagete (fonte de luteína).",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 36% - Matéria gorda bruta: 18% - Cinza bruta: 7,7% - Fibra bruta: 2,3% - Cálcio: 1,2%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 36.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 18.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.7,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 2.3,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.2,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 45,
+    "tier": "Tier C (Básico / Cereais e Subprodutos)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "proteínas de aves desidratadas",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": true,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 3.32,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 36.0,
+    "fat": 18.0,
+    "carbs": 28.0,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 19,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (28.0%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.7%)",
+        2
+      ],
+      [
+        "Complexidade (19 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "fiber": 2.3,
+    "ash": 7.7
+  },
+  {
     "pid": "7416737",
     "name": "Ração para Gato Adulto Sphynx 33 Royal Canin",
     "brand": "Royal Canin",
@@ -22022,6 +21895,268 @@
       ]
     ],
     "fiber": 5.0,
+    "ash": 7.3
+  },
+  {
+    "pid": "7735704",
+    "name": "Ração para Gato Júnior Mother & Babydog Royal Canin",
+    "brand": "Royal Canin",
+    "price": 116.65,
+    "unit_price_kg": 11.67,
+    "pack_size": "emb. 10 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-mother-babydog-royal-canin-7735704",
+    "retailer": "ZU",
+    "ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
+    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
+    "description": "Caraterísticas\nDescrição:\nDurante as suas primeiras 3 semanas, os gatinhos dependem do leite da sua mãe. A partir daí, começam a mostrar interesse pelo alimento semi-sólido, primeiro lambendo o que a mãe está a comer e depois aprendendo a mastigar. O ROYAL CANIN® Mother & Babycat é indicado para gatas gestantes ou lactantes e gatinhos até aos 4 meses. A fórmula responde às elevadas necessidades energéticas desta fase e contém vitaminas C e E para apoiar o sistema imunitário. Enriquecida com ácidos gordos Ómega-3 (DHA), contribui para o desenvolvimento cerebral e visual dos gatinhos. A combinação de prebióticos MOS e proteínas altamente digestíveis favorece a saúde digestiva e intestinal. O croquete é fácil de reidratar, ideal para o desmame e para apoiar hidratação.\nNo curto espaço de 4 meses, necessitarão de um alimento especialmente adaptado para satisfazer as suas necessidades nutricionais durante a próxima fase de crescimento. Nesta fase, pode fazer a transição para os alimentos ROYAL CANIN® Kitten.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 34.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 25.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.3,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.7,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 44,
+    "tier": "Tier C (Básico / Cereais e Subprodutos)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "proteínas de aves de capoeira desidratadas",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": true,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 3.77,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 34.0,
+    "fat": 25.0,
+    "carbs": 24.0,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 16,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (25.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (24.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        2
+      ]
+    ],
+    "fiber": 1.7,
+    "ash": 7.3
+  },
+  {
+    "pid": "3691470",
+    "name": "Ração para Gato First Age Mother & Babycat Royal Canin",
+    "brand": "Royal Canin",
+    "price": 6.55,
+    "unit_price_kg": 16.38,
+    "pack_size": "emb. 400 g",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-first-age-mother-babycat-royal-canin-458145",
+    "retailer": "ZU",
+    "ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
+    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
+    "description": "Caraterísticas\nDescrição:\nDurante as suas primeiras 3 semanas, os gatinhos dependem do leite da sua mãe. A partir daí, começam a mostrar interesse pelo alimento semi-sólido, primeiro lambendo o que a mãe está a comer e depois aprendendo a mastigar.\nO ROYAL CANIN® Mother & Babycat é indicado para gatas gestantes ou lactantes e para gatinhos até aos 4 meses. A fórmula responde às elevadas necessidades energéticas da mãe e apoia o desenvolvimento saudável dos gatinhos. Contém vitaminas C e E para reforçar o sistema imunitário, DHA para o desenvolvimento cerebral e visual, e uma combinação de prebióticos MOS e proteínas altamente digestíveis para a saúde digestiva. O croquete é fácil de reidratar, formando uma papa ideal para o desmame.\nEm 4 meses, precisarão de reajustar a alimentação e podem transitar para os alimentos ROYAL CANIN® Kitten. Disponíveis em alimento seco ou alimento húmido em diferentes texturas: pedaços em molho, pedaços em geleia e patê.",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: proteínas de aves de capoeira desidratadas, gorduras animais, farinha de milho, glúten de trigo*, arroz, proteínas animais hidrolisadas, produtos de leveduras, polpa de beterraba, fibras vegetais, óleo de soja, sais minerais, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,30%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 25,0% - Cinza bruta: 7,3% - Fibra bruta: 1,7% - Vitamina E: 550 mg/kg - Vitamina C: 220 mg/kg - Ácido gordo ómega-3 (DHA): 0,19%.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 34.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 25.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.3,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.7,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 44,
+    "tier": "Tier C (Básico / Cereais e Subprodutos)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "proteínas de aves de capoeira desidratadas",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": true,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 2.69,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 34.0,
+    "fat": 25.0,
+    "carbs": 24.0,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 16,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (25.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (24.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        2
+      ]
+    ],
+    "fiber": 1.7,
     "ash": 7.3
   },
   {
@@ -22696,7 +22831,7 @@
     "value_ratio": 6.05,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.984943+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.834827+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22844,7 +22979,7 @@
     "value_ratio": 6.05,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.985136+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.835019+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -23146,7 +23281,7 @@
     "value_ratio": 8.46,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.992245+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.835476+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -23954,149 +24089,6 @@
     "ash": 7.1
   },
   {
-    "pid": "5453982",
-    "name": "Ração para Gato Esterilizado Júnior Royal Canin",
-    "brand": "Royal Canin",
-    "price": 6.37,
-    "unit_price_kg": 15.93,
-    "pack_size": "emb. 400 g",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-esterilizado-junior-royal-canin-458144",
-    "retailer": "ZU",
-    "ingredients": "Composição: proteínas de aves desidratadas, glúten de trigo*, fibras vegetais, farinha de trigo, gorduras animais, proteínas de aves de capoeira hidrolisadas, farinha de milho, arroz, milho, glúten de milho, polpa de beterraba, sais minerais, óleo de soja, produtos de leveduras, tegumentos e sementes de psyllium, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,27%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 12,0% - Cinza bruta: 7,4% - Fibra bruta: 9,8% - Cálcio: 1,04% - Fósforo: 0,95% - Ácido gordo ómega-3 (DHA): 0,14% - Vitamina E: 420 mg/kg - Vitamina C: 180 mg/kg.",
-    "description": "Caraterísticas\nDescrição:\nO alimento ROYAL CANIN® Kitten Sterilised fornece uma combinação especial de vitaminas, sais minerais e um complexo patenteado de antioxidantes para suportar as defesas do seu gatinho ao longo desta etapa da vida.\nOs gatinhos esterilizados tendem a comer mais e, por isso, o alimento esterilizado ROYAL CANIN® Kitten Sterilised inclui um nível mais baixo de gordura para ajudar a controlar adequadamente os níveis ideais de peso sem comprometer um crescimento saudável.\nEste alimento possui proteínas e prebióticos com uma elevada digestibilidade, concebido para ser macio o suficiente para ser facilmente mastigável pelo seu gatinho. Além disso, o alimento esterilizado ROYAL CANIN® Kitten Sterilised foi concebido para ajudar a manter a saúde do sistema urinário do seu gato.\nPara satisfazer as preferências individuais de cada gato, o ROYAL CANIN® Kitten Sterilised também está disponível sob a forma de alimento húmido seja num delicioso molho ou numa suculenta geleia.",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: proteínas de aves desidratadas, glúten de trigo*, fibras vegetais, farinha de trigo, gorduras animais, proteínas de aves de capoeira hidrolisadas, farinha de milho, arroz, milho, glúten de milho, polpa de beterraba, sais minerais, óleo de soja, produtos de leveduras, tegumentos e sementes de psyllium, óleo de peixe, fruto-oligossacarídeos, levedura hidrolisada (fonte de mano-oligossacarídeos e beta-glucanos) (0,27%), óleo de algas Schizochytrium sp. (fonte de DHA), farinha de tagetes.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 34,0% - Matéria gorda bruta: 12,0% - Cinza bruta: 7,4% - Fibra bruta: 9,8% - Cálcio: 1,04% - Fósforo: 0,95% - Ácido gordo ómega-3 (DHA): 0,14% - Vitamina E: 420 mg/kg - Vitamina C: 180 mg/kg.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 34.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.4,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 9.8,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.04,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 0.95,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.09
-    },
-    "score": 37,
-    "tier": "Tier C (Básico / Cereais e Subprodutos)",
-    "is_kitten": true,
-    "is_sterilised": true,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "proteínas de aves desidratadas",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": true,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 2.32,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 34.0,
-    "fat": 12.0,
-    "carbs": 28.8,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 20,
-    "animal_species_count": 0,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (28.8%)",
-        4
-      ],
-      [
-        "Fibra excessiva (9.8%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (7.4%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.09)",
-        4
-      ],
-      [
-        "Complexidade (20 ingr., 0 esp.)",
-        -2
-      ]
-    ],
-    "fiber": 9.8,
-    "ash": 7.4
-  },
-  {
     "pid": "5085900",
     "name": "Ração para Gato Adulto Regular Sensible 33 Royal Canin",
     "brand": "Royal Canin",
@@ -24735,7 +24727,7 @@
     "value_ratio": 6.54,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:52.997472+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.837976+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27479,164 +27471,6 @@
     "ash": 9.7
   },
   {
-    "pid": "5997660",
-    "name": "Ração para Gato Obesity Management Purina Pro Plan Veterinary Diets",
-    "brand": "Purina Pro Plan Veterinary Diets",
-    "price": 46.61,
-    "unit_price_kg": 9.32,
-    "pack_size": "emb. 5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-obesity-management-purina-pro-plan-veterinary-diets-5997660",
-    "retailer": "ZU",
-    "ingredients": "Composição: Glúten de trigo, farinha de glúten de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, vagens de ervilha, celulose, hidrolisado de proteínas, minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose. Aditivos Aditivos nutricionais: Vitamina A (36.000 UI/kg), vitamina D3 (1.200 UI/kg), vitamina E (650 UI/kg), taurina (1.000 mg/kg), sulfato ferroso monidratado (125 mg/kg), iodeto de cálcio anidro (1,9 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (46 mg/kg), sulfato de zinco monidratado (115 mg/kg), selenito de sódio (0,13 mg/kg).",
-    "nutrition_raw": "Proteína: 48.0%; Gordura: 8.0%; Fibra: 8.0%; Cinza: 8.0%; Taurina: 0.1%; Energia metabolizável: 3400.0kcal",
-    "description": "Feline OM St/ Ox Obesity Management é uma dieta veterinária completa provada ser uma solução efetiva para perda de peso em gatos obesos. Feline OM St/ Ox Obesity Management é baixo em gordura e em densidade calórica, enquanto é elevada em proteína para encorajar a perda de peso estável e efetiva, enquanto mantém a massa muscular. É formulada com elevados níveis de proteína para manter a massa corporal magra, aumentar a perda de gordura corporal e ajudar a promover saciedade. Uma vez atingido o peso ideal, o seu gato pode continuar a ser alimentado com Feline OM St/ Ox Obesity Management para ajudar a manter o seu peso ideal. De notar que Feline OM St/ Ox Obesity Management não está recomendado a gatos que necessitem de um elevado consumo calórico como fêmas gestantes ou gatinhos em crescimento. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: Glúten de trigo, farinha de glúten de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, vagens de ervilha, celulose, hidrolisado de proteínas, minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose. Aditivos Aditivos nutricionais: Vitamina A (36.000 UI/kg), vitamina D3 (1.200 UI/kg), vitamina E (650 UI/kg), taurina (1.000 mg/kg), sulfato ferroso monidratado (125 mg/kg), iodeto de cálcio anidro (1,9 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (46 mg/kg), sulfato de zinco monidratado (115 mg/kg), selenito de sódio (0,13 mg/kg).",
-    "raw_nutrition_raw": "Proteína: 48.0%; Gordura: 8.0%; Fibra: 8.0%; Cinza: 8.0%; Taurina: 0.1%; Energia metabolizável: 3400.0kcal",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 48.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": 0.1,
-        "unit": "%",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": null
-    },
-    "score": 24,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Glúten de trigo",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": true,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": true,
-    "value_ratio": 2.58,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.392288+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "5997660",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "zoo_purina_pro_plan_veterinary_diets_purina_pro_plan_feline_veterinary_diets_om_st_ox_obesity_management_frango_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 48.0,
-    "fat": 8.0,
-    "carbs": 20.0,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 14,
-    "animal_species_count": 0,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (48.0%)",
-        12
-      ],
-      [
-        "Gordura baixa p/ crescimento (8.0%)",
-        -6
-      ],
-      [
-        "Hidratos baixos (20.0%)",
-        12
-      ],
-      [
-        "Fibra excessiva (8.0%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "fiber": 8.0,
-    "ash": 8.0
-  },
-  {
     "pid": "5450270",
     "name": "Ração para Gato Adulto Urinary S/O Royal Canin Veterinary Diets",
     "brand": "Royal Canin Veterinary Diets",
@@ -28503,16 +28337,16 @@
     "ash": 7.0
   },
   {
-    "pid": "5997603",
-    "name": "Ração para Gato Adulto Obesity Management Purina Pro Plan Veterinary Diets",
+    "pid": "5997660",
+    "name": "Ração para Gato Obesity Management Purina Pro Plan Veterinary Diets",
     "brand": "Purina Pro Plan Veterinary Diets",
-    "price": 18.45,
-    "unit_price_kg": 12.3,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-obesity-management-purina-pro-plan-veterinary-diets-5997603",
+    "price": 46.61,
+    "unit_price_kg": 9.32,
+    "pack_size": "emb. 5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-obesity-management-purina-pro-plan-veterinary-diets-5997660",
     "retailer": "ZU",
-    "ingredients": "Composição: glúten de trigo, farinha de proteína de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, películas de ervilha, celulose, vísceras organoléticas, substâncias minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 48.0%, Matéria gorda bruta: 8.0%, Cinza bruta: 8.0%, Fibra bruta: 7.5%, Valor energético: 3.4kcal/g.",
+    "ingredients": "Composição: Glúten de trigo, farinha de glúten de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, vagens de ervilha, celulose, hidrolisado de proteínas, minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose. Aditivos Aditivos nutricionais: Vitamina A (36.000 UI/kg), vitamina D3 (1.200 UI/kg), vitamina E (650 UI/kg), taurina (1.000 mg/kg), sulfato ferroso monidratado (125 mg/kg), iodeto de cálcio anidro (1,9 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (46 mg/kg), sulfato de zinco monidratado (115 mg/kg), selenito de sódio (0,13 mg/kg).",
+    "nutrition_raw": "Proteína: 48.0%; Gordura: 8.0%; Fibra: 8.0%; Cinza: 8.0%; Taurina: 0.1%; Energia metabolizável: 3400.0kcal",
     "description": "Feline OM St/ Ox Obesity Management é uma dieta veterinária completa provada ser uma solução efetiva para perda de peso em gatos obesos. Feline OM St/ Ox Obesity Management é baixo em gordura e em densidade calórica, enquanto é elevada em proteína para encorajar a perda de peso estável e efetiva, enquanto mantém a massa muscular. É formulada com elevados níveis de proteína para manter a massa corporal magra, aumentar a perda de gordura corporal e ajudar a promover saciedade. Uma vez atingido o peso ideal, o seu gato pode continuar a ser alimentado com Feline OM St/ Ox Obesity Management para ajudar a manter o seu peso ideal. De notar que Feline OM St/ Ox Obesity Management não está recomendado a gatos que necessitem de um elevado consumo calórico como fêmas gestantes ou gatinhos em crescimento. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização",
     "is_reconciled": false,
     "formulation_id": null,
@@ -28521,8 +28355,8 @@
     "reconciliation_notes": [
       "No formulation match found"
     ],
-    "raw_ingredients": "Composição: glúten de trigo, farinha de proteína de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, películas de ervilha, celulose, vísceras organoléticas, substâncias minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 48.0%, Matéria gorda bruta: 8.0%, Cinza bruta: 8.0%, Fibra bruta: 7.5%, Valor energético: 3.4kcal/g.",
+    "raw_ingredients": "Composição: Glúten de trigo, farinha de glúten de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, vagens de ervilha, celulose, hidrolisado de proteínas, minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose. Aditivos Aditivos nutricionais: Vitamina A (36.000 UI/kg), vitamina D3 (1.200 UI/kg), vitamina E (650 UI/kg), taurina (1.000 mg/kg), sulfato ferroso monidratado (125 mg/kg), iodeto de cálcio anidro (1,9 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (46 mg/kg), sulfato de zinco monidratado (115 mg/kg), selenito de sódio (0,13 mg/kg).",
+    "raw_nutrition_raw": "Proteína: 48.0%; Gordura: 8.0%; Fibra: 8.0%; Cinza: 8.0%; Taurina: 0.1%; Energia metabolizável: 3400.0kcal",
     "nutrition_parsed": {
       "status": "valid",
       "protein": {
@@ -28542,7 +28376,7 @@
         "status": "valid"
       },
       "fiber": {
-        "value": 7.5,
+        "value": 8.0,
         "status": "valid"
       },
       "calcium": {
@@ -28558,9 +28392,9 @@
         "status": "missing"
       },
       "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
+        "value": 0.1,
+        "unit": "%",
+        "status": "valid"
       },
       "dm_pct": null,
       "protein_dmb": null,
@@ -28575,19 +28409,34 @@
     "is_sterilised": false,
     "is_ranked": true,
     "unranked_reasons": [],
-    "first_ingredient": "glúten de trigo",
+    "first_ingredient": "Glúten de trigo",
     "is_grain_free": false,
     "is_fractionated": false,
     "has_corn_gluten": true,
     "has_colorants": false,
-    "has_taurine": false,
+    "has_taurine": true,
     "has_marine_omega": true,
-    "value_ratio": 1.71,
+    "value_ratio": 2.25,
     "carb_band": "15-25% (Moderado) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.392288+00:00",
+    "classification": "complete",
     "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "5997660",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "zoo_purina_pro_plan_veterinary_diets_purina_pro_plan_feline_veterinary_diets_om_st_ox_obesity_management_frango_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
     "protein": 48.0,
     "fat": 8.0,
-    "carbs": 20.5,
+    "carbs": 20.0,
     "meat_pct": null,
     "has_grains": true,
     "has_sugar": false,
@@ -28614,6 +28463,10 @@
         -12
       ],
       [
+        "Taurina declarada",
+        3
+      ],
+      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         3
       ],
@@ -28622,15 +28475,15 @@
         12
       ],
       [
-        "Gordura baixa p/ crescimento (8.0%)",
-        -6
+        "Gordura fora do limite seguro (8.0%)",
+        -9
       ],
       [
-        "Hidratos baixos (20.5%)",
+        "Hidratos baixos (20.0%)",
         12
       ],
       [
-        "Fibra excessiva (7.5%)",
+        "Fibra excessiva (8.0%)",
         -4
       ],
       [
@@ -28638,7 +28491,161 @@
         2
       ]
     ],
-    "fiber": 7.5,
+    "fiber": 8.0,
+    "ash": 8.0
+  },
+  {
+    "pid": "5923268",
+    "name": "Ração para Gato Adulto Urinary Frango Purina Pro Plan Veterinary Diets",
+    "brand": "Purina Pro Plan Veterinary Diets",
+    "price": 17.42,
+    "unit_price_kg": 11.61,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-purina-pro-plan-veterinary-diets-458135",
+    "retailer": "ZU",
+    "ingredients": "Composição Arroz, farinha de trigo, proteínas secas de aves (16% das quais 50% de frango), farinha de proteínas de milho, proteínas de ervilha, ovo seco, minerais, polpa de beterraba seca, gordura de porco, hidrolisado de proteínas de origem animal, milho, conservantes, óleo de peixe, vitaminas, aminoácidos, antioxidantes. Acidificante urinário: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D3 (1. 050 UI/kg), vitamina E (700 UI/kg), ferro [como sulfato de ferro (II) mono-hidratado] (110 mg/kg), iodo [como iodato de cálcio anidro] (1,7 mg/kg), cobre [como sulfato de cobre penta-hidratado] (11 mg/kg), manganês [como sulfato de manganês mono-hidratado] (41 mg/kg), zinco [como sulfato de zinco mono-hidratado] (100 mg/kg), selénio [como selenito de sódio] (0,12 mg/kg).",
+    "nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 0.15%; enxofre: 0.3%",
+    "description": "Caraterísticas\nDescrição:\nFeline UR St/ Ox Urinary é uma dieta veterinária completa para ajudar no maneio de gatos com FLUTD (doença do trato urinário inferior felino). Feline UR St/ Ox Urinary é especialmente formulado para ajudar a dissolver cristais e cálculos urinários de estruvite, ajuda a prevenir a formação/recorrência de cálculos de estruvite e ajuda a reduzir a recorrência de cálculos de oxalato. Pode também ajudar no maneio nutricional da Cistite Idiopática Felina aumentando o consumo de água e promovendo a diluição da urina. De notar que Feline UR St/ Ox Urinary não é adequado para fêmeas gestantes, gatinhos em crescimento e gatos com doença renal crónica, outras condições associadas com a diurese ou retenção de fluídos como ascite e edema. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização.\nSabor:\nFrango",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição Arroz, farinha de trigo, proteínas secas de aves (16% das quais 50% de frango), farinha de proteínas de milho, proteínas de ervilha, ovo seco, minerais, polpa de beterraba seca, gordura de porco, hidrolisado de proteínas de origem animal, milho, conservantes, óleo de peixe, vitaminas, aminoácidos, antioxidantes. Acidificante urinário: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D3 (1. 050 UI/kg), vitamina E (700 UI/kg), ferro [como sulfato de ferro (II) mono-hidratado] (110 mg/kg), iodo [como iodato de cálcio anidro] (1,7 mg/kg), cobre [como sulfato de cobre penta-hidratado] (11 mg/kg), manganês [como sulfato de manganês mono-hidratado] (41 mg/kg), zinco [como sulfato de zinco mono-hidratado] (100 mg/kg), selénio [como selenito de sódio] (0,12 mg/kg).",
+    "raw_nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 0.15%; enxofre: 0.3%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 35.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 0.9,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 0.9,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": 0.08,
+        "status": "valid"
+      },
+      "taurine": {
+        "value": 0.15,
+        "unit": "%",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.0
+    },
+    "score": 21,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Arroz",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": true,
+    "has_marine_omega": true,
+    "value_ratio": 1.81,
+    "carb_band": ">35% (Muito Alto) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.389717+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "5923268",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "zoo_purina_pro_plan_veterinary_diets_purina_pro_plan_feline_veterinary_diets_ur_st_ox_urinary_frango_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 35.0,
+    "fat": 12.0,
+    "carbs": 35.5,
+    "meat_pct": 16,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 16,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Excesso de amido/hidratos (35.5%)",
+        -14
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.0)",
+        4
+      ]
+    ],
+    "fiber": 1.5,
     "ash": 8.0
   },
   {
@@ -29088,6 +29095,145 @@
     ],
     "fiber": 0.67,
     "ash": 5.9
+  },
+  {
+    "pid": "5997603",
+    "name": "Ração para Gato Adulto Obesity Management Purina Pro Plan Veterinary Diets",
+    "brand": "Purina Pro Plan Veterinary Diets",
+    "price": 18.45,
+    "unit_price_kg": 12.3,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-obesity-management-purina-pro-plan-veterinary-diets-5997603",
+    "retailer": "ZU",
+    "ingredients": "Composição: glúten de trigo, farinha de proteína de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, películas de ervilha, celulose, vísceras organoléticas, substâncias minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose.",
+    "nutrition_raw": "Constituintes Analíticos: Proteína bruta: 48.0%, Matéria gorda bruta: 8.0%, Cinza bruta: 8.0%, Fibra bruta: 7.5%, Valor energético: 3.4kcal/g.",
+    "description": "Feline OM St/ Ox Obesity Management é uma dieta veterinária completa provada ser uma solução efetiva para perda de peso em gatos obesos. Feline OM St/ Ox Obesity Management é baixo em gordura e em densidade calórica, enquanto é elevada em proteína para encorajar a perda de peso estável e efetiva, enquanto mantém a massa muscular. É formulada com elevados níveis de proteína para manter a massa corporal magra, aumentar a perda de gordura corporal e ajudar a promover saciedade. Uma vez atingido o peso ideal, o seu gato pode continuar a ser alimentado com Feline OM St/ Ox Obesity Management para ajudar a manter o seu peso ideal. De notar que Feline OM St/ Ox Obesity Management não está recomendado a gatos que necessitem de um elevado consumo calórico como fêmas gestantes ou gatinhos em crescimento. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: glúten de trigo, farinha de proteína de milho, farinha de soja, proteína de aves desidratada, farinha de trigo, películas de ervilha, celulose, vísceras organoléticas, substâncias minerais, proteína de soja em pó, gordura de porco, óleo de peixe, levedura, xilose.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta: 48.0%, Matéria gorda bruta: 8.0%, Cinza bruta: 8.0%, Fibra bruta: 7.5%, Valor energético: 3.4kcal/g.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 48.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 7.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": null
+    },
+    "score": 18,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "glúten de trigo",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": true,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 1.46,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 48.0,
+    "fat": 8.0,
+    "carbs": 20.5,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 14,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (48.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (8.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (20.5%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.5%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "fiber": 7.5,
+    "ash": 8.0
   },
   {
     "pid": "8044896",
@@ -31245,6 +31391,303 @@
     "ash": 6.0
   },
   {
+    "pid": "5923274",
+    "name": "Ração para Gato Adulto Urinary Peixe Purina Pro Plan Veterinary Diets",
+    "brand": "Purina Pro Plan Veterinary Diets",
+    "price": 17.42,
+    "unit_price_kg": 11.61,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-peixe-purina-pro-plan-veterinary-diets-5923274",
+    "retailer": "ZU",
+    "ingredients": "Composição: Arroz, farinha proteica de milho, farinha de trigo, proteína de aves desidratada, proteína de soja, proteína de ervilha, milho, gordura de porco, proteína de salmão desidratada (4%), polpa de beterraba desidratada, minerais, ovo desidratado, hidrolisado de proteína, óleo de peixe. Substância acidificante da urina: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D (1.050 UI/kg), vitamina E (700 UI/kg), sulfato ferroso monidratado (130 mg/kg), iodeto de cálcio anidro (2 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (48 mg/kg), sulfato de zinco monidratado (120 mg/kg), selenito de sódio (0,14 mg/kg).",
+    "nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 1500.0mg/kg; enxofre: 0.3%",
+    "description": "Caraterísticas\nDescrição:\nFeline UR St/ Ox Urinary contém nutrientes como ácidos gordos ómega-3 e fontes naturais de glicosaminoglicanos que ajudam no suporte da saúde do trato urinário. É também moderado em gordura e calorias para ajudar a manter um peso corporal ideal uma vez que a obesidade é um fator de risco para FLUTD. De notar que Feline UR St/ Ox Urinary não é adequado para fêmeas gestantes, gatinhos em crescimento e gatos com doença renal crónica, outras condições associadas com a diurese ou retenção de fluídos como ascite e edema. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização.\nSabor:\nPeixe do oceano",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição: Arroz, farinha proteica de milho, farinha de trigo, proteína de aves desidratada, proteína de soja, proteína de ervilha, milho, gordura de porco, proteína de salmão desidratada (4%), polpa de beterraba desidratada, minerais, ovo desidratado, hidrolisado de proteína, óleo de peixe. Substância acidificante da urina: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D (1.050 UI/kg), vitamina E (700 UI/kg), sulfato ferroso monidratado (130 mg/kg), iodeto de cálcio anidro (2 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (48 mg/kg), sulfato de zinco monidratado (120 mg/kg), selenito de sódio (0,14 mg/kg).",
+    "raw_nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 1500.0mg/kg; enxofre: 0.3%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 35.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 0.9,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 0.9,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": 0.08,
+        "status": "valid"
+      },
+      "taurine": {
+        "value": 1500.0,
+        "unit": "mg/kg",
+        "status": "valid"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.0
+    },
+    "score": 13,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Arroz",
+    "is_grain_free": false,
+    "is_fractionated": true,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": true,
+    "has_marine_omega": true,
+    "value_ratio": 1.12,
+    "carb_band": ">35% (Muito Alto) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.390311+00:00",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "5923274",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "zoo_purina_pro_plan_veterinary_diets_purina_pro_plan_veterinary_diets_feline_ur_st_ox_urinary_peixe_de_mar_dry",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 35.0,
+    "fat": 12.0,
+    "carbs": 35.5,
+    "meat_pct": null,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 14,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Excesso de amido/hidratos (35.5%)",
+        -14
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.0)",
+        4
+      ]
+    ],
+    "fiber": 1.5,
+    "ash": 8.0
+  },
+  {
+    "pid": "8378417",
+    "name": "Ração para Gato Gastroenteric Sensitive Affinity Advance Veterinary Diets",
+    "brand": "Advance Veterinary Diets",
+    "price": 34.99,
+    "unit_price_kg": 12.72,
+    "pack_size": "emb. 2,75 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-gastroenteric-sensitive-affinity-advance-veterinary-diets-8378417",
+    "retailer": "ZU",
+    "ingredients": "Ingredientes: Arroz (34%), proteínas desidratadas de peru (16%), proteína de ervilha (9%), ovo desidratado (8%), proteínas animais hidrolisadas (aves de capoeira, porco, peixe), ervilhas desidratadas (5%), banha, levedura, óleo de peixe, óleo de coco, celulose em pó, cloreto de potássio, fruto-oligossacáridos (0,5%);",
+    "nutrition_raw": "Constituintes Analíticos: Proteína 35,0%; Matéria gorda 14,0%; Fibra bruta 1,5%; Cinza bruta 7,5%; Cálcio 1,1%; Fósforo 0,90%; Sódio 0,40%; Potássio 0,65%; Ómega 3 0,40%; Ómega 6 2,00%; Teor de Humidade: 0.05",
+    "description": "Caraterísticas\nDescrição:\nAVET CAT GASTROENTERIC SENSITIVE 2,75 KG - Alimento completa para gatos (adultos e gatinhos) com enterite, gastrite, diarreia aguda/crónica, má digestão/má absorção, intolerâncias e outras doenças gastrointestinais; A sua fórmula contém ingredientes de elevada digestibilidade, como proteínas de peru e ovo, arroz e óleo de coco, que facilitam a absorção de nutrientes; Inclui sepiolite para controlo das fezes, prebióticos (FOS) para a microbiota saudável e é suplementado com Vitamina B12 para casos de hipocobalaminemia.\nSabor:\nPeru",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Ingredientes: Arroz (34%), proteínas desidratadas de peru (16%), proteína de ervilha (9%), ovo desidratado (8%), proteínas animais hidrolisadas (aves de capoeira, porco, peixe), ervilhas desidratadas (5%), banha, levedura, óleo de peixe, óleo de coco, celulose em pó, cloreto de potássio, fruto-oligossacáridos (0,5%);",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 35,0%; Matéria gorda 14,0%; Fibra bruta 1,5%; Cinza bruta 7,5%; Cálcio 1,1%; Fósforo 0,90%; Sódio 0,40%; Potássio 0,65%; Ómega 3 0,40%; Ómega 6 2,00%; Teor de Humidade: 0.05",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 35.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 14.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 0.05,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 7.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.1,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 0.9,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": 100.0,
+      "protein_dmb": 35.0,
+      "fat_dmb": 14.0,
+      "carbs_nfe": 42.0,
+      "carbs_dmb": 42.0,
+      "ca_p_ratio": 1.22
+    },
+    "score": 12,
+    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Arroz (34%)",
+    "is_grain_free": false,
+    "is_fractionated": true,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 0.94,
+    "carb_band": ">35% (Muito Alto)",
+    "has_material_conflict": false,
+    "protein": 35.0,
+    "fat": 14.0,
+    "carbs": 42.0,
+    "meat_pct": 16,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 13,
+    "animal_species_count": 3,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (14.0%)",
+        6
+      ],
+      [
+        "Excesso de amido/hidratos (42.0%)",
+        -14
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        4
+      ],
+      [
+        "Complexidade (13 ingr., 3 esp.)",
+        -1
+      ]
+    ],
+    "fiber": 1.5,
+    "ash": 7.5
+  },
+  {
     "pid": "3690375",
     "name": "Ração para Gato Adulto Bolas de Pelo Frango Purina Cat Chow",
     "brand": "Purina Cat Chow",
@@ -31373,145 +31816,6 @@
       ]
     ],
     "fiber": 5.5,
-    "ash": 7.5
-  },
-  {
-    "pid": "8378417",
-    "name": "Ração para Gato Gastroenteric Sensitive Affinity Advance Veterinary Diets",
-    "brand": "Advance Veterinary Diets",
-    "price": 34.99,
-    "unit_price_kg": 12.72,
-    "pack_size": "emb. 2,75 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-gastroenteric-sensitive-affinity-advance-veterinary-diets-8378417",
-    "retailer": "ZU",
-    "ingredients": "Ingredientes: Arroz (34%), proteínas desidratadas de peru (16%), proteína de ervilha (9%), ovo desidratado (8%), proteínas animais hidrolisadas (aves de capoeira, porco, peixe), ervilhas desidratadas (5%), banha, levedura, óleo de peixe, óleo de coco, celulose em pó, cloreto de potássio, fruto-oligossacáridos (0,5%);",
-    "nutrition_raw": "Constituintes Analíticos: Proteína 35,0%; Matéria gorda 14,0%; Fibra bruta 1,5%; Cinza bruta 7,5%; Cálcio 1,1%; Fósforo 0,90%; Sódio 0,40%; Potássio 0,65%; Ómega 3 0,40%; Ómega 6 2,00%; Teor de Humidade: 0.05",
-    "description": "Caraterísticas\nDescrição:\nAVET CAT GASTROENTERIC SENSITIVE 2,75 KG - Alimento completa para gatos (adultos e gatinhos) com enterite, gastrite, diarreia aguda/crónica, má digestão/má absorção, intolerâncias e outras doenças gastrointestinais; A sua fórmula contém ingredientes de elevada digestibilidade, como proteínas de peru e ovo, arroz e óleo de coco, que facilitam a absorção de nutrientes; Inclui sepiolite para controlo das fezes, prebióticos (FOS) para a microbiota saudável e é suplementado com Vitamina B12 para casos de hipocobalaminemia.\nSabor:\nPeru",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Ingredientes: Arroz (34%), proteínas desidratadas de peru (16%), proteína de ervilha (9%), ovo desidratado (8%), proteínas animais hidrolisadas (aves de capoeira, porco, peixe), ervilhas desidratadas (5%), banha, levedura, óleo de peixe, óleo de coco, celulose em pó, cloreto de potássio, fruto-oligossacáridos (0,5%);",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 35,0%; Matéria gorda 14,0%; Fibra bruta 1,5%; Cinza bruta 7,5%; Cálcio 1,1%; Fósforo 0,90%; Sódio 0,40%; Potássio 0,65%; Ómega 3 0,40%; Ómega 6 2,00%; Teor de Humidade: 0.05",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 35.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 14.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 0.05,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 7.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.1,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 0.9,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": 100.0,
-      "protein_dmb": 35.0,
-      "fat_dmb": 14.0,
-      "carbs_nfe": 42.0,
-      "carbs_dmb": 42.0,
-      "ca_p_ratio": 1.22
-    },
-    "score": 11,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Arroz (34%)",
-    "is_grain_free": false,
-    "is_fractionated": true,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 0.86,
-    "carb_band": ">35% (Muito Alto)",
-    "has_material_conflict": false,
-    "protein": 35.0,
-    "fat": 14.0,
-    "carbs": 42.0,
-    "meat_pct": 16,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 13,
-    "animal_species_count": 3,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura ideal Júnior (14.0%)",
-        5
-      ],
-      [
-        "Excesso de amido/hidratos (42.0%)",
-        -14
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        4
-      ],
-      [
-        "Complexidade (13 ingr., 3 esp.)",
-        -1
-      ]
-    ],
-    "fiber": 1.5,
     "ash": 7.5
   },
   {
@@ -33003,326 +33307,6 @@
     "ash": 5.8
   },
   {
-    "pid": "5923268",
-    "name": "Ração para Gato Adulto Urinary Frango Purina Pro Plan Veterinary Diets",
-    "brand": "Purina Pro Plan Veterinary Diets",
-    "price": 17.42,
-    "unit_price_kg": 11.61,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-purina-pro-plan-veterinary-diets-458135",
-    "retailer": "ZU",
-    "ingredients": "Composição Arroz, farinha de trigo, proteínas secas de aves (16% das quais 50% de frango), farinha de proteínas de milho, proteínas de ervilha, ovo seco, minerais, polpa de beterraba seca, gordura de porco, hidrolisado de proteínas de origem animal, milho, conservantes, óleo de peixe, vitaminas, aminoácidos, antioxidantes. Acidificante urinário: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D3 (1. 050 UI/kg), vitamina E (700 UI/kg), ferro [como sulfato de ferro (II) mono-hidratado] (110 mg/kg), iodo [como iodato de cálcio anidro] (1,7 mg/kg), cobre [como sulfato de cobre penta-hidratado] (11 mg/kg), manganês [como sulfato de manganês mono-hidratado] (41 mg/kg), zinco [como sulfato de zinco mono-hidratado] (100 mg/kg), selénio [como selenito de sódio] (0,12 mg/kg).",
-    "nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 0.15%; enxofre: 0.3%",
-    "description": "Caraterísticas\nDescrição:\nFeline UR St/ Ox Urinary é uma dieta veterinária completa para ajudar no maneio de gatos com FLUTD (doença do trato urinário inferior felino). Feline UR St/ Ox Urinary é especialmente formulado para ajudar a dissolver cristais e cálculos urinários de estruvite, ajuda a prevenir a formação/recorrência de cálculos de estruvite e ajuda a reduzir a recorrência de cálculos de oxalato. Pode também ajudar no maneio nutricional da Cistite Idiopática Felina aumentando o consumo de água e promovendo a diluição da urina. De notar que Feline UR St/ Ox Urinary não é adequado para fêmeas gestantes, gatinhos em crescimento e gatos com doença renal crónica, outras condições associadas com a diurese ou retenção de fluídos como ascite e edema. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização.\nSabor:\nFrango",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição Arroz, farinha de trigo, proteínas secas de aves (16% das quais 50% de frango), farinha de proteínas de milho, proteínas de ervilha, ovo seco, minerais, polpa de beterraba seca, gordura de porco, hidrolisado de proteínas de origem animal, milho, conservantes, óleo de peixe, vitaminas, aminoácidos, antioxidantes. Acidificante urinário: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D3 (1. 050 UI/kg), vitamina E (700 UI/kg), ferro [como sulfato de ferro (II) mono-hidratado] (110 mg/kg), iodo [como iodato de cálcio anidro] (1,7 mg/kg), cobre [como sulfato de cobre penta-hidratado] (11 mg/kg), manganês [como sulfato de manganês mono-hidratado] (41 mg/kg), zinco [como sulfato de zinco mono-hidratado] (100 mg/kg), selénio [como selenito de sódio] (0,12 mg/kg).",
-    "raw_nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 0.15%; enxofre: 0.3%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 35.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 0.9,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 0.9,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": 0.08,
-        "status": "valid"
-      },
-      "taurine": {
-        "value": 0.15,
-        "unit": "%",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.0
-    },
-    "score": 10,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Arroz",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": true,
-    "value_ratio": 0.86,
-    "carb_band": ">35% (Muito Alto) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.389717+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "5923268",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "zoo_purina_pro_plan_veterinary_diets_purina_pro_plan_feline_veterinary_diets_ur_st_ox_urinary_frango_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 35.0,
-    "fat": 12.0,
-    "carbs": 35.5,
-    "meat_pct": 16,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 16,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Excesso de amido/hidratos (35.5%)",
-        -14
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.0)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        1
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 8.0
-  },
-  {
-    "pid": "5923274",
-    "name": "Ração para Gato Adulto Urinary Peixe Purina Pro Plan Veterinary Diets",
-    "brand": "Purina Pro Plan Veterinary Diets",
-    "price": 17.42,
-    "unit_price_kg": 11.61,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-peixe-purina-pro-plan-veterinary-diets-5923274",
-    "retailer": "ZU",
-    "ingredients": "Composição: Arroz, farinha proteica de milho, farinha de trigo, proteína de aves desidratada, proteína de soja, proteína de ervilha, milho, gordura de porco, proteína de salmão desidratada (4%), polpa de beterraba desidratada, minerais, ovo desidratado, hidrolisado de proteína, óleo de peixe. Substância acidificante da urina: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D (1.050 UI/kg), vitamina E (700 UI/kg), sulfato ferroso monidratado (130 mg/kg), iodeto de cálcio anidro (2 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (48 mg/kg), sulfato de zinco monidratado (120 mg/kg), selenito de sódio (0,14 mg/kg).",
-    "nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 1500.0mg/kg; enxofre: 0.3%",
-    "description": "Caraterísticas\nDescrição:\nFeline UR St/ Ox Urinary contém nutrientes como ácidos gordos ómega-3 e fontes naturais de glicosaminoglicanos que ajudam no suporte da saúde do trato urinário. É também moderado em gordura e calorias para ajudar a manter um peso corporal ideal uma vez que a obesidade é um fator de risco para FLUTD. De notar que Feline UR St/ Ox Urinary não é adequado para fêmeas gestantes, gatinhos em crescimento e gatos com doença renal crónica, outras condições associadas com a diurese ou retenção de fluídos como ascite e edema. Recomenda-se a consulta de um médico veterinário antes da utilização ou do prolongamento do período de utilização.\nSabor:\nPeixe do oceano",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição: Arroz, farinha proteica de milho, farinha de trigo, proteína de aves desidratada, proteína de soja, proteína de ervilha, milho, gordura de porco, proteína de salmão desidratada (4%), polpa de beterraba desidratada, minerais, ovo desidratado, hidrolisado de proteína, óleo de peixe. Substância acidificante da urina: ácido fosfórico. Aditivos Aditivos nutricionais: Vitamina A (33.000 UI/kg), vitamina D (1.050 UI/kg), vitamina E (700 UI/kg), sulfato ferroso monidratado (130 mg/kg), iodeto de cálcio anidro (2 mg/kg), sulfato de cobre pentaidratado (13 mg/kg), sulfato de manganês monidratado (48 mg/kg), sulfato de zinco monidratado (120 mg/kg), selenito de sódio (0,14 mg/kg).",
-    "raw_nutrition_raw": "Proteína: 35.0%; Gordura: 12.0%; Fibra: 1.5%; Cinza: 8.0%; Cálcio: 0.9%; Fósforo: 0.9%; Magnésio: 0.08%; Cloreto: 2.4%; Potássio: 0.7%; Sódio: 1.2%; Taurina: 1500.0mg/kg; enxofre: 0.3%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 35.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 0.9,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 0.9,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": 0.08,
-        "status": "valid"
-      },
-      "taurine": {
-        "value": 1500.0,
-        "unit": "mg/kg",
-        "status": "valid"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.0
-    },
-    "score": 10,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Arroz",
-    "is_grain_free": false,
-    "is_fractionated": true,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": true,
-    "value_ratio": 0.86,
-    "carb_band": ">35% (Muito Alto) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.390311+00:00",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "5923274",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "zoo_purina_pro_plan_veterinary_diets_purina_pro_plan_veterinary_diets_feline_ur_st_ox_urinary_peixe_de_mar_dry",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 35.0,
-    "fat": 12.0,
-    "carbs": 35.5,
-    "meat_pct": null,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 14,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Excesso de amido/hidratos (35.5%)",
-        -14
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.0)",
-        4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        9
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 8.0
-  },
-  {
     "pid": "5923267",
     "name": "Ração para Gato Adulto Renal Function Purina Pro Plan Veterinary Diets",
     "brand": "Purina Pro Plan Veterinary Diets",
@@ -33461,8 +33445,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Excesso de amido/hidratos (41.5%)",
@@ -33474,7 +33458,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        25
+        29
       ]
     ],
     "fiber": 2.0,
@@ -35418,7 +35402,7 @@
     "carb_band": ">35% (Muito Alto) (Est.)",
     "has_material_conflict": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-06T10:30:53.001041+00:00",
+    "reconciliation_timestamp": "2026-12-06T10:40:03.855441+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",

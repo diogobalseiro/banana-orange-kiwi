@@ -344,22 +344,14 @@ def score_dry_product(p):
 
         fat = nutri.get('fat', {}).get('value')
         if fat is not None:
-            if is_kitten:
-                if 14.0 <= fat <= 18.0:
-                    add_pts(f'Gordura ideal Júnior ({fat}%)', 5)
-                elif fat > 20.0:
-                    add_pts(f'Gordura muito alta Júnior ({fat}%)', -3)
-                elif fat < 14.0:
-                    add_pts(f'Gordura baixa p/ crescimento ({fat}%)', -6)
+            if 11.0 <= fat <= 15.0:
+                add_pts(f'Gordura baixa/ideal ({fat}%)', 6)
+            elif (9.0 <= fat < 11.0) or (15.0 < fat <= 16.0):
+                add_pts(f'Gordura moderada ({fat}%)', 1)
+            elif 16.0 < fat <= 18.5:
+                add_pts(f'Gordura elevada ({fat}%)', -5)
             else:
-                if 11.0 <= fat <= 15.0:
-                    add_pts(f'Gordura baixa/ideal ({fat}%)', 6)
-                elif (9.0 <= fat < 11.0) or (15.0 < fat <= 16.0):
-                    add_pts(f'Gordura moderada ({fat}%)', 1)
-                elif 16.0 < fat <= 18.5:
-                    add_pts(f'Gordura elevada ({fat}%)', -5)
-                else:
-                    add_pts(f'Gordura fora do limite seguro ({fat}%)', -9)
+                add_pts(f'Gordura fora do limite seguro ({fat}%)', -9)
 
         if carbs is not None:
             if carbs <= 25.0:

@@ -159,8 +159,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (27.0%)",
@@ -176,7 +176,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -23
+        -13
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/applaws_gato/kitten/362919?activeVariant=362919.1",
@@ -341,8 +341,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (27.1%)",
@@ -358,7 +358,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -11
+        -1
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/wild_freedom/wild_freedom_kitten/701978?activeVariant=701978.7",
@@ -4289,6 +4289,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (8.5%)",
         12
       ],
@@ -4362,6 +4366,10 @@
       [
         "Proteína excelente (55.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
       ],
       [
         "Hidratos baixos (8.5%)",
@@ -6260,97 +6268,6 @@
     "conf": false
   },
   {
-    "id": "778131_2763021",
-    "n": "Josera Kitten",
-    "b": "Josera",
-    "p": 28.99,
-    "pkg": 7.25,
-    "fi": ": Proteína de aves desidratada",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier A (Excelente / Alto Teor Carne)",
-    "s": 79,
-    "vr": 10.9,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 35.0,
-    "fat": 22.0,
-    "fib": 2.0,
-    "ash": 7.0,
-    "carb": 26.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 11,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Fórmula simples e limpa (11 ingr., 1 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura muito alta Júnior (22.0%)",
-        -3
-      ],
-      [
-        "Hidratos equilibrados (26.0%)",
-        4
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.09%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/josera_gato/gatinhos/778131?activeVariant=778131.0",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "1083772_3389928",
     "n": "Nature's Variety No Grain Kitten frango do campo",
     "b": "Nature’s Variety",
@@ -6419,6 +6336,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (22.5%)",
         12
       ],
@@ -6432,7 +6353,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -13
+        -4
       ],
       [
         "Complexidade (17 ingr., 3 esp.)",
@@ -7520,8 +7441,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.2%)",
@@ -7537,7 +7458,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -22
+        -12
       ],
       [
         "Complexidade (18 ingr., 2 esp.)",
@@ -8150,8 +8071,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.2%)",
@@ -8167,7 +8088,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -22
+        -12
       ],
       [
         "Complexidade (18 ingr., 2 esp.)",
@@ -8245,8 +8166,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (30.5%)",
@@ -8263,10 +8184,6 @@
       [
         "Rácio Ca:P ideal (1.27)",
         4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -4
       ],
       [
         "Complexidade (27 ingr., 2 esp.)",
@@ -8835,6 +8752,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (22.5%)",
         12
       ],
@@ -8848,7 +8769,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -13
+        -4
       ],
       [
         "Complexidade (17 ingr., 3 esp.)",
@@ -9532,8 +9453,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (22.0%)",
-        -3
+        "Gordura fora do limite seguro (22.0%)",
+        -9
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -9550,10 +9471,6 @@
       [
         "Rácio Ca:P ideal (1.29)",
         4
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -6
       ],
       [
         "Limite Tier A (máx. 79): Amidos/proteínas fracionadas",
@@ -9817,8 +9734,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.5%)",
@@ -10807,8 +10724,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.2%)",
@@ -10824,7 +10741,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -22
+        -12
       ],
       [
         "Complexidade (18 ingr., 2 esp.)",
@@ -11686,8 +11603,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos baixos (17.5%)",
@@ -11773,8 +11690,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos baixos (17.5%)",
@@ -13060,6 +12977,97 @@
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/necessidades_especiais/1632822?activeVariant=1632822.2",
+    "r": "Zooplus",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "778131_2763021",
+    "n": "Josera Kitten",
+    "b": "Josera",
+    "p": 28.99,
+    "pkg": 7.25,
+    "fi": ": Proteína de aves desidratada",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 73,
+    "vr": 10.07,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 35.0,
+    "fat": 22.0,
+    "fib": 2.0,
+    "ash": 7.0,
+    "carb": 26.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 11,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Fórmula simples e limpa (11 ingr., 1 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (22.0%)",
+        -9
+      ],
+      [
+        "Hidratos equilibrados (26.0%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.09%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/josera_gato/gatinhos/778131?activeVariant=778131.0",
     "r": "Zooplus",
     "fid": null,
     "rec": false,
@@ -15675,6 +15683,93 @@
     "conf": false
   },
   {
+    "id": "2094818_5477135",
+    "n": "Yarrah Bio sem trigo com frango biológico e peixe",
+    "b": "Yarrah",
+    "p": 124.99,
+    "pkg": 12.5,
+    "fi": "Farinha de frango* (18%)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier B (Médio-Alto / Boa Relação)",
+    "s": 63,
+    "vr": 5.04,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 34.0,
+    "fat": 13.0,
+    "fib": 4.5,
+    "ash": 8.0,
+    "carb": 32.5,
+    "cb": "25-35% (Elevado)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (32.5%)",
+        -5
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        4
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/yarrah_organic_gato/2094818?activeVariant=2094818.2",
+    "r": "Zooplus",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "2178789_5711266",
     "n": "Smilla Veterinary Diet Gastrointestinal com frango",
     "b": "Smilla Veterinary Diet",
@@ -15836,8 +15931,8 @@
     "k": true,
     "st": false,
     "t": "Tier B (Médio-Alto / Boa Relação)",
-    "s": 61,
-    "vr": 10.78,
+    "s": 62,
+    "vr": 10.95,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -15885,8 +15980,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (15.0%)",
-        5
+        "Gordura baixa/ideal (15.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (30.0%)",
@@ -16229,93 +16324,6 @@
     "r": "Zooplus",
     "fid": "zoo_hill_s_science_plan_hill_s_science_plan_hypoallergenic_adult_no_grain_com_ovo_e_prote_na_de_insetos_dry",
     "rec": true,
-    "conf": false
-  },
-  {
-    "id": "2094818_5477135",
-    "n": "Yarrah Bio sem trigo com frango biológico e peixe",
-    "b": "Yarrah",
-    "p": 124.99,
-    "pkg": 12.5,
-    "fi": "Farinha de frango* (18%)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier B (Médio-Alto / Boa Relação)",
-    "s": 51,
-    "vr": 4.08,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 34.0,
-    "fat": 13.0,
-    "fib": 4.5,
-    "ash": 8.0,
-    "carb": 32.5,
-    "cb": "25-35% (Elevado)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (13.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (32.5%)",
-        -5
-      ],
-      [
-        "Fibra ideal (4.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.2)",
-        4
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/yarrah_organic_gato/2094818?activeVariant=2094818.2",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
     "conf": false
   },
   {
@@ -16668,8 +16676,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (29.0%)",
@@ -16763,8 +16771,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (29.0%)",
@@ -17531,8 +17539,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (29.0%)",
@@ -18014,8 +18022,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos equilibrados (25.1%)",
@@ -18032,10 +18040,6 @@
       [
         "Rácio Ca:P ideal (1.42)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -18113,8 +18117,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos equilibrados (25.1%)",
@@ -18131,10 +18135,6 @@
       [
         "Rácio Ca:P ideal (1.42)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -19518,8 +19518,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.5%)",
-        -6
+        "Gordura baixa/ideal (12.5%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.7%)",
@@ -19617,8 +19617,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.5%)",
-        -6
+        "Gordura baixa/ideal (12.5%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.7%)",
@@ -20713,8 +20713,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (26.7%)",
@@ -20986,8 +20986,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (26.7%)",
@@ -21679,6 +21679,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -21851,6 +21855,10 @@
       [
         "Proteína excelente (40.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (23.5%)",
@@ -23222,8 +23230,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos equilibrados (25.1%)",
@@ -23240,10 +23248,6 @@
       [
         "Rácio Ca:P ideal (1.42)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -24765,6 +24769,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -25904,6 +25912,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -26915,6 +26927,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -28290,6 +28306,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -28943,8 +28963,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -29200,8 +29220,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (22.5%)",
@@ -29310,93 +29330,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/purina_proplan/purina_proplan_adulto/629222?activeVariant=629222.10",
     "r": "Zooplus",
     "fid": "zoo_pro_plan_purina_pro_plan_sterilised_adult_renal_plus_com_coelho_para_gatos_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362983_3958149",
-    "n": "Royal Canin Kitten",
-    "b": "Royal Canin",
-    "p": 79.99,
-    "pkg": 8.0,
-    "fi": "Proteína de aves (desidratada)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 6.12,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 18.0,
-    "fib": 2.3,
-    "ash": 7.8,
-    "carb": 27.9,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 19,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (27.9%)",
-        4
-      ],
-      [
-        "Cinza mineral equilibrada (7.8%)",
-        2
-      ],
-      [
-        "Complexidade (19 ingr., 0 esp.)",
-        -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.25",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
     "rec": true,
     "conf": false
   },
@@ -29546,6 +29479,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -30090,6 +30027,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -30266,6 +30207,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.5%)",
@@ -30952,8 +30897,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (22.5%)",
@@ -31700,6 +31645,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -31878,6 +31827,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
         "Hidratos equilibrados (27.7%)",
         4
       ],
@@ -31892,10 +31845,6 @@
       [
         "Rácio Ca:P ideal (1.2)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -32864,6 +32813,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (19.0%)",
+        -9
+      ],
+      [
         "Hidratos equilibrados (27.7%)",
         4
       ],
@@ -32878,10 +32831,6 @@
       [
         "Rácio Ca:P ideal (1.2)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -33133,8 +33082,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (26.7%)",
@@ -33232,8 +33181,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.5%)",
-        -6
+        "Gordura baixa/ideal (12.5%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.7%)",
@@ -33406,8 +33355,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos equilibrados (26.7%)",
@@ -33790,8 +33739,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.5%)",
-        -6
+        "Gordura baixa/ideal (12.5%)",
+        6
       ],
       [
         "Hidratos equilibrados (29.7%)",
@@ -34288,19 +34237,19 @@
     "conf": false
   },
   {
-    "id": "362983_4058941",
-    "n": "Royal Canin Kitten",
+    "id": "362984_4058851",
+    "n": "Royal Canin Kitten Sterilised",
     "b": "Royal Canin",
-    "p": 39.99,
-    "pkg": 10.0,
-    "fi": "Proteína de aves (desidratada)",
+    "p": 71.49,
+    "pkg": 10.21,
+    "fi": "Proteína de carne de aves desidratada",
     "fresh": false,
     "meat_pct": null,
     "k": true,
-    "st": false,
+    "st": true,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
     "s": 49,
-    "vr": 4.9,
+    "vr": 4.8,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -34312,15 +34261,15 @@
     "tau": false,
     "omg": true,
     "org": false,
-    "prot": 36.0,
-    "fat": 18.0,
-    "fib": 2.3,
-    "ash": 7.8,
-    "carb": 27.9,
+    "prot": 34.0,
+    "fat": 12.0,
+    "fib": 9.8,
+    "ash": 7.4,
+    "carb": 28.8,
     "cb": "25-35% (Elevado) (Est.)",
     "simp": false,
     "ext": false,
-    "comp_cnt": 19,
+    "comp_cnt": 20,
     "sp_cnt": 0,
     "sb": [
       [
@@ -34344,33 +34293,120 @@
         3
       ],
       [
-        "Proteína ideal (36.0%)",
-        7
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (27.9%)",
+        "Hidratos equilibrados (28.8%)",
         4
       ],
       [
-        "Cinza mineral equilibrada (7.8%)",
+        "Fibra excessiva (9.8%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (7.4%)",
         2
       ],
       [
-        "Complexidade (19 ingr., 0 esp.)",
-        -2
+        "Rácio Ca:P ideal (1.09)",
+        4
       ],
       [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
+        "Complexidade (20 ingr., 0 esp.)",
+        -2
       ]
     ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.30",
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362984?activeVariant=362984.20",
     "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
+    "fid": "zoo_royal_canin_royal_canin_kitten_sterilised_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362984_4058947",
+    "n": "Royal Canin Kitten Sterilised",
+    "b": "Royal Canin",
+    "p": 35.99,
+    "pkg": 10.28,
+    "fi": "Proteína de carne de aves desidratada",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": true,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 49,
+    "vr": 4.77,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 34.0,
+    "fat": 12.0,
+    "fib": 9.8,
+    "ash": 7.4,
+    "carb": 28.8,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos equilibrados (28.8%)",
+        4
+      ],
+      [
+        "Fibra excessiva (9.8%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (7.4%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.09)",
+        4
+      ],
+      [
+        "Complexidade (20 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362984?activeVariant=362984.19",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_royal_canin_kitten_sterilised_dry",
     "rec": true,
     "conf": false
   },
@@ -35254,8 +35290,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (22.5%)",
@@ -35337,8 +35373,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.0%)",
-        -3
+        "Gordura fora do limite seguro (23.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.7%)",
@@ -35911,8 +35947,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.8%)",
-        -3
+        "Gordura fora do limite seguro (23.8%)",
+        -9
       ],
       [
         "Hidratos baixos (20.7%)",
@@ -35929,10 +35965,6 @@
       [
         "Rácio Ca:P ideal (1.3)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -36120,93 +36152,6 @@
     "conf": false
   },
   {
-    "id": "362983_3958148",
-    "n": "Royal Canin Kitten",
-    "b": "Royal Canin",
-    "p": 23.99,
-    "pkg": 12.0,
-    "fi": "Proteína de aves (desidratada)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 4.08,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 18.0,
-    "fib": 2.3,
-    "ash": 7.8,
-    "carb": 27.9,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 19,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (27.9%)",
-        4
-      ],
-      [
-        "Cinza mineral equilibrada (7.8%)",
-        2
-      ],
-      [
-        "Complexidade (19 ingr., 0 esp.)",
-        -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.23",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "492165_2772109",
     "n": "Hill's Science Plan Perfect Weight Adult 1+ frango ração para gatos",
     "b": "Hill's Science Plan",
@@ -36294,6 +36239,93 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_perfect_weight/492165?activeVariant=492165.5",
     "r": "Zooplus",
     "fid": "zoo_hill_s_science_plan_hill_s_science_plan_perfect_weight_adult_1_frango_ra_o_para_gatos_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362984_3958173",
+    "n": "Royal Canin Kitten Sterilised",
+    "b": "Royal Canin",
+    "p": 23.99,
+    "pkg": 12.0,
+    "fi": "Proteína de carne de aves desidratada",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": true,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 49,
+    "vr": 4.08,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 34.0,
+    "fat": 12.0,
+    "fib": 9.8,
+    "ash": 7.4,
+    "carb": 28.8,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos equilibrados (28.8%)",
+        4
+      ],
+      [
+        "Fibra excessiva (9.8%)",
+        -4
+      ],
+      [
+        "Cinza mineral equilibrada (7.4%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.09)",
+        4
+      ],
+      [
+        "Complexidade (20 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362984?activeVariant=362984.16",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_royal_canin_kitten_sterilised_dry",
     "rec": true,
     "conf": false
   },
@@ -36449,8 +36481,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.8%)",
-        -3
+        "Gordura fora do limite seguro (23.8%)",
+        -9
       ],
       [
         "Hidratos baixos (20.7%)",
@@ -36467,10 +36499,6 @@
       [
         "Rácio Ca:P ideal (1.3)",
         4
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -36623,8 +36651,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.7%)",
-        -3
+        "Gordura fora do limite seguro (21.7%)",
+        -9
       ],
       [
         "Hidratos baixos (22.4%)",
@@ -37007,8 +37035,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (23.0%)",
-        -3
+        "Gordura fora do limite seguro (23.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.7%)",
@@ -37604,89 +37632,6 @@
     "conf": false
   },
   {
-    "id": "1108111_3442882",
-    "n": "PURINA PRO PLAN LiveClear Kitten peru",
-    "b": "Pro Plan",
-    "p": 37.49,
-    "pkg": 13.39,
-    "fi": "Peru (16 %)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 3.66,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 20.0,
-    "fib": 1.5,
-    "ash": 7.5,
-    "carb": 23.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Hidratos baixos (23.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purina_proplan/proplan_liveclear/1108111?activeVariant=1108111.1",
-    "r": "Zooplus",
-    "fid": "zoo_pro_plan_purina_pro_plan_liveclear_kitten_peru_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "362976_1314792",
     "n": "Royal Canin Siamese Adult",
     "b": "Royal Canin Breed",
@@ -38043,89 +37988,6 @@
     "conf": false
   },
   {
-    "id": "1108111_3442881",
-    "n": "PURINA PRO PLAN LiveClear Kitten peru",
-    "b": "Pro Plan",
-    "p": 18.99,
-    "pkg": 13.56,
-    "fi": "Peru (16 %)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 3.61,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 20.0,
-    "fib": 1.5,
-    "ash": 7.5,
-    "carb": 23.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -8
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        12
-      ],
-      [
-        "Hidratos baixos (23.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purina_proplan/proplan_liveclear/1108111?activeVariant=1108111.0",
-    "r": "Zooplus",
-    "fid": "zoo_pro_plan_purina_pro_plan_liveclear_kitten_peru_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "362956_1307290",
     "n": "Royal Canin Sterilised",
     "b": "Royal Canin",
@@ -38293,8 +38155,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.7%)",
-        -3
+        "Gordura fora do limite seguro (21.7%)",
+        -9
       ],
       [
         "Hidratos baixos (22.8%)",
@@ -38495,8 +38357,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (21.7%)",
-        -3
+        "Gordura fora do limite seguro (21.7%)",
+        -9
       ],
       [
         "Hidratos baixos (22.8%)",
@@ -39749,85 +39611,6 @@
     "conf": false
   },
   {
-    "id": "1358224_5206592",
-    "n": "Royal Canin Veterinary Feline Gastrointestinal Kitten",
-    "b": "Royal Canin Veterinary Diet",
-    "p": 62.99,
-    "pkg": 15.75,
-    "fi": "Proteína de aves (seca)*",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 3.11,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 35.0,
-    "fat": 24.0,
-    "fib": 2.0,
-    "ash": 8.7,
-    "carb": 22.3,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura muito alta Júnior (24.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (22.3%)",
-        12
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_veterinarydiet_gato/problemas_digestivos/1358224?activeVariant=1358224.3",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_veterinary_diet_royal_canin_veterinary_feline_gastrointestinal_kitten_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "978536_3160676",
     "n": "Hill's Prescription Diet c/d Urinary Stress + Metabolic",
     "b": "Hill's Prescription Diet",
@@ -39927,85 +39710,6 @@
     "conf": false
   },
   {
-    "id": "1358224_5206519",
-    "n": "Royal Canin Veterinary Feline Gastrointestinal Kitten",
-    "b": "Royal Canin Veterinary Diet",
-    "p": 31.99,
-    "pkg": 16.0,
-    "fi": "Proteína de aves (seca)*",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 3.06,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": true,
-    "prot": 35.0,
-    "fat": 24.0,
-    "fib": 2.0,
-    "ash": 8.7,
-    "carb": 22.3,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura muito alta Júnior (24.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (22.3%)",
-        12
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_veterinarydiet_gato/problemas_digestivos/1358224?activeVariant=1358224.2",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_veterinary_diet_royal_canin_veterinary_feline_gastrointestinal_kitten_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "362975_1319959",
     "n": "Royal Canin British Shorthair Kitten",
     "b": "Royal Canin Breed",
@@ -40066,6 +39770,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.8%)",
         12
       ],
@@ -40076,10 +39784,6 @@
       [
         "Complexidade (21 ingr., 0 esp.)",
         -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_feline_breed/362975?activeVariant=362975.7",
@@ -40149,8 +39853,8 @@
         7
       ],
       [
-        "Gordura muito alta Júnior (22.9%)",
-        -3
+        "Gordura fora do limite seguro (22.9%)",
+        -9
       ],
       [
         "Hidratos equilibrados (25.2%)",
@@ -40362,93 +40066,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_veterinarydiet_gato/expert/457068?activeVariant=457068.3",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_veterinary_diet_royal_canin_expert_calm_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362983_3958059",
-    "n": "Royal Canin Kitten",
-    "b": "Royal Canin",
-    "p": 6.99,
-    "pkg": 17.47,
-    "fi": "Proteína de aves (desidratada)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 49,
-    "vr": 2.8,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 18.0,
-    "fib": 2.3,
-    "ash": 7.8,
-    "carb": 27.9,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 19,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (18.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (27.9%)",
-        4
-      ],
-      [
-        "Cinza mineral equilibrada (7.8%)",
-        2
-      ],
-      [
-        "Complexidade (19 ingr., 0 esp.)",
-        -2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.22",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
     "rec": true,
     "conf": false
   },
@@ -41020,6 +40637,172 @@
     "r": "Zooplus",
     "fid": null,
     "rec": false,
+    "conf": false
+  },
+  {
+    "id": "1108111_3442882",
+    "n": "PURINA PRO PLAN LiveClear Kitten peru",
+    "b": "Pro Plan",
+    "p": 37.49,
+    "pkg": 13.39,
+    "fi": "Peru (16 %)",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 48,
+    "vr": 3.58,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 40.0,
+    "fat": 20.0,
+    "fib": 1.5,
+    "ash": 7.5,
+    "carb": 23.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (23.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purina_proplan/proplan_liveclear/1108111?activeVariant=1108111.1",
+    "r": "Zooplus",
+    "fid": "zoo_pro_plan_purina_pro_plan_liveclear_kitten_peru_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1108111_3442881",
+    "n": "PURINA PRO PLAN LiveClear Kitten peru",
+    "b": "Pro Plan",
+    "p": 18.99,
+    "pkg": 13.56,
+    "fi": "Peru (16 %)",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 48,
+    "vr": 3.54,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 40.0,
+    "fat": 20.0,
+    "fib": 1.5,
+    "ash": 7.5,
+    "carb": 23.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -8
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (23.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purina_proplan/proplan_liveclear/1108111?activeVariant=1108111.0",
+    "r": "Zooplus",
+    "fid": "zoo_pro_plan_purina_pro_plan_liveclear_kitten_peru_dry",
+    "rec": true,
     "conf": false
   },
   {
@@ -44522,6 +44305,156 @@
     "conf": false
   },
   {
+    "id": "1358224_5206592",
+    "n": "Royal Canin Veterinary Feline Gastrointestinal Kitten",
+    "b": "Royal Canin Veterinary Diet",
+    "p": 62.99,
+    "pkg": 15.75,
+    "fi": "Proteína de aves (seca)*",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 46,
+    "vr": 2.92,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 35.0,
+    "fat": 24.0,
+    "fib": 2.0,
+    "ash": 8.7,
+    "carb": 22.3,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 17,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (24.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (22.3%)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_veterinarydiet_gato/problemas_digestivos/1358224?activeVariant=1358224.3",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_veterinary_diet_royal_canin_veterinary_feline_gastrointestinal_kitten_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1358224_5206519",
+    "n": "Royal Canin Veterinary Feline Gastrointestinal Kitten",
+    "b": "Royal Canin Veterinary Diet",
+    "p": 31.99,
+    "pkg": 16.0,
+    "fi": "Proteína de aves (seca)*",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 46,
+    "vr": 2.88,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": true,
+    "prot": 35.0,
+    "fat": 24.0,
+    "fib": 2.0,
+    "ash": 8.7,
+    "carb": 22.3,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 17,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Gordura fora do limite seguro (24.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (22.3%)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_veterinarydiet_gato/problemas_digestivos/1358224?activeVariant=1358224.2",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_veterinary_diet_royal_canin_veterinary_feline_gastrointestinal_kitten_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "362931_2792088",
     "n": "Hill's Science Plan Oral Care Adult 1+ frango",
     "b": "Hill's Science Plan",
@@ -44878,6 +44811,89 @@
     "conf": false
   },
   {
+    "id": "362983_3958149",
+    "n": "Royal Canin Kitten",
+    "b": "Royal Canin",
+    "p": 79.99,
+    "pkg": 8.0,
+    "fi": "Proteína de aves (desidratada)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 45,
+    "vr": 5.62,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 18.0,
+    "fib": 2.3,
+    "ash": 7.8,
+    "carb": 27.9,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 19,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.9%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.8%)",
+        2
+      ],
+      [
+        "Complexidade (19 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.25",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "522679_3886646",
     "n": "Concept for Life British Shorthair Adult - Receita melhorada!",
     "b": "Concept for Life",
@@ -45226,6 +45242,89 @@
     "conf": false
   },
   {
+    "id": "362983_4058941",
+    "n": "Royal Canin Kitten",
+    "b": "Royal Canin",
+    "p": 39.99,
+    "pkg": 10.0,
+    "fi": "Proteína de aves (desidratada)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 45,
+    "vr": 4.5,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 18.0,
+    "fib": 2.3,
+    "ash": 7.8,
+    "carb": 27.9,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 19,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.9%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.8%)",
+        2
+      ],
+      [
+        "Complexidade (19 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.30",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "362977_1180229",
     "n": "Royal Canin Sphynx Adult",
     "b": "Royal Canin Breed",
@@ -45388,6 +45487,89 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_prescriptiondiet_gato/problemas_sobrepeso/471857?activeVariant=471857.3",
     "r": "Zooplus",
     "fid": "zoo_hill_s_prescription_diet_hill_s_prescription_diet_metabolic_weight_diabetes_management_com_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362983_3958148",
+    "n": "Royal Canin Kitten",
+    "b": "Royal Canin",
+    "p": 23.99,
+    "pkg": 12.0,
+    "fi": "Proteína de aves (desidratada)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 45,
+    "vr": 3.75,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 18.0,
+    "fib": 2.3,
+    "ash": 7.8,
+    "carb": 27.9,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 19,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.9%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.8%)",
+        2
+      ],
+      [
+        "Complexidade (19 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.23",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
     "rec": true,
     "conf": false
   },
@@ -45637,6 +45819,89 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_feline_breed/362977?activeVariant=362977.0",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_breed_royal_canin_sphynx_adult_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362983_3958059",
+    "n": "Royal Canin Kitten",
+    "b": "Royal Canin",
+    "p": 6.99,
+    "pkg": 17.47,
+    "fi": "Proteína de aves (desidratada)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 45,
+    "vr": 2.58,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 18.0,
+    "fib": 2.3,
+    "ash": 7.8,
+    "carb": 27.9,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 19,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (27.9%)",
+        4
+      ],
+      [
+        "Cinza mineral equilibrada (7.8%)",
+        2
+      ],
+      [
+        "Complexidade (19 ingr., 0 esp.)",
+        -2
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362983?activeVariant=362983.22",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_royal_canin_kitten_dry",
     "rec": true,
     "conf": false
   },
@@ -46017,8 +46282,8 @@
         3
       ],
       [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
+        "Gordura fora do limite seguro (25.0%)",
+        -9
       ],
       [
         "Hidratos baixos (24.0%)",
@@ -46027,10 +46292,6 @@
       [
         "Cinza mineral equilibrada (7.3%)",
         2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362982?activeVariant=362982.19",
@@ -46096,8 +46357,8 @@
         3
       ],
       [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
+        "Gordura fora do limite seguro (25.0%)",
+        -9
       ],
       [
         "Hidratos baixos (24.0%)",
@@ -46106,10 +46367,6 @@
       [
         "Cinza mineral equilibrada (7.3%)",
         2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362982?activeVariant=362982.15",
@@ -46175,8 +46432,8 @@
         3
       ],
       [
-        "Gordura muito alta Júnior (25.0%)",
-        -3
+        "Gordura fora do limite seguro (25.0%)",
+        -9
       ],
       [
         "Hidratos baixos (24.0%)",
@@ -46185,10 +46442,6 @@
       [
         "Cinza mineral equilibrada (7.3%)",
         2
-      ],
-      [
-        "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
-        "cap 49"
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362982?activeVariant=362982.14",
@@ -46827,212 +47080,6 @@
     "r": "Zooplus",
     "fid": "zoo_affinity_ultima_ultima_sterilized_adult_com_frango_dry",
     "rec": true,
-    "conf": false
-  },
-  {
-    "id": "702554_6324073",
-    "n": "Concept for Life Maine Coon Kitten - Receita melhorada!",
-    "b": "Concept for Life",
-    "p": 78.99,
-    "pkg": 7.9,
-    "fi": "Concept for Life Maine Coon Kitten é um alimento completo para gatinhos entre os 4-14 meses de vida",
-    "fresh": false,
-    "meat_pct": 24,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 43,
-    "vr": 5.44,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 36.0,
-    "fat": 23.0,
-    "fib": 2.8,
-    "ash": 7.0,
-    "carb": 23.2,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": true,
-    "comp_cnt": 56,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente não identificado como carne",
-        -8
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura muito alta Júnior (23.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (23.2%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Complexidade (56 ingr., 3 esp.)",
-        -8
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/racas/702554?activeVariant=702554.12",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "702554_6323702",
-    "n": "Concept for Life Maine Coon Kitten - Receita melhorada!",
-    "b": "Concept for Life",
-    "p": 25.99,
-    "pkg": 8.66,
-    "fi": "Concept for Life Maine Coon Kitten é um alimento completo para gatinhos entre os 4-14 meses de vida",
-    "fresh": false,
-    "meat_pct": 24,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 43,
-    "vr": 4.97,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 36.0,
-    "fat": 23.0,
-    "fib": 2.8,
-    "ash": 7.0,
-    "carb": 23.2,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": true,
-    "comp_cnt": 56,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente não identificado como carne",
-        -8
-      ],
-      [
-        "Contém miudezas nobres",
-        4
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura muito alta Júnior (23.0%)",
-        -3
-      ],
-      [
-        "Hidratos baixos (23.2%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        2
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        3
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        4
-      ],
-      [
-        "Complexidade (56 ingr., 3 esp.)",
-        -8
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/racas/702554?activeVariant=702554.11",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
     "conf": false
   },
   {
@@ -48981,93 +49028,6 @@
     "conf": false
   },
   {
-    "id": "362973_1469008",
-    "n": "Royal Canin Persian Kitten",
-    "b": "Royal Canin Breed",
-    "p": 51.99,
-    "pkg": 13.0,
-    "fi": "Proteína desidratada de aves",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 40,
-    "vr": 3.08,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 32.0,
-    "fat": 22.0,
-    "fib": 2.7,
-    "ash": 8.0,
-    "carb": 27.3,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Proteína baixa (32.0%)",
-        -8
-      ],
-      [
-        "Gordura muito alta Júnior (22.0%)",
-        -3
-      ],
-      [
-        "Hidratos equilibrados (27.3%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.7%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.2)",
-        4
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_feline_breed/362973?activeVariant=362973.8",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_breed_royal_canin_persian_kitten_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "363081_2498362",
     "n": "Royal Canin Veterinary Feline Satiety Weight Management",
     "b": "Royal Canin Veterinary Diet",
@@ -50784,6 +50744,212 @@
     "conf": false
   },
   {
+    "id": "702554_6324073",
+    "n": "Concept for Life Maine Coon Kitten - Receita melhorada!",
+    "b": "Concept for Life",
+    "p": 78.99,
+    "pkg": 7.9,
+    "fi": "Concept for Life Maine Coon Kitten é um alimento completo para gatinhos entre os 4-14 meses de vida",
+    "fresh": false,
+    "meat_pct": 24,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 37,
+    "vr": 4.68,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 36.0,
+    "fat": 23.0,
+    "fib": 2.8,
+    "ash": 7.0,
+    "carb": 23.2,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": true,
+    "comp_cnt": 56,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente não identificado como carne",
+        -8
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura fora do limite seguro (23.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (23.2%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Complexidade (56 ingr., 3 esp.)",
+        -8
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/racas/702554?activeVariant=702554.12",
+    "r": "Zooplus",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "702554_6323702",
+    "n": "Concept for Life Maine Coon Kitten - Receita melhorada!",
+    "b": "Concept for Life",
+    "p": 25.99,
+    "pkg": 8.66,
+    "fi": "Concept for Life Maine Coon Kitten é um alimento completo para gatinhos entre os 4-14 meses de vida",
+    "fresh": false,
+    "meat_pct": 24,
+    "k": true,
+    "st": false,
+    "t": "Tier C (Básico / Cereais e Subprodutos)",
+    "s": 37,
+    "vr": 4.27,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 36.0,
+    "fat": 23.0,
+    "fib": 2.8,
+    "ash": 7.0,
+    "carb": 23.2,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": true,
+    "comp_cnt": 56,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente não identificado como carne",
+        -8
+      ],
+      [
+        "Contém miudezas nobres",
+        4
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura fora do limite seguro (23.0%)",
+        -9
+      ],
+      [
+        "Hidratos baixos (23.2%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        2
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        3
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        4
+      ],
+      [
+        "Complexidade (56 ingr., 3 esp.)",
+        -8
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/racas/702554?activeVariant=702554.11",
+    "r": "Zooplus",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "362974_1304857",
     "n": "Royal Canin British Shorthair Adult",
     "b": "Royal Canin Breed",
@@ -50863,267 +51029,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_feline_breed/362974?activeVariant=362974.6",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_breed_royal_canin_british_shorthair_adult_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362984_4058851",
-    "n": "Royal Canin Kitten Sterilised",
-    "b": "Royal Canin",
-    "p": 71.49,
-    "pkg": 10.21,
-    "fi": "Proteína de carne de aves desidratada",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": true,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 37,
-    "vr": 3.62,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 12.0,
-    "fib": 9.8,
-    "ash": 7.4,
-    "carb": 28.8,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (28.8%)",
-        4
-      ],
-      [
-        "Fibra excessiva (9.8%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (7.4%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.09)",
-        4
-      ],
-      [
-        "Complexidade (20 ingr., 0 esp.)",
-        -2
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362984?activeVariant=362984.20",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_sterilised_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362984_4058947",
-    "n": "Royal Canin Kitten Sterilised",
-    "b": "Royal Canin",
-    "p": 35.99,
-    "pkg": 10.28,
-    "fi": "Proteína de carne de aves desidratada",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": true,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 37,
-    "vr": 3.6,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 12.0,
-    "fib": 9.8,
-    "ash": 7.4,
-    "carb": 28.8,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (28.8%)",
-        4
-      ],
-      [
-        "Fibra excessiva (9.8%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (7.4%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.09)",
-        4
-      ],
-      [
-        "Complexidade (20 ingr., 0 esp.)",
-        -2
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362984?activeVariant=362984.19",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_sterilised_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362984_3958173",
-    "n": "Royal Canin Kitten Sterilised",
-    "b": "Royal Canin",
-    "p": 23.99,
-    "pkg": 12.0,
-    "fi": "Proteína de carne de aves desidratada",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": true,
-    "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 37,
-    "vr": 3.08,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 12.0,
-    "fib": 9.8,
-    "ash": 7.4,
-    "carb": 28.8,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -16
-      ],
-      [
-        "Glúten/proteína de milho",
-        -12
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos equilibrados (28.8%)",
-        4
-      ],
-      [
-        "Fibra excessiva (9.8%)",
-        -4
-      ],
-      [
-        "Cinza mineral equilibrada (7.4%)",
-        2
-      ],
-      [
-        "Rácio Ca:P ideal (1.09)",
-        4
-      ],
-      [
-        "Complexidade (20 ingr., 0 esp.)",
-        -2
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_gatinhos/362984?activeVariant=362984.16",
-    "r": "Zooplus",
-    "fid": "zoo_royal_canin_royal_canin_kitten_sterilised_dry",
     "rec": true,
     "conf": false
   },
@@ -52483,6 +52388,93 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_nutricao_cuidada/362979?activeVariant=362979.14",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_care_nutrition_royal_canin_dental_care_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362973_1469008",
+    "n": "Royal Canin Persian Kitten",
+    "b": "Royal Canin Breed",
+    "p": 51.99,
+    "pkg": 13.0,
+    "fi": "Proteína desidratada de aves",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 34,
+    "vr": 2.62,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 32.0,
+    "fat": 22.0,
+    "fib": 2.7,
+    "ash": 8.0,
+    "carb": 27.3,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 17,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -16
+      ],
+      [
+        "Glúten/proteína de milho",
+        -12
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        3
+      ],
+      [
+        "Proteína baixa (32.0%)",
+        -8
+      ],
+      [
+        "Gordura fora do limite seguro (22.0%)",
+        -9
+      ],
+      [
+        "Hidratos equilibrados (27.3%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.7%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        4
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_feline_breed/362973?activeVariant=362973.8",
+    "r": "Zooplus",
+    "fid": "zoo_royal_canin_breed_royal_canin_persian_kitten_dry",
     "rec": true,
     "conf": false
   },
@@ -64994,8 +64986,8 @@
         3
       ],
       [
-        "Gordura baixa p/ crescimento (13.3%)",
-        -6
+        "Gordura baixa/ideal (13.3%)",
+        6
       ],
       [
         "Hidratos moderados-altos (34.7%)",
@@ -65007,7 +64999,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        26
+        14
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/whiskas_gato/junior/431977?activeVariant=431977.7",
@@ -65172,8 +65164,8 @@
         3
       ],
       [
-        "Gordura baixa p/ crescimento (13.3%)",
-        -6
+        "Gordura baixa/ideal (13.3%)",
+        6
       ],
       [
         "Hidratos moderados-altos (34.7%)",
@@ -65185,7 +65177,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        26
+        14
       ]
     ],
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/whiskas_gato/junior/431977?activeVariant=431977.2",

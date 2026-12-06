@@ -408,8 +408,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (31.5%)",
@@ -422,6 +422,10 @@
       [
         "Cinza mineral equilibrada (8.5%)",
         2
+      ],
+      [
+        "Ajuste teto/piso (10–95)",
+        -8
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-junior-happyone-mediterraneum-7926565.html",
@@ -681,8 +685,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.3%)",
@@ -698,7 +702,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -23
       ],
       [
         "Complexidade (9 ingr., 3 esp.)",
@@ -871,8 +875,8 @@
         12
       ],
       [
-        "Gordura muito alta Júnior (21.0%)",
-        -3
+        "Gordura fora do limite seguro (21.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.3%)",
@@ -888,7 +892,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -23
       ],
       [
         "Complexidade (9 ingr., 3 esp.)",
@@ -966,8 +970,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -983,7 +987,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -10
+        -6
       ],
       [
         "Complexidade (7 ingr., 4 esp.)",
@@ -1061,8 +1065,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (27.5%)",
@@ -1078,7 +1082,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -10
+        -6
       ],
       [
         "Complexidade (7 ingr., 4 esp.)",
@@ -1656,93 +1660,6 @@
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-bolas-de-pelo-salmao-continente-pet-care-8607741.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8607605",
-    "n": "Ração para Gato Júnior Salmão Continente Pet Premium",
-    "b": "Continente Pet Premium",
-    "p": 3.29,
-    "pkg": 4.11,
-    "fi": "Carnes e derivados de animais (frango desidratado no mínimo 20%)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": true,
-    "st": false,
-    "t": "Tier A (Excelente / Alto Teor Carne)",
-    "s": 79,
-    "vr": 19.22,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 36.0,
-    "fat": 17.0,
-    "fib": 2.5,
-    "ash": 8.5,
-    "carb": 26.0,
-    "cb": "25-35% (Elevado)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        14
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        7
-      ],
-      [
-        "Gordura ideal Júnior (17.0%)",
-        5
-      ],
-      [
-        "Hidratos equilibrados (26.0%)",
-        4
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        2
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
     "r": "Continente",
     "fid": null,
     "rec": false,
@@ -2890,6 +2807,10 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.5%)",
         12
       ],
@@ -3381,16 +3302,16 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.3%)",
         12
       ],
       [
         "Cinza mineral equilibrada (8.0%)",
         2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -5
       ],
       [
         "Complexidade (20 ingr., 2 esp.)",
@@ -3472,16 +3393,16 @@
         7
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (23.3%)",
         12
       ],
       [
         "Cinza mineral equilibrada (8.0%)",
         2
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -5
       ],
       [
         "Complexidade (20 ingr., 2 esp.)",
@@ -3876,8 +3797,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -3894,10 +3815,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -4803,8 +4720,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -4821,10 +4738,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -4914,8 +4827,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -4932,10 +4845,6 @@
       [
         "Magnésio controlado (0.1%)",
         3
-      ],
-      [
-        "Ajuste teto/piso (10–95)",
-        -1
       ],
       [
         "Complexidade (22 ingr., 4 esp.)",
@@ -5992,6 +5901,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (20.0%)",
         12
       ],
@@ -6005,7 +5918,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -20
       ],
       [
         "Complexidade (8 ingr., 6 esp.)",
@@ -6392,6 +6305,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (20.0%)",
         12
       ],
@@ -6405,7 +6322,7 @@
       ],
       [
         "Ajuste teto/piso (10–95)",
-        -29
+        -20
       ],
       [
         "Complexidade (8 ingr., 6 esp.)",
@@ -7001,6 +6918,89 @@
     "conf": false
   },
   {
+    "id": "8607605",
+    "n": "Ração para Gato Júnior Salmão Continente Pet Premium",
+    "b": "Continente Pet Premium",
+    "p": 3.29,
+    "pkg": 4.11,
+    "fi": "Carnes e derivados de animais (frango desidratado no mínimo 20%)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": true,
+    "st": false,
+    "t": "Tier A (Excelente / Alto Teor Carne)",
+    "s": 72,
+    "vr": 17.52,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 36.0,
+    "fat": 17.0,
+    "fib": 2.5,
+    "ash": 8.5,
+    "carb": 26.0,
+    "cb": "25-35% (Elevado)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        14
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        7
+      ],
+      [
+        "Gordura elevada (17.0%)",
+        -5
+      ],
+      [
+        "Hidratos equilibrados (26.0%)",
+        4
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        2
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "7306927",
     "n": "Ração para Gato Adulto Bountiful Catch Acana",
     "b": "Acana",
@@ -7536,8 +7536,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -7627,8 +7627,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -7718,8 +7718,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (18.0%)",
-        5
+        "Gordura elevada (18.0%)",
+        -5
       ],
       [
         "Hidratos baixos (23.0%)",
@@ -8133,8 +8133,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -8560,8 +8560,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -8643,8 +8643,8 @@
         7
       ],
       [
-        "Gordura ideal Júnior (16.0%)",
-        5
+        "Gordura moderada (16.0%)",
+        1
       ],
       [
         "Hidratos equilibrados (31.0%)",
@@ -9303,8 +9303,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -9313,10 +9313,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -9779,6 +9775,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -10552,8 +10552,8 @@
         7
       ],
       [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
+        "Gordura baixa/ideal (12.0%)",
+        6
       ],
       [
         "Hidratos equilibrados (31.2%)",
@@ -10637,6 +10637,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -11477,6 +11481,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.5%)",
         12
       ],
@@ -11560,6 +11568,10 @@
         12
       ],
       [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
+      ],
+      [
         "Hidratos baixos (21.0%)",
         12
       ],
@@ -11641,6 +11653,10 @@
       [
         "Proteína excelente (41.0%)",
         12
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -9
       ],
       [
         "Hidratos baixos (21.0%)",
@@ -13027,8 +13043,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -13037,10 +13053,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -13114,8 +13126,8 @@
         12
       ],
       [
-        "Gordura ideal Júnior (17.0%)",
-        5
+        "Gordura elevada (17.0%)",
+        -5
       ],
       [
         "Hidratos baixos (25.0%)",
@@ -13124,10 +13136,6 @@
       [
         "Cinza mineral equilibrada (7.0%)",
         2
-      ],
-      [
-        "Limite Tier A (máx. 79): Contém cereais",
-        "cap 79"
       ],
       [
         "Limite Tier C (máx. 49): Cereais baratos (trigo/milho)",
@@ -16514,8 +16522,8 @@
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 42,
-    "vr": 6.35,
+    "s": 43,
+    "vr": 6.51,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16559,8 +16567,8 @@
         3
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -16589,8 +16597,8 @@
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 42,
-    "vr": 5.75,
+    "s": 43,
+    "vr": 5.89,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16630,8 +16638,8 @@
         -10
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -16660,8 +16668,8 @@
     "k": true,
     "st": false,
     "t": "Tier C (Básico / Cereais e Subprodutos)",
-    "s": 42,
-    "vr": 5.75,
+    "s": 43,
+    "vr": 5.89,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -16701,8 +16709,8 @@
         -10
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Hidratos moderados-altos (33.3%)",
@@ -16776,8 +16784,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -16855,8 +16863,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -16934,8 +16942,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -17013,8 +17021,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -17092,8 +17100,8 @@
         -8
       ],
       [
-        "Gordura ideal Júnior (14.0%)",
-        5
+        "Gordura baixa/ideal (14.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (36.0%)",
@@ -17171,8 +17179,8 @@
         -8
       ],
       [
-        "Gordura baixa p/ crescimento (11.0%)",
-        -6
+        "Gordura baixa/ideal (11.0%)",
+        6
       ],
       [
         "Excesso de amido/hidratos (37.5%)",
@@ -17727,6 +17735,231 @@
     "conf": false
   },
   {
+    "id": "2601696",
+    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 6.28,
+    "pkg": 4.19,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 31,
+    "vr": 7.4,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 2.0,
+    "ash": 8.0,
+    "carb": 35.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "468816",
+    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 2.49,
+    "pkg": 6.23,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 31,
+    "vr": 4.98,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 2.0,
+    "ash": 8.0,
+    "carb": 35.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "2230936",
+    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 2.49,
+    "pkg": 6.23,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": true,
+    "st": false,
+    "t": "Tier D (Evitar / Baixa Qualidade)",
+    "s": 31,
+    "vr": 4.98,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 35.0,
+    "fat": 12.0,
+    "fib": 2.0,
+    "ash": 8.0,
+    "carb": 35.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        50
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -20
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        5
+      ],
+      [
+        "Contém cereais",
+        -10
+      ],
+      [
+        "Taurina declarada",
+        3
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        6
+      ],
+      [
+        "Hidratos moderados-altos (35.0%)",
+        -5
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        2
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
+    "r": "Continente",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
     "id": "8971292",
     "n": "Ração para Gato Adulto Mix Carnes Continente Pet",
     "b": "Continente Pet",
@@ -18199,231 +18432,6 @@
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-dual-7754945.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "2601696",
-    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 6.28,
-    "pkg": 4.19,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 19,
-    "vr": 4.53,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 2.0,
-    "ash": 8.0,
-    "carb": 35.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "468816",
-    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 2.49,
-    "pkg": 6.23,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 19,
-    "vr": 3.05,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 2.0,
-    "ash": 8.0,
-    "carb": 35.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "2230936",
-    "n": "Ração para Gato Júnior Frango, Leite e Legumes Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 2.49,
-    "pkg": 6.23,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": true,
-    "st": false,
-    "t": "Tier D (Evitar / Baixa Qualidade)",
-    "s": 19,
-    "vr": 3.05,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 35.0,
-    "fat": 12.0,
-    "fib": 2.0,
-    "ash": 8.0,
-    "carb": 35.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        50
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -20
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        5
-      ],
-      [
-        "Contém cereais",
-        -10
-      ],
-      [
-        "Taurina declarada",
-        3
-      ],
-      [
-        "Gordura baixa p/ crescimento (12.0%)",
-        -6
-      ],
-      [
-        "Hidratos moderados-altos (35.0%)",
-        -5
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        2
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
     "r": "Continente",
     "fid": null,
     "rec": false,
