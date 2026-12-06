@@ -171,99 +171,119 @@ def score_wet_product(p):
     except (ValueError, TypeError):
         pkg = None
 
+    score_breakdown = []
     if is_ready:
         score = 50
+        score_breakdown.append(['Base inicial', 50])
+
+        def add_pts(label, pts):
+            nonlocal score
+            if pts != 0:
+                score += pts
+                score_breakdown.append([label, pts])
 
         # 1. Meat content & quality
         if high_meat_pct and high_meat_pct >= 70:
-            score += 22
+            add_pts(f'Teor muito alto de carne ({high_meat_pct}%)', 22)
         elif high_meat_pct and high_meat_pct >= 50:
-            score += 15
+            add_pts(f'Teor elevado de carne ({high_meat_pct}%)', 15)
         elif high_meat_pct and high_meat_pct >= 30:
-            score += 8
+            add_pts(f'Bom teor de carne ({high_meat_pct}%)', 8)
 
         if has_organs:
-            score += 5
+            add_pts('Contém miudezas nobres', 5)
         if is_monoproteic:
-            score += 3
+            add_pts('Fórmula monoproteica', 3)
 
         # Penalties for low-grade slaughter derivatives and plant fillers
         if first_is_plant:
-            score -= 20
+            add_pts('1º ingrediente: origem vegetal', -20)
         if first_is_vague_animal:
-            score -= 8
+            add_pts('1º ingrediente: subprodutos vagos', -8)
         if is_token_4pct:
-            score -= 15
+            add_pts('Truque de rotulagem 4%', -15)
         elif has_vague_byproducts:
-            score -= 12
+            add_pts('Subprodutos animais vagos', -12)
 
         # 2. Fillers & Additives
         if has_sugar:
-            score -= 25
+            add_pts('Açúcares adicionados', -25)
         if has_grains:
             if high_meat_pct and high_meat_pct >= 60:
-                score -= 8
+                add_pts('Contém cereais (com carne ≥60%)', -8)
             else:
-                score -= 15
+                add_pts('Contém cereais', -15)
         if has_veg_protein:
-            score -= 15
+            add_pts('Extratos de proteína vegetal', -15)
         if has_carrageenan:
-            score -= 6
+            add_pts('Contém carragenina', -6)
         if has_gums:
-            score -= 3
+            add_pts('Espessantes (gomas)', -3)
 
         # 3. Beneficial Additives
         if has_taurine:
-            score += 4
+            add_pts('Taurina declarada', 4)
         if has_marine_omega:
-            score += 3
+            add_pts('Ómega-3 marinho', 3)
 
         # 4. Analytical Macronutrients
         prot_dmb = nutri.get('protein_dmb')
         if prot_dmb is not None:
             target_high_prot = 50.0 if is_kitten else 55.0
             if prot_dmb >= target_high_prot:
-                score += 12
+                add_pts(f'Proteína DMB excelente ({prot_dmb}%)', 12)
             elif prot_dmb >= 45.0:
-                score += 5
+                add_pts(f'Proteína DMB boa ({prot_dmb}%)', 5)
             elif prot_dmb < 35.0:
-                score -= 15
+                add_pts(f'Proteína DMB baixa ({prot_dmb}%)', -15)
+
+        fat_dmb = nutri.get('fat_dmb')
+        if fat_dmb is not None:
+            if fat_dmb <= 28.0:
+                add_pts(f'Gordura DMB baixa/moderada ({fat_dmb}%)', 5)
+            elif fat_dmb > 38.0 and not is_kitten:
+                add_pts(f'Gordura DMB elevada ({fat_dmb}%)', -5)
 
         carbs_dmb = nutri.get('carbs_dmb')
         if carbs_dmb is not None:
             if carbs_dmb <= 10.0:
-                score += 10
+                add_pts(f'Hidratos DMB ideais ({carbs_dmb}%)', 10)
             elif carbs_dmb <= 20.0:
-                score += 3
+                add_pts(f'Hidratos DMB moderados ({carbs_dmb}%)', 3)
             else:
-                score -= 12
+                add_pts(f'Hidratos DMB elevados ({carbs_dmb}%)', -12)
 
         # 5. Mineral balance (if declared)
         phos_dmb = nutri.get('phosphorus_dmb')
         if phos_dmb is not None and phos_dmb > 1.3 and not is_kitten:
-            score -= 8
+            add_pts(f'Fósforo DMB elevado ({phos_dmb}%)', -8)
 
         ca_p = nutri.get('ca_p_ratio')
         if ca_p is not None:
             if 1.0 <= ca_p <= 1.5:
-                score += 4
+                add_pts(f'Rácio Ca:P ideal ({ca_p})', 4)
             elif ca_p > 1.8 or ca_p < 0.9:
-                score -= 6
+                add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -6)
 
-        score = max(10, min(95, score))
+        raw_clamped = max(10, min(95, score))
+        if raw_clamped != score:
+            score_breakdown.append(['Ajuste teto/piso (10–95)', raw_clamped - score])
+        score = raw_clamped
 
         # Grain-inclusive wet food cannot exceed Tier A (ceiling of 79)
-        # Reserving Tier S (80+) strictly for grain-free obligate carnivore formulas
         if has_grains and score >= 80:
             score = 79
+            score_breakdown.append(['Limite Tier A (máx. 79): Contém cereais', 'cap 79'])
 
         # Formulas based on vague slaughterhouse byproducts cannot exceed Tier B (ceiling of 64)
         if first_is_vague_animal and score >= 65:
             score = 64
+            score_breakdown.append(['Limite Tier B (máx. 64): Subprodutos vagos', 'cap 64'])
 
         # Products relying on 4% EU marketing token trick cannot exceed Tier C (ceiling of 49)
         if is_token_4pct and score >= 50:
             score = 49
+            score_breakdown.append(['Limite Tier C (máx. 49): Truque 4%', 'cap 49'])
 
         if score >= 80:
             tier = 'Tier S (Ultra-Premium)'
@@ -299,6 +319,7 @@ def score_wet_product(p):
     p['has_taurine'] = has_taurine
     p['has_marine_omega'] = has_marine_omega
     p['high_meat_pct'] = high_meat_pct
+    p['score_breakdown'] = score_breakdown
     p['value_ratio'] = val_ratio
     p['carb_band'] = cb
     p['protein'] = nutri.get('protein', {}).get('value')
@@ -333,6 +354,7 @@ def score_wet_product(p):
         'fat': nutri.get('fat', {}).get('value'),
         'carb': nutri.get('carbs_dmb'),
         'cb': cb,
+        'sb': score_breakdown,
         'u': p.get('pdp_url'),
         'r': retailer,
         'fid': p.get('formulation_id'),

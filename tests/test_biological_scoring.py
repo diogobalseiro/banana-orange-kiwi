@@ -89,7 +89,7 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'brand': 'SafePhos',
             'price': 15.0,
             'unit_price_kg': 7.5,
-            'ingredients': 'Frango desidratado (40%), batata, gordura de aves',
+            'ingredients': 'Frango desidratado (40%), aveia, gordura de aves',
             'nutrition_raw': 'Proteína: 34.0% Gordura: 16.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0% Fósforo: 1.1% Cálcio: 1.3%'
         }
         full_normal, _ = score_dry_product(p_normal)
@@ -100,7 +100,7 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'brand': 'HighPhos',
             'price': 15.0,
             'unit_price_kg': 7.5,
-            'ingredients': 'Frango desidratado (40%), batata, gordura de aves',
+            'ingredients': 'Frango desidratado (40%), aveia, gordura de aves',
             'nutrition_raw': 'Proteína: 34.0% Gordura: 16.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0% Fósforo: 1.5% Cálcio: 1.6%'
         }
         full_high, _ = score_dry_product(p_high)
@@ -115,8 +115,8 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'brand': 'SterBrand',
             'price': 20.0,
             'unit_price_kg': 10.0,
-            'ingredients': 'Frango fresco (35%), ervilhas, gordura de aves',
-            'nutrition_raw': 'Proteína: 38.0% Gordura: 14.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.07%'
+            'ingredients': 'Frango desidratado (35%), aveia, gordura de aves',
+            'nutrition_raw': 'Proteína: 34.0% Gordura: 16.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.07%'
         }
         full_ideal, _ = score_dry_product(p_ideal_mg)
 
@@ -126,8 +126,8 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'brand': 'SterBrand',
             'price': 20.0,
             'unit_price_kg': 10.0,
-            'ingredients': 'Frango fresco (35%), ervilhas, gordura de aves',
-            'nutrition_raw': 'Proteína: 38.0% Gordura: 14.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.12%'
+            'ingredients': 'Frango desidratado (35%), aveia, gordura de aves',
+            'nutrition_raw': 'Proteína: 34.0% Gordura: 16.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.12%'
         }
         full_high, _ = score_dry_product(p_high_mg)
         # Difference should be +5 (ideal) vs -8 (penalty) = 13 points
@@ -472,11 +472,12 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
             "Aditivos nutricionais (por kg): vitamina A 21000 UI, vitamina D3 750 UI, vitamina E 500 UI, "
             "vitamina C 200 mg, cloreto de colina 2300 mg, vitamina B1 5 mg, zinco 140 mg, ferro 45 mg, taurina 2100 mg"
         )
-        comp_cnt, sp_cnt, pen, is_ext = assess_formula_complexity(clean_ingr)
+        comp_cnt, sp_cnt, pen, is_ext, is_simp = assess_formula_complexity(clean_ingr)
         self.assertEqual(comp_cnt, 10)
         self.assertEqual(sp_cnt, 1)
         self.assertEqual(pen, 0)
         self.assertFalse(is_ext)
+        self.assertTrue(is_simp)
 
         # Orijen-style truncated 6-species formula must be gated out of Tier S (<= 79)
         orijen_p = {
@@ -506,7 +507,27 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         full_4sp, _ = score_dry_product(four_sp_p)
         self.assertFalse(full_4sp['is_extreme_complexity'])
         self.assertEqual(full_4sp['animal_species_count'], 4)
-        self.assertEqual(full_4sp['score'], 93)
+        self.assertEqual(full_4sp['score'], 92)
+        self.assertTrue(len(full_4sp['score_breakdown']) >= 4)
+
+    def test_yuki_low_fat_and_carbs_32_tier_s_compatibility(self):
+        """Low-fat (13%) high-protein (38%) simple dry kibble with <=32% carbs reaches Tier S and emits breakdown."""
+        p_low_fat = {
+            'pid': 'yuki_ideal',
+            'name': 'Ração Simples Baixa Gordura',
+            'brand': 'CleanBrand',
+            'price': 18.0,
+            'unit_price_kg': 9.0,
+            'ingredients': 'Frango fresco (45%), frango desidratado (25%), batata doce, fibra de ervilha, taurina, óleo de salmão',
+            'nutrition_raw': 'Proteína: 38.0% Gordura: 13.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.5%'
+        }
+        full_lf, mini_lf = score_dry_product(p_low_fat)
+        self.assertEqual(full_lf['carbs'], 30.5)
+        self.assertTrue(full_lf['is_simple_formula'])
+        self.assertGreaterEqual(full_lf['score'], 80)
+        self.assertIn('Tier S', full_lf['tier'])
+        self.assertTrue(mini_lf['simp'])
+        self.assertTrue(len(mini_lf['sb']) >= 5)
 
     def test_updated_tier_gates(self):
         """Verify aligned Tier B (<=64) and Tier C (<=49) ceilings for dry and wet scorers."""

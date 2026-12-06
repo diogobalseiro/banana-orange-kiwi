@@ -23,7 +23,7 @@ ANIMAL_SPECIES_MAP = {
 def assess_formula_complexity(ingr_clean_text):
     """Assess dry formula complexity by composition ingredient count and distinct animal protein species."""
     if not ingr_clean_text:
-        return 0, 0, 0, False
+        return 0, 0, 0, False, False
 
     comp_only = re.split(
         r'\b(?:Aditivos(?:\s+nutricionais|\s+tecnol[óo]gicos)?|Energia\s+por\s+kg|Constituintes\s+anal[íi]ticos)\b',
@@ -41,19 +41,24 @@ def assess_formula_complexity(ingr_clean_text):
         if any(re.search(pat, protein_text, re.I) for pat in patterns)
     )
 
+    is_simple = (0 < comp_count <= 12) and (species_count <= 2)
     is_extreme = (species_count >= 5) or (comp_count >= 35)
     penalty = 0
     if species_count >= 5:
-        penalty += 4
+        penalty += 6
     elif species_count == 4:
-        penalty += 2
+        penalty += 3
+    elif species_count == 3:
+        penalty += 1
 
     if comp_count >= 35:
-        penalty += 3
+        penalty += 7
     elif comp_count >= 25:
+        penalty += 4
+    elif comp_count >= 18:
         penalty += 2
 
-    return comp_count, species_count, penalty, is_extreme
+    return comp_count, species_count, penalty, is_extreme, is_simple
 
 def parse_dry_nutrition(nutri_text):
     return normalize_nutrients(nutri_text, category='dry')
@@ -121,11 +126,12 @@ def score_dry_product(p):
     species_count = 0
     complexity_penalty = 0
     is_extreme_complexity = False
+    is_simple_formula = False
 
     if has_valid_composition:
         ingr_clean_text = comp_eval['text']
         ingr_lower = ingr_clean_text.lower()
-        comp_count, species_count, complexity_penalty, is_extreme_complexity = assess_formula_complexity(ingr_clean_text)
+        comp_count, species_count, complexity_penalty, is_extreme_complexity, is_simple_formula = assess_formula_complexity(ingr_clean_text)
 
         # First ingredient check
         first_ingr = extract_first_ingredient(ingr_clean_text)
@@ -252,174 +258,218 @@ def score_dry_product(p):
     else:
         cb = 'N/D'
 
+    score_breakdown = []
     if is_ready:
         score = 50
+        score_breakdown.append(['Base inicial', 50])
+
+        def add_pts(label, pts):
+            nonlocal score
+            if pts != 0:
+                score += pts
+                score_breakdown.append([label, pts])
 
         # 1. First ingredient scoring
         if first_is_fresh_animal:
-            score += 18
+            add_pts('1º ingrediente: carne/peixe fresco', 18)
         elif first_is_dehydrated_animal:
-            score += 14
+            add_pts('1º ingrediente: carne/peixe desidratado', 14)
         elif first_is_vague_animal:
-            score -= 5
+            add_pts('1º ingrediente: subprodutos animais vagos', -5)
         elif first_is_plant:
-            score -= 20
+            add_pts('1º ingrediente: origem vegetal/cereal', -20)
         else:
-            score -= 8
+            add_pts('1º ingrediente não identificado como carne', -8)
 
         # Total meat percentage
         if meat_pct and meat_pct >= 65:
-            score += 12
+            add_pts(f'Teor elevado de carne ({meat_pct}%)', 12)
         elif meat_pct and meat_pct >= 40:
-            score += 6
+            add_pts(f'Bom teor de carne ({meat_pct}%)', 6)
 
-        # Organ meats bonus
+        # Organ meats & formula simplicity bonus
         if has_organs:
-            score += 4
+            add_pts('Contém miudezas nobres', 4)
+        if is_simple_formula:
+            add_pts(f'Fórmula simples e limpa ({comp_count} ingr., {species_count} esp.)', 5)
 
         # 2. Grain, Starch & Fractionation scoring
         if is_grain_free:
-            score += 10
+            add_pts('Sem cereais (Grain-Free)', 10)
             if is_fractionated:
-                score -= 8
+                add_pts('Amidos/proteínas vegetais fracionadas', -8)
             elif fractionation_count == 1:
-                score -= 2
+                add_pts('1 amido/leguminosa fracionada', -2)
         else:
             if has_cheap_grains:
-                score -= 16
+                add_pts('Contém cereais baratos (trigo/milho)', -16)
             elif has_quality_grains and not has_cheap_grains:
-                score -= 5
+                add_pts('Cereais integrais de melhor digestibilidade', -5)
             else:
-                score -= 10
+                add_pts('Contém cereais', -10)
             if is_fractionated:
-                score -= 8
+                add_pts('Amidos/proteínas vegetais fracionadas', -8)
 
         # Detrimental additives
         if has_corn_gluten:
-            score -= 12
+            add_pts('Glúten/proteína de milho', -12)
         if has_colorants:
-            score -= 15
+            add_pts('Corantes artificiais', -15)
         if has_sugar:
-            score -= 15
+            add_pts('Açúcares adicionados', -15)
         if has_artificial_preservatives:
-            score -= 8
+            add_pts('Conservantes artificiais (BHA/BHT)', -8)
 
         # Functional Additives
         if has_taurine:
-            score += 3
+            add_pts('Taurina declarada', 3)
         if has_marine_omega:
-            score += 3
+            add_pts('Ómega-3 marinho (EPA/DHA/óleo peixe)', 3)
         if is_sterilised and has_urinary_support:
-            score += 3
+            add_pts('Suporte urinário (esterilizados)', 3)
 
-        # 3. Macronutrients scoring
+        # 3. Macronutrients scoring (calibrated to Yuki's low-fat / balanced target profile)
         prot = nutri.get('protein', {}).get('value')
         if prot is not None:
             if prot >= 40.0:
-                score += 12
+                add_pts(f'Proteína excelente ({prot}%)', 12)
             elif prot >= 36.0:
-                score += 6
-            elif prot >= 32.0:
-                score += 0
+                add_pts(f'Proteína ideal ({prot}%)', 7)
+            elif prot >= 33.0:
+                pass
             elif prot >= 28.0:
-                score -= 8
+                add_pts(f'Proteína baixa ({prot}%)', -8)
             else:
-                score -= 18
+                add_pts(f'Proteína muito baixa ({prot}%)', -18)
 
         fat = nutri.get('fat', {}).get('value')
         if fat is not None:
             if is_kitten:
-                if fat >= 18.0:
-                    score += 6
+                if 14.0 <= fat <= 18.0:
+                    add_pts(f'Gordura ideal Júnior ({fat}%)', 5)
+                elif fat > 20.0:
+                    add_pts(f'Gordura muito alta Júnior ({fat}%)', -3)
                 elif fat < 14.0:
-                    score -= 10
-            elif is_sterilised:
-                if 10.0 <= fat <= 14.0:
-                    score += 4
-                elif fat > 16.0:
-                    score -= 6
+                    add_pts(f'Gordura baixa p/ crescimento ({fat}%)', -6)
             else:
-                if 14.0 <= fat <= 20.0:
-                    score += 4
+                if 11.0 <= fat <= 15.0:
+                    add_pts(f'Gordura baixa/ideal ({fat}%)', 6)
+                elif (9.0 <= fat < 11.0) or (15.0 < fat <= 16.0):
+                    add_pts(f'Gordura moderada ({fat}%)', 1)
+                elif 16.0 < fat <= 18.5:
+                    add_pts(f'Gordura elevada ({fat}%)', -5)
+                else:
+                    add_pts(f'Gordura fora do limite seguro ({fat}%)', -9)
 
         if carbs is not None:
-            if carbs <= 18.0:
-                score += 14
-            elif carbs <= 24.0:
-                score += 6
-            elif carbs <= 30.0:
-                score -= 4
-            elif carbs <= 38.0:
-                score -= 10
+            if carbs <= 25.0:
+                add_pts(f'Hidratos baixos ({carbs}%)', 12)
+            elif carbs <= 32.0:
+                add_pts(f'Hidratos equilibrados ({carbs}%)', 4)
+            elif carbs <= 35.0:
+                add_pts(f'Hidratos moderados-altos ({carbs}%)', -5)
             else:
-                score -= 18
+                add_pts(f'Excesso de amido/hidratos ({carbs}%)', -14)
+
+        fib = nutri.get('fiber', {}).get('value')
+        if fib is not None:
+            if 2.5 <= fib <= 4.5:
+                add_pts(f'Fibra ideal ({fib}%)', 2)
+            elif fib > 6.0:
+                add_pts(f'Fibra excessiva ({fib}%)', -4)
+
+        ash = nutri.get('ash', {}).get('value')
+        if ash is not None:
+            if 6.5 <= ash <= 8.5:
+                add_pts(f'Cinza mineral equilibrada ({ash}%)', 2)
+            elif ash > 9.5:
+                add_pts(f'Cinza mineral elevada ({ash}%)', -4)
 
         # 4. Mineral balance
         mg = nutri.get('magnesium', {}).get('value')
         if mg is not None:
             if is_sterilised:
                 if mg <= 0.08:
-                    score += 5
+                    add_pts(f'Magnésio baixo ({mg}%)', 5)
                 elif mg <= 0.10:
-                    score += 2
+                    add_pts(f'Magnésio moderado ({mg}%)', 2)
                 else:
-                    score -= 8
+                    add_pts(f'Magnésio alto ({mg}%)', -8)
             else:
                 if mg <= 0.10:
-                    score += 3
+                    add_pts(f'Magnésio controlado ({mg}%)', 3)
                 elif mg > 0.12:
-                    score -= 5
+                    add_pts(f'Magnésio alto ({mg}%)', -5)
 
         ca_p = nutri.get('ca_p_ratio')
         if ca_p is not None:
             if 1.0 <= ca_p <= 1.5:
-                score += 4
+                add_pts(f'Rácio Ca:P ideal ({ca_p})', 4)
             elif ca_p > 1.8 or ca_p < 0.9:
-                score -= 6
+                add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -6)
 
         phos = nutri.get('phosphorus', {}).get('value')
         if phos is not None and phos > 1.3 and not is_kitten:
-            score -= 8
+            add_pts(f'Fósforo elevado ({phos}%)', -8)
 
-        score = max(10, min(95, score))
+        raw_clamped = max(10, min(95, score))
+        if raw_clamped != score:
+            score_breakdown.append(['Ajuste teto/piso (10–95)', raw_clamped - score])
+        score = raw_clamped
 
         # Apply complexity penalty post-cap so hyper-complex formulas drop visibly below ultra-clean 95s
         if complexity_penalty > 0:
+            prev = score
             score = max(10, score - complexity_penalty)
+            score_breakdown.append([f'Complexidade ({comp_count} ingr., {species_count} esp.)', score - prev])
 
         # Hard Biological Ceilings for Obligate Carnivores:
         # 1. Tier S Gate (Cap at 79 / Tier A):
-        # - Truly Grain-Free & Non-Fractionated
-        # - Non-extreme formula complexity (< 5 animal species and < 35 composition ingredients)
-        # - Crude Protein >= 37.0% (data-backed 75th percentile)
-        # - Carbs (NFE) <= 28.0% (or <= 30.0% for sterilised)
-        min_tier_s_prot = 37.0
-        max_tier_s_carbs = 30.0 if is_sterilised else 28.0
-
         if score >= 80:
-            if not is_grain_free or is_fractionated or is_extreme_complexity:
+            gate_reason = None
+            if not is_grain_free:
+                gate_reason = 'Contém cereais'
+            elif is_fractionated:
+                gate_reason = 'Amidos/proteínas fracionadas'
+            elif is_extreme_complexity:
+                gate_reason = f'Complexidade extrema ({comp_count} ingr., {species_count} esp.)'
+            elif prot is not None and prot < 36.0:
+                gate_reason = f'Proteína < 36% ({prot}%)'
+            elif carbs is not None and carbs > 32.0:
+                gate_reason = f'Hidratos > 32% ({carbs}%)'
+            if gate_reason:
                 score = 79
-            elif prot is not None and prot < min_tier_s_prot:
-                score = 79
-            elif carbs is not None and carbs > max_tier_s_carbs:
-                score = 79
+                score_breakdown.append([f'Limite Tier A (máx. 79): {gate_reason}', 'cap 79'])
 
         # 2. Tier A Gate (Cap at 64 / Tier B):
-        # - Crude Protein >= 32.0% (25th percentile)
-        # - Carbs (NFE) <= 35.0% (75th percentile)
-        # - No plant-first ingredient or artificial preservatives (BHA/BHT)
         if score >= 65:
-            if first_is_plant or has_artificial_preservatives:
-                score = 64
-            elif prot is not None and prot < 32.0:
-                score = 64
+            gate_reason = None
+            if first_is_plant:
+                gate_reason = '1º ingrediente vegetal'
+            elif has_artificial_preservatives:
+                gate_reason = 'Conservantes artificiais'
+            elif prot is not None and prot < 33.0:
+                gate_reason = f'Proteína < 33% ({prot}%)'
             elif carbs is not None and carbs > 35.0:
+                gate_reason = f'Hidratos > 35% ({carbs}%)'
+            if gate_reason:
                 score = 64
+                score_breakdown.append([f'Limite Tier B (máx. 64): {gate_reason}', 'cap 64'])
 
         # 3. Tier B Gate (Cap at 49 / Tier C):
-        # - Cheap grains, corn gluten, added sugar, or artificial colorants cannot reach Tier B
-        if (has_cheap_grains or has_corn_gluten or has_sugar or has_colorants) and score >= 50:
-            score = 49
+        if score >= 50:
+            gate_reason = None
+            if has_cheap_grains:
+                gate_reason = 'Cereais baratos (trigo/milho)'
+            elif has_corn_gluten:
+                gate_reason = 'Glúten de milho'
+            elif has_sugar:
+                gate_reason = 'Açúcares adicionados'
+            elif has_colorants:
+                gate_reason = 'Corantes artificiais'
+            if gate_reason:
+                score = 49
+                score_breakdown.append([f'Limite Tier C (máx. 49): {gate_reason}', 'cap 49'])
 
         if score >= 80:
             tier = 'Tier S (Ultra-Premium)'
@@ -457,10 +507,14 @@ def score_dry_product(p):
     p['composition_ingredient_count'] = comp_count
     p['animal_species_count'] = species_count
     p['is_extreme_complexity'] = is_extreme_complexity
+    p['is_simple_formula'] = is_simple_formula
+    p['score_breakdown'] = score_breakdown
     p['value_ratio'] = val_ratio
     p['carb_band'] = cb
     p['protein'] = nutri.get('protein', {}).get('value')
     p['fat'] = nutri.get('fat', {}).get('value')
+    p['fiber'] = nutri.get('fiber', {}).get('value')
+    p['ash'] = nutri.get('ash', {}).get('value')
     p['carbs'] = carbs
 
     retailer = p.get('retailer', 'Continente')
@@ -493,8 +547,15 @@ def score_dry_product(p):
         'org': has_organs,
         'prot': nutri.get('protein', {}).get('value'),
         'fat': nutri.get('fat', {}).get('value'),
+        'fib': nutri.get('fiber', {}).get('value'),
+        'ash': nutri.get('ash', {}).get('value'),
         'carb': carbs,
         'cb': cb,
+        'simp': is_simple_formula,
+        'ext': is_extreme_complexity,
+        'comp_cnt': comp_count,
+        'sp_cnt': species_count,
+        'sb': score_breakdown,
         'u': p.get('pdp_url'),
         'r': retailer,
         'fid': p.get('formulation_id'),

@@ -788,7 +788,110 @@
       return 'badge-tier-d';
     }
 
+    const BADGE_POS = 'bg-emerald-950/80 text-emerald-300 border border-emerald-800';
+    const BADGE_WARN = 'bg-amber-950/80 text-amber-300 border border-amber-800';
+    const BADGE_NEG = 'bg-rose-950/80 text-rose-300 border border-rose-800';
+    const BADGE_INFO = 'bg-sky-950/80 text-sky-300 border border-sky-800';
+
+    function buildDryMacroPills(p) {
+      const pills = [];
+      if (p.prot != null) {
+        let cls = BADGE_INFO, lbl = 'Média';
+        if (p.prot >= 36) { cls = BADGE_POS; lbl = 'Ideal'; }
+        else if (p.prot < 33) { cls = BADGE_NEG; lbl = 'Baixa'; }
+        pills.push(`<span class="px-1.5 py-0.5 rounded text-[10px] ${cls} font-medium">Prot ${p.prot}% • ${lbl}</span>`);
+      }
+      if (p.fat != null) {
+        let cls = BADGE_INFO, lbl = 'Moderada';
+        if (p.k) {
+          if (p.fat >= 14 && p.fat <= 18) { cls = BADGE_POS; lbl = 'Ideal Júnior'; }
+          else if (p.fat > 20) { cls = BADGE_WARN; lbl = 'Muito Alta'; }
+          else if (p.fat < 14) { cls = BADGE_WARN; lbl = 'Baixa Júnior'; }
+          else { cls = BADGE_INFO; lbl = 'Alta Júnior'; }
+        } else {
+          if (p.fat >= 11 && p.fat <= 15) { cls = BADGE_POS; lbl = 'Baixa/Ideal'; }
+          else if ((p.fat >= 9 && p.fat < 11) || (p.fat > 15 && p.fat <= 16)) { cls = BADGE_INFO; lbl = 'Moderada'; }
+          else if (p.fat > 16 && p.fat <= 18.5) { cls = BADGE_WARN; lbl = 'Elevada'; }
+          else { cls = BADGE_NEG; lbl = p.fat < 9 ? 'Muito Baixa' : 'Muito Alta'; }
+        }
+        pills.push(`<span class="px-1.5 py-0.5 rounded text-[10px] ${cls} font-medium">Gord ${p.fat}% • ${lbl}</span>`);
+      }
+      if (p.carb != null) {
+        let cls = BADGE_INFO, lbl = 'Equilibrado';
+        if (p.carb <= 25) { cls = BADGE_POS; lbl = 'Baixos'; }
+        else if (p.carb <= 32) { cls = BADGE_INFO; lbl = 'Equilibrados'; }
+        else if (p.carb <= 35) { cls = BADGE_WARN; lbl = 'Mod.-Alto'; }
+        else { cls = BADGE_NEG; lbl = 'Alto Amido'; }
+        pills.push(`<span class="px-1.5 py-0.5 rounded text-[10px] ${cls} font-medium">Carb ${p.carb}% • ${lbl}</span>`);
+      }
+      return pills.join('');
+    }
+
+    function openScoreModal(idx) {
+      const products = window._renderedProducts || [];
+      const p = products[idx];
+      if (!p) return;
+
+      const modal = document.getElementById('scoreModal');
+      document.getElementById('modalTitle').innerText = p.n || 'Produto';
+      document.getElementById('modalSub').innerText = `${p.b || ''} • ${p.r || ''}`;
+
+      const tierClass = getTierBadgeClass(p.t);
+      const scoreVal = p.ir && p.s != null ? p.s : 'N/D';
+      document.getElementById('modalScoreBadge').className = `text-xl font-black px-3 py-1 rounded-xl ${tierClass}`;
+      document.getElementById('modalScoreBadge').innerText = scoreVal;
+      document.getElementById('modalTierLabel').innerText = p.t || '';
+
+      const stageTags = [];
+      if (p.k) stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] ${BADGE_INFO} font-semibold">🍼 Júnior / Crescimento</span>`);
+      else if (p.st) stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] ${BADGE_INFO} font-semibold">Esterilizado</span>`);
+      else if (currentCategory !== 'litter') stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] bg-slate-800 text-slate-300 border border-slate-700 font-medium">Adulto</span>`);
+
+      if (currentCategory === 'dry' && p.comp_cnt) {
+        stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] bg-slate-800 text-slate-300 border border-slate-700">${p.comp_cnt} ingr. • ${p.sp_cnt || 0} esp. animais</span>`);
+      }
+      if (p.fib != null) stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] ${p.fib >= 2.5 && p.fib <= 4.5 ? BADGE_POS : (p.fib > 6 ? BADGE_NEG : 'bg-slate-800 text-slate-300 border border-slate-700')}">Fibra ${p.fib}%</span>`);
+      if (p.ash != null) stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] ${p.ash >= 6.5 && p.ash <= 8.5 ? BADGE_POS : (p.ash > 9.5 ? BADGE_NEG : 'bg-slate-800 text-slate-300 border border-slate-700')}">Cinza ${p.ash}%</span>`);
+
+      document.getElementById('modalMetaTags').innerHTML = stageTags.join(' ');
+
+      const listEl = document.getElementById('modalBreakdownList');
+      if (Array.isArray(p.sb) && p.sb.length > 0) {
+        listEl.innerHTML = p.sb.map(([label, val]) => {
+          let valHtml = '';
+          if (typeof val === 'number') {
+            if (label === 'Base inicial') {
+              valHtml = `<span class="font-bold text-slate-300">${val}</span>`;
+            } else if (val > 0) {
+              valHtml = `<span class="font-bold text-emerald-400">+${val}</span>`;
+            } else {
+              valHtml = `<span class="font-bold text-rose-400">${val}</span>`;
+            }
+          } else {
+            valHtml = `<span class="px-2 py-0.5 rounded text-[11px] font-bold ${BADGE_WARN}">${val}</span>`;
+          }
+          return `<div class="flex items-center justify-between py-1.5 border-b border-slate-800/80 text-xs"><span class="text-slate-300">${label}</span>${valHtml}</div>`;
+        }).join('');
+      } else {
+        listEl.innerHTML = `<div class="text-xs text-slate-400 py-3">Sem detalhamento disponível para este item (${p.ur && p.ur.length ? p.ur.join(', ') : 'não classificado'}).</div>`;
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeScoreModal() {
+      const modal = document.getElementById('scoreModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeScoreModal();
+    });
+
     function renderTableBody(products) {
+      window._renderedProducts = products;
       const tbody = document.getElementById('tableBody');
       if (products.length === 0) {
         tbody.innerHTML = `
@@ -807,7 +910,8 @@
       }
 
       let rowsHtml = '';
-      for (const p of products) {
+      for (let idx = 0; idx < products.length; idx++) {
+        const p = products[idx];
         const tierClass = getTierBadgeClass(p.t);
         const priceKgStr = p.pkg ? `${p.pkg.toFixed(2)} €/kg` : 'N/D';
         const priceStr = p.p ? `${p.p.toFixed(2)} €` : 'N/D';
@@ -838,52 +942,52 @@
           const wetMacroHtml = wetMacroLine ? `<div class="text-[11px] font-semibold text-slate-300">${wetMacroLine}</div>` : '';
 
           const wetCarbBadge = p.cb && p.cb !== 'N/D'
-            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${p.cb.includes('Ideal') ? 'bg-emerald-950/80 text-emerald-300 border border-emerald-800' : 'bg-amber-950/80 text-amber-300 border border-amber-800'} font-medium">Carb: ${p.cb}</span>`
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${p.cb.includes('Ideal') ? BADGE_POS : (p.cb.includes('Moderado') ? BADGE_INFO : BADGE_NEG)} font-medium">Carb: ${p.cb}</span>`
             : '';
 
           const sugarBadge = p.sug === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-rose-950/80 text-rose-300 border border-rose-800 font-medium">Açúcar</span>'
-            : (p.sug === false ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-emerald-950/80 text-emerald-300 border border-emerald-800 font-medium">Sem Açúcar</span>' : '');
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium">Açúcar</span>`
+            : (p.sug === false ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Sem Açúcar</span>` : '');
 
           const grainBadge = p.grn === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-950/80 text-amber-300 border border-amber-800 font-medium">Cereais</span>'
-            : (p.grn === false ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-emerald-950/80 text-emerald-300 border border-emerald-800 font-medium">Sem Cereais</span>' : '');
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_WARN} font-medium">Cereais</span>`
+            : (p.grn === false ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Sem Cereais</span>` : '');
 
           const vegBadge = p.veg === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-rose-950/80 text-rose-300 border border-rose-800 font-medium">Proteína Vegetal</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium">Proteína Vegetal</span>`
             : '';
 
           const organBadge = p.org
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-purple-950/80 text-purple-300 border border-purple-800 font-medium">Miudezas Nobres</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Miudezas Nobres</span>`
             : '';
 
           const meatBadge = p.meat_pct && p.meat_pct >= 50
-            ? `<span class="px-1.5 py-0.5 rounded text-[10px] bg-emerald-950/80 text-emerald-300 border border-emerald-800 font-medium">🥩 ${p.meat_pct}% Carne</span>`
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">🥩 ${p.meat_pct}% Carne</span>`
             : '';
 
           const omgBadge = p.omg
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-cyan-950/80 text-cyan-300 border border-cyan-800 font-medium">Ómega-3</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Ómega-3</span>`
             : '';
 
           const carrBadge = p.carr === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-rose-950/80 text-rose-300 border border-rose-800 font-medium">Carragenina</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium">Carragenina</span>`
             : '';
 
           const tauBadge = p.tau
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-sky-950/80 text-sky-300 border border-sky-800 font-medium">Taurina</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Taurina</span>`
             : '';
 
           const kittenBadge = p.k
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-900/80 text-amber-200 border border-amber-600 font-bold">🍼 Júnior</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_INFO} font-bold">🍼 Júnior / Crescimento</span>`
             : '';
 
           rowsHtml += `
             <tr class="hover:bg-slate-800/40 transition">
               <td class="py-3 px-4 whitespace-nowrap">
-                <div class="flex items-center gap-2">
-                  <span class="text-base font-black px-2.5 py-1 rounded-lg ${tierClass}">${scoreDisplay}</span>
-                  <span class="text-[11px] text-slate-400 hidden sm:inline">${tierLabel}</span>
-                </div>
+                <button onclick="openScoreModal(${idx})" title="Clique para ver o detalhe da pontuação" class="flex items-center gap-2 text-left group cursor-pointer">
+                  <span class="text-base font-black px-2.5 py-1 rounded-lg ${tierClass} group-hover:ring-2 group-hover:ring-sky-400/60 transition">${scoreDisplay}</span>
+                  <span class="text-[11px] text-slate-400 hidden sm:inline">${tierLabel} <span class="text-sky-400/80">ⓘ</span></span>
+                </button>
               </td>
               <td class="py-3 px-4">
                 <div class="font-semibold text-white leading-tight">${p.n}</div>
@@ -922,64 +1026,67 @@
           `;
         } else if (currentCategory === 'dry') {
           // Dry Food Row
-          const protStr = p.prot ? `${p.prot}% Prot` : '-';
-          const fatStr = p.fat ? `${p.fat}% Gord` : '';
-          const carbBandBadge = p.cb && p.cb !== 'N/D'
-            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${p.cb.includes('Baixo') ? 'bg-emerald-950/80 text-emerald-300 border border-emerald-800' : (p.cb.includes('Moderado') ? 'bg-sky-950/80 text-sky-300 border border-sky-800' : 'bg-rose-950/80 text-rose-300 border border-rose-800')} font-medium">Carb: ${p.cb}</span>`
-            : '';
-          const macroLine = [protStr, fatStr].filter(Boolean).join(' • ');
+          const macroPillsHtml = buildDryMacroPills(p);
 
           const freshBadge = p.fresh
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-emerald-950/80 text-emerald-300 border border-emerald-800 font-medium">🥩 Carne Fresca</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">🥩 Carne Fresca</span>`
             : '';
 
           const meatBadge = p.meat_pct && p.meat_pct >= 50
-            ? `<span class="px-1.5 py-0.5 rounded text-[10px] bg-emerald-950/80 text-emerald-300 border border-emerald-800 font-medium">🥩 ${p.meat_pct}% Carne</span>`
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">🥩 ${p.meat_pct}% Carne</span>`
+            : '';
+
+          const simpleBadge = p.simp
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">✨ Fórmula Simples</span>`
+            : '';
+
+          const complexBadge = p.ext
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium" title="${p.comp_cnt || 0} ingredientes, ${p.sp_cnt || 0} espécies animais">Complexidade Extrema</span>`
             : '';
 
           const tauBadge = p.tau
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-sky-950/80 text-sky-300 border border-sky-800 font-medium">Taurina</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Taurina</span>`
             : '';
 
           const omgBadge = p.omg
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-cyan-950/80 text-cyan-300 border border-cyan-800 font-medium">Ómega-3</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Ómega-3</span>`
             : '';
 
           const organBadge = p.org
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-purple-950/80 text-purple-300 border border-purple-800 font-medium">Miudezas</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Miudezas</span>`
             : '';
 
           const fracBadge = p.fr === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-950/80 text-amber-300 border border-amber-800 font-medium" title="Amidos ou leguminosas fracionadas">Amidos Fracionados</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_WARN} font-medium" title="Amidos ou leguminosas fracionadas">Amidos Fracionados</span>`
             : '';
 
           const gfBadge = p.gf === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-emerald-950/80 text-emerald-300 border border-emerald-800 font-medium">Sem Cereais</span>'
-            : (p.gf === false ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-950/80 text-amber-300 border border-amber-800 font-medium">Com Cereais</span>' : '');
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_POS} font-medium">Sem Cereais</span>`
+            : (p.gf === false ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_WARN} font-medium">Com Cereais</span>` : '');
 
           const cgBadge = p.cg === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-rose-950/80 text-rose-300 border border-rose-800 font-medium">Glúten Milho</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium">Glúten Milho</span>`
             : '';
 
           const colBadge = p.col === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-rose-950/80 text-rose-300 border border-rose-800 font-medium">Corantes</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium">Corantes</span>`
             : '';
 
           const sugarBadge = p.sug === true
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-rose-950/80 text-rose-300 border border-rose-800 font-medium">Açúcar</span>'
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_NEG} font-medium">Açúcar</span>`
             : '';
 
           const kittenBadge = p.k
-            ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-amber-900/80 text-amber-200 border border-amber-600 font-bold">🍼 Júnior</span>'
-            : (p.st ? '<span class="px-1.5 py-0.5 rounded text-[10px] bg-purple-950/80 text-purple-300 border border-purple-800">Esterilizado</span>' : '');
+            ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_INFO} font-bold">🍼 Júnior / Crescimento</span>`
+            : (p.st ? `<span class="px-1.5 py-0.5 rounded text-[10px] ${BADGE_INFO} font-medium">Esterilizado</span>` : '');
 
           rowsHtml += `
             <tr class="hover:bg-slate-800/40 transition">
               <td class="py-3 px-4 whitespace-nowrap">
-                <div class="flex items-center gap-2">
-                  <span class="text-base font-black px-2.5 py-1 rounded-lg ${tierClass}">${scoreDisplay}</span>
-                  <span class="text-[11px] text-slate-400 hidden sm:inline">${tierLabel}</span>
-                </div>
+                <button onclick="openScoreModal(${idx})" title="Clique para ver o detalhe da pontuação" class="flex items-center gap-2 text-left group cursor-pointer">
+                  <span class="text-base font-black px-2.5 py-1 rounded-lg ${tierClass} group-hover:ring-2 group-hover:ring-sky-400/60 transition">${scoreDisplay}</span>
+                  <span class="text-[11px] text-slate-400 hidden sm:inline">${tierLabel} <span class="text-sky-400/80">ⓘ</span></span>
+                </button>
               </td>
               <td class="py-3 px-4">
                 <div class="font-semibold text-white leading-tight">${p.n}</div>
@@ -989,12 +1096,11 @@
                 </div>
               </td>
               <td class="py-3 px-3 whitespace-nowrap">
-                <div class="text-xs font-semibold text-white">${macroLine}</div>
-                <div class="mt-1">${carbBandBadge}</div>
+                <div class="flex flex-col gap-1 items-start">${macroPillsHtml || '<span class="text-xs text-slate-500">N/D</span>'}</div>
               </td>
               <td class="py-3 px-3">
                 <div class="text-xs font-semibold text-slate-200 truncate max-w-[220px]" title="${p.fi || ''}">${p.fi || 'N/D'}</div>
-                <div class="flex flex-wrap gap-1 mt-1">${freshBadge}${meatBadge}${tauBadge}${omgBadge}${organBadge}${gfBadge}${fracBadge}${cgBadge}${colBadge}${sugarBadge}${unrankedBadge}${recBadge}${confBadge}</div>
+                <div class="flex flex-wrap gap-1 mt-1">${freshBadge}${meatBadge}${simpleBadge}${tauBadge}${omgBadge}${organBadge}${gfBadge}${fracBadge}${complexBadge}${cgBadge}${colBadge}${sugarBadge}${unrankedBadge}${recBadge}${confBadge}</div>
               </td>
               <td class="py-3 px-3 whitespace-nowrap">
                 <div class="font-bold text-white">${priceKgStr}</div>
@@ -1131,5 +1237,29 @@
     // Initial render
     switchCategory(getInitialCategory());
   </script>
+
+  <!-- Score Breakdown Modal -->
+  <div id="scoreModal" onclick="if (event.target === this) closeScoreModal()" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-lg w-full p-5 md:p-6 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-800 pb-3">
+        <div>
+          <h3 id="modalTitle" class="text-base font-bold text-white leading-snug"></h3>
+          <p id="modalSub" class="text-xs text-sky-400 mt-0.5"></p>
+        </div>
+        <button onclick="closeScoreModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2">✕</button>
+      </div>
+      <div class="flex items-center gap-3">
+        <span id="modalScoreBadge"></span>
+        <div>
+          <div id="modalTierLabel" class="text-xs font-semibold text-slate-200"></div>
+          <div id="modalMetaTags" class="flex flex-wrap gap-1.5 mt-1"></div>
+        </div>
+      </div>
+      <div>
+        <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Detalhe do Cálculo</div>
+        <div id="modalBreakdownList" class="divide-y divide-slate-800/40"></div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
