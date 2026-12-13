@@ -574,7 +574,6 @@
     function resetFilters() {
       document.getElementById('searchInput').value = '';
       currentRetailerFilter = 'all';
-      currentTierFilter = 'all';
       currentMaterialFilter = 'all';
       for (let k in filters) filters[k] = false;
       document.querySelectorAll('.filter-toggle').forEach(btn => {
@@ -620,7 +619,6 @@
       let activeFilterCount = 0;
       if (query) activeFilterCount++;
       if (currentRetailerFilter !== 'all') activeFilterCount++;
-      if (currentTierFilter !== 'all') activeFilterCount++;
       if (currentCategory === 'litter' && currentMaterialFilter !== 'all') activeFilterCount++;
       for (let k in filters) {
         if (filters[k]) {
