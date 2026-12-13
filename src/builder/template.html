@@ -14,11 +14,10 @@
       color: #f1f5f9;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     }
-    .badge-tier-s { background: rgba(168, 85, 247, 0.18); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.35); }
-    .badge-tier-a { background: rgba(34, 197, 94, 0.18); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35); }
-    .badge-tier-b { background: rgba(59, 130, 246, 0.18); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.35); }
-    .badge-tier-c { background: rgba(234, 179, 8, 0.18); color: #facc15; border: 1px solid rgba(234, 179, 8, 0.35); }
-    .badge-tier-d { background: rgba(239, 68, 68, 0.18); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.35); }
+    .badge-score-top { background: rgba(16, 185, 129, 0.18); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.35); }
+    .badge-score-good { background: rgba(56, 189, 248, 0.18); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35); }
+    .badge-score-mid { background: rgba(245, 158, 11, 0.18); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.35); }
+    .badge-score-low { background: rgba(244, 63, 94, 0.18); color: #fb7185; border: 1px solid rgba(244, 63, 94, 0.35); }
     .badge-comp { background: rgba(148, 163, 184, 0.15); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.3); }
     .badge-complete { background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.3); }
     .nav-tab.active {
@@ -127,17 +126,6 @@
       <button onclick="setRetailerFilter('Zooplus')" class="ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-emerald-400 border border-slate-700 hover:border-emerald-500" data-ret="Zooplus">Zooplus.pt</button>
     </div>
 
-    <!-- Third Row: Tier Badges Filter -->
-    <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800">
-      <span class="text-xs text-slate-400 mr-1 font-semibold uppercase tracking-wider">Qualidade:</span>
-      <button onclick="setTierFilter('all')" class="tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-500" data-tier="all">Todos</button>
-      <button onclick="setTierFilter('Tier S')" class="tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-purple-300 border border-slate-700 hover:border-purple-500" data-tier="Tier S">Tier S (Ultra-Premium)</button>
-      <button onclick="setTierFilter('Tier A')" class="tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-emerald-300 border border-slate-700 hover:border-emerald-500" data-tier="Tier A">Tier A (Excelente)</button>
-      <button onclick="setTierFilter('Tier B')" class="tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-blue-300 border border-slate-700 hover:border-blue-500" data-tier="Tier B">Tier B (Médio-Alto)</button>
-      <button onclick="setTierFilter('Tier C')" class="tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-amber-300 border border-slate-700 hover:border-amber-500" data-tier="Tier C">Tier C (Básico)</button>
-      <button onclick="setTierFilter('Tier D')" class="tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-rose-300 border border-slate-700 hover:border-rose-500" data-tier="Tier D">Tier D (Evitar)</button>
-    </div>
-
     <!-- Substrate Material Row (Litter Only) -->
     <div id="substrateFilterRow" class="hidden flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800">
       <span class="text-xs text-slate-400 mr-1 font-semibold uppercase tracking-wider">Substrato:</span>
@@ -235,7 +223,6 @@
 
     let currentCategory = 'wet'; // 'wet' | 'dry' | 'litter'
     let currentRetailerFilter = 'all'; // 'all' | 'Continente' | 'ZU' | 'Zooplus'
-    let currentTierFilter = 'all';
     let currentMaterialFilter = 'all';
     let filters = {
       kitten: false,
@@ -474,7 +461,7 @@
             <div class="text-[11px] text-slate-400 mt-1">${unscentedCount} opções 100% inodoras</div>
           </div>
           <div class="p-4 rounded-2xl bg-slate-900 border border-slate-800 shadow">
-            <div class="text-xs text-slate-400 font-medium">Top Escolha Ótima (Tier S)</div>
+            <div class="text-xs text-slate-400 font-medium">Top Escolha Ótima</div>
             <div class="text-sm font-bold mt-1.5 text-purple-400 truncate" title="${topTitle}">${topTitle}</div>
             <div class="text-[11px] text-slate-400 mt-1">${topSub}</div>
           </div>
@@ -550,19 +537,6 @@
       applyFilters();
     }
 
-    function setTierFilter(tier) {
-      currentTierFilter = tier;
-      document.querySelectorAll('.tier-btn').forEach(btn => {
-        const bTier = btn.getAttribute('data-tier');
-        if (bTier === tier) {
-          btn.className = 'tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-500 shadow';
-        } else {
-          btn.className = 'tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700 hover:border-slate-500';
-        }
-      });
-      applyFilters();
-    }
-
     function toggleFilter(filterKey) {
       filters[filterKey] = !filters[filterKey];
       const btnIdMap = {
@@ -617,14 +591,6 @@
           else if (bRet === 'ZU') colorClass = 'text-amber-400';
           else if (bRet === 'Zooplus') colorClass = 'text-emerald-400';
           btn.className = `ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 ${colorClass} border border-slate-700 hover:border-slate-500`;
-        }
-      });
-      document.querySelectorAll('.tier-btn').forEach(btn => {
-        const bTier = btn.getAttribute('data-tier');
-        if (bTier === 'all') {
-          btn.className = 'tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-500 shadow';
-        } else {
-          btn.className = 'tier-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 border border-slate-700 hover:border-slate-500';
         }
       });
       document.querySelectorAll('.mat-btn').forEach(btn => {
@@ -702,13 +668,6 @@
           if (!match) return false;
         }
 
-        // Tier filter
-        if (currentTierFilter !== 'all') {
-          if (!p.t || !p.t.startsWith(currentTierFilter)) {
-            return false;
-          }
-        }
-
         // Shared food filters
         if (currentCategory !== 'litter') {
           if (filters.kitten && !p.k) return false;
@@ -779,13 +738,12 @@
       renderTableBody(filtered);
     }
 
-    function getTierBadgeClass(tier) {
-      if (!tier || tier === 'Unranked' || tier.includes('Não classificado') || tier.includes('Complementar')) return 'badge-comp';
-      if (tier.startsWith('Tier S')) return 'badge-tier-s';
-      if (tier.startsWith('Tier A')) return 'badge-tier-a';
-      if (tier.startsWith('Tier B')) return 'badge-tier-b';
-      if (tier.startsWith('Tier C')) return 'badge-tier-c';
-      return 'badge-tier-d';
+    function getScoreBadgeClass(score, isRanked) {
+      if (!isRanked || score == null) return 'badge-comp';
+      if (score >= 45) return 'badge-score-top';
+      if (score >= 20) return 'badge-score-good';
+      if (score >= 0) return 'badge-score-mid';
+      return 'badge-score-low';
     }
 
     const BADGE_POS = 'bg-emerald-950/80 text-emerald-300 border border-emerald-800';
@@ -829,11 +787,11 @@
       document.getElementById('modalTitle').innerText = p.n || 'Produto';
       document.getElementById('modalSub').innerText = `${p.b || ''} • ${p.r || ''}`;
 
-      const tierClass = getTierBadgeClass(p.t);
+      const scoreClass = getScoreBadgeClass(p.s, p.ir);
       const scoreVal = p.ir && p.s != null ? p.s : 'N/D';
-      document.getElementById('modalScoreBadge').className = `text-xl font-black px-3 py-1 rounded-xl ${tierClass}`;
+      document.getElementById('modalScoreBadge').className = `text-xl font-black px-3 py-1 rounded-xl ${scoreClass}`;
       document.getElementById('modalScoreBadge').innerText = scoreVal;
-      document.getElementById('modalTierLabel').innerText = p.t || '';
+      document.getElementById('modalTierLabel').innerText = p.ir ? 'Pontuação Biológica (Base 0, sem limite)' : (p.t || 'Não classificado');
 
       const stageTags = [];
       if (p.k) stageTags.push(`<span class="px-2 py-0.5 rounded text-[11px] ${BADGE_INFO} font-semibold">🍼 Júnior / Crescimento</span>`);
@@ -905,14 +863,14 @@
       let rowsHtml = '';
       for (let idx = 0; idx < products.length; idx++) {
         const p = products[idx];
-        const tierClass = getTierBadgeClass(p.t);
+        const tierClass = getScoreBadgeClass(p.s, p.ir);
         const priceKgStr = p.pkg ? `${p.pkg.toFixed(2)} €/kg` : 'N/D';
         const priceStr = p.p ? `${p.p.toFixed(2)} €` : 'N/D';
         const pdpUrl = p.u || '#';
         const retBadge = getRetailerBadge(p.r);
         const scoreDisplay = (p.ir && p.s != null) ? p.s : '—';
         const vrDisplay = (p.ir && p.vr != null) ? p.vr.toFixed(1) : '—';
-        const tierLabel = p.t ? (p.t.includes(' (') ? p.t.split(' (')[0] : p.t) : 'Não classificado';
+        const tierLabel = p.ir ? '' : (p.c === 'Complementar' ? 'Complementar' : 'N/D');
         const unrankedBadge = (!p.ir && p.ur && p.ur.length)
           ? `<span class="px-1.5 py-0.5 rounded text-[10px] bg-slate-800 text-amber-300 border border-amber-800/60 font-medium" title="${p.ur.join(', ')}">Evidência incompleta</span>`
           : '';

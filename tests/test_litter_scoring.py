@@ -251,12 +251,12 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         for p in scented_products:
             full_p, _ = score_litter_product(p)
             self.assertTrue(full_p['has_perfume'], f"Perfume missed for {p['name']}")
-            self.assertLessEqual(full_p['score'], 69, f"Score {full_p['score']} exceeded Tier B cap for {p['name']}")
-            self.assertIn(full_p['tier'], ['Tier B (Médio / Boa Relação)', 'Tier C (Básico / Convencional)', 'Tier D (Evitar / Baixa Qualidade)'])
+            self.assertLess(full_p['score'], 25, f"Score {full_p['score']} too high for scented {p['name']}")
+            self.assertEqual(full_p['tier'], 'Classificado')
 
     def test_respiratory_dust_scoring_and_penalties(self):
         """Verify +8 bonus for low dust and -8 penalty strictly on mineral clays and silica."""
-        # 1. Bentonite without dust guarantee receives -8 penalty
+        # 1. Bentonite without dust guarantee receives -8 penalty + -20 mineral un-dedusted deduction
         p_bentonite_dusty = {
             'pid': 'b_dusty',
             'name': 'Areia Aglomerante Bentonite Branca 10 L',
@@ -265,9 +265,9 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         }
         res_b, _ = score_litter_product(p_bentonite_dusty)
         self.assertIn('Sem Garantia Baixo Pó (-8)', res_b['cons'])
-        self.assertEqual(res_b['score'], 67) # 50 + 10(bentonite) + 15(clumping) - 8(dust)
+        self.assertEqual(res_b['score'], -3) # 0 + 10(bentonite) + 15(clumping) - 8(dust) - 20(mineral clay)
 
-        # 2. Bentonite with dust guarantee receives +8 bonus (16-point delta)
+        # 2. Bentonite with dust guarantee receives +8 bonus
         p_bentonite_clean = {
             'pid': 'b_clean',
             'name': 'Areia Aglomerante Bentonite 10 L 99.9% sem pó',
@@ -276,7 +276,7 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         }
         res_bc, _ = score_litter_product(p_bentonite_clean)
         self.assertIn('Baixo Pó / Dust-Free (+8)', res_bc['pros'])
-        self.assertEqual(res_bc['score'], 83) # 50 + 10 + 15 + 8
+        self.assertEqual(res_bc['score'], 33) # 0 + 10 + 15 + 8
 
         # 3. Tofu/Wood without dust guarantee does NOT receive -8 penalty
         p_tofu = {
@@ -381,14 +381,14 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         full, mini = score_litter_product(p)
         self.assertIsNotNone(full)
         self.assertTrue(full['is_ranked'])
-        # 50 - 12 (sepiolite) - 12 (non-clump) - 15 (perfume) - 8 (dust) = 3 -> clamped to 10
-        self.assertEqual(full['score'], 10)
-        self.assertEqual(mini['s'], 10)
-        self.assertEqual(full['tier'], 'Tier D (Evitar / Baixa Qualidade)')
-        self.assertEqual(mini['t'], 'Tier D (Evitar / Baixa Qualidade)')
+        # 0 - 12 (sepiolite) - 12 (non-clump) - 15 (perfume) - 8 (dust) - 15 (perfume) - 20 (mineral) = -82
+        self.assertLess(full['score'], -50)
+        self.assertEqual(mini['s'], full['score'])
+        self.assertEqual(full['tier'], 'Classificado')
+        self.assertEqual(mini['t'], 'Classificado')
 
     def test_extreme_ultra_premium_tofu_clamps_to_95_tier_s(self):
-        """Ultra-premium tofu formula (tofu, clumping, unscented, dust-free, bio, flushable) clamps to 95 Tier S."""
+        """Ultra-premium tofu formula (tofu, clumping, unscented, dust-free, bio, flushable) scores > 50 uncapped."""
         p = {
             'pid': 'ultra_tofu',
             'name': 'Areia Tofu 100% Vegetal Sem Perfume 6 L',
@@ -400,14 +400,14 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         full, mini = score_litter_product(p)
         self.assertIsNotNone(full)
         self.assertTrue(full['is_ranked'])
-        # 50 + 14 + 15 + 6 + 8 + 4 + 2 + 5 = 104 -> clamped to 95
-        self.assertEqual(full['score'], 95)
-        self.assertEqual(mini['s'], 95)
-        self.assertEqual(full['tier'], 'Tier S (Ultra-Premium)')
-        self.assertEqual(mini['t'], 'Tier S (Ultra-Premium)')
+        # 0 + 14 + 15 + 6 + 8 + 4 + 2 + 5 = 54
+        self.assertEqual(full['score'], 54)
+        self.assertEqual(mini['s'], 54)
+        self.assertEqual(full['tier'], 'Classificado')
+        self.assertEqual(mini['t'], 'Classificado')
 
     def test_perfumed_ceiling_cap_strictly_enforces_tier_b(self):
-        """High-performing perfumed formulas (bentonite + clumping + low dust + carbon) cap at 69 (Tier B)."""
+        """High-performing perfumed formulas receive strong perfume deduction (-15 base - 15 respiratory)."""
         p = {
             'pid': 'scented_premium',
             'name': 'Areia Aglomerante Sabão de Marselha 10 L',
@@ -418,10 +418,10 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         }
         full, mini = score_litter_product(p)
         self.assertTrue(full['has_perfume'])
-        # Raw: 50 + 10 (bentonite) + 15 (clump) - 15 (perfume) + 8 (dust) + 5 (carb) = 73 -> capped at 69
-        self.assertEqual(full['score'], 69)
-        self.assertEqual(mini['s'], 69)
-        self.assertEqual(full['tier'], 'Tier B (Médio / Boa Relação)')
+        # 0 + 10 (bentonite) + 15 (clump) - 15 (perfume) + 8 (dust) + 5 (carb) - 15 (respiratory) = 8
+        self.assertEqual(full['score'], 8)
+        self.assertEqual(mini['s'], 8)
+        self.assertEqual(full['tier'], 'Classificado')
 
     def test_string_and_nan_prices_handled_safely(self):
         """String, NaN, and Inf prices do not crash the scorer and cannot be ranked."""
@@ -488,8 +488,8 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         full_p, min_p = score_litter_product(p)
         self.assertIsNotNone(full_p)
         self.assertTrue(full_p['is_ranked'])
-        self.assertGreaterEqual(full_p['score'], 85)
-        self.assertEqual(full_p['tier'], 'Tier S (Ultra-Premium)')
+        self.assertGreaterEqual(full_p['score'], 35)
+        self.assertEqual(full_p['tier'], 'Classificado')
         self.assertTrue(full_p['is_clumping'])
         self.assertTrue(full_p['is_biodegradable'])
 
@@ -520,7 +520,7 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         full_p, min_p = score_litter_product(p)
         self.assertTrue(full_p['has_active_carbon'])
         self.assertTrue(full_p['is_low_dust'])
-        self.assertGreaterEqual(full_p['score'], 85)
+        self.assertGreaterEqual(full_p['score'], 35)
 
     def test_sepiolite_absorbent_non_clumping_supermarket_reality_check(self):
         """Verify supermarket non-clumping mineral sands are classified as Sepiolite Tier D (<= 25)."""
@@ -535,8 +535,8 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
             full, _ = score_litter_product(p)
             self.assertEqual(full['material'], LitterMaterial.SEPIOLITE, f"Failed material for {name}")
             self.assertFalse(full['is_clumping'], f"Incorrect clumping for {name}")
-            self.assertLessEqual(full['score'], 25, f"Score {full['score']} exceeded 25 for {name}")
-            self.assertEqual(full['tier'], 'Tier D (Evitar / Baixa Qualidade)')
+            self.assertLess(full['score'], -25, f"Score {full['score']} too high for {name}")
+            self.assertEqual(full['tier'], 'Classificado')
 
     def test_activated_vegetable_charcoal_in_bentonite(self):
         """Bentonite with vegetable charcoal must remain Bentonite and achieve Tier S."""
@@ -550,8 +550,8 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         self.assertTrue(full['has_active_carbon'])
         self.assertFalse(full['has_perfume'])
         self.assertTrue(full['is_unscented'])
-        self.assertEqual(full['score'], 94)
-        self.assertEqual(full['tier'], 'Tier S (Ultra-Premium)')
+        self.assertEqual(full['score'], 44)
+        self.assertEqual(full['tier'], 'Classificado')
 
     def test_frescura_marketing_phrase_on_unscented_plant_litter(self):
         """Hygiene marketing copy ('sensação de frescura') must not flag perfume on unscented litters."""
@@ -563,8 +563,8 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         full, _ = score_litter_product(p)
         self.assertFalse(full['has_perfume'])
         self.assertTrue(full['is_unscented'])
-        self.assertEqual(full['score'], 95)
-        self.assertEqual(full['tier'], 'Tier S (Ultra-Premium)')
+        self.assertEqual(full['score'], 47)
+        self.assertEqual(full['tier'], 'Classificado')
 
     def test_coordinate_negations_sem_quimicos_nem_perfume(self):
         """Coordinate negative claims ('sem químicos nem perfume') must trigger unscented bonus."""
@@ -575,8 +575,8 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         }
         full, _ = score_litter_product(p)
         self.assertTrue(full['is_unscented'])
-        self.assertEqual(full['score'], 95)
-        self.assertEqual(full['tier'], 'Tier S (Ultra-Premium)')
+        self.assertEqual(full['score'], 47)
+        self.assertEqual(full['tier'], 'Classificado')
 
     def test_kitten_warning_does_not_trigger_kitten_penalty(self):
         """Veterinary warning against kittens ('Não utilizar em gatinhos') must NOT dock 15 points."""
@@ -587,8 +587,8 @@ class TestLitterScoringAndEvidence(unittest.TestCase):
         }
         full, _ = score_litter_product(p)
         self.assertNotIn('Perigo de Compactação Digestiva em Gatinhos (-15)', full['cons'])
-        self.assertGreaterEqual(full['score'], 85)
-        self.assertEqual(full['tier'], 'Tier S (Ultra-Premium)')
+        self.assertGreaterEqual(full['score'], 35)
+        self.assertEqual(full['tier'], 'Classificado')
 
     def test_pink_colored_indicator_silica_crystals(self):
         """Moisture-indicating pink crystals in silica must not trigger synthetic rose fragrance."""

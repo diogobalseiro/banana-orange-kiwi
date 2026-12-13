@@ -23,8 +23,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -34,7 +34,7 @@
       "Carvão Ativado Neutralizador (+5)"
     ],
     "cons": [],
-    "value_ratio": 80.0
+    "value_ratio": 34.5
   },
   {
     "pid": "7121448",
@@ -60,8 +60,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -71,7 +71,7 @@
       "Carvão Ativado Neutralizador (+5)"
     ],
     "cons": [],
-    "value_ratio": 77.9
+    "value_ratio": 33.6
   },
   {
     "pid": "8918751",
@@ -97,8 +97,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -108,7 +108,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 75.2
+    "value_ratio": 32.5
   },
   {
     "pid": "8716794",
@@ -134,8 +134,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -145,7 +145,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 68.8
+    "value_ratio": 29.7
   },
   {
     "pid": "8289755",
@@ -171,8 +171,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -182,7 +182,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 66.2
+    "value_ratio": 28.6
   },
   {
     "pid": "8918764",
@@ -208,8 +208,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -219,7 +219,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 66.2
+    "value_ratio": 28.6
   },
   {
     "pid": "8701932",
@@ -245,8 +245,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -256,7 +256,7 @@
       "Carvão Ativado Neutralizador (+5)"
     ],
     "cons": [],
-    "value_ratio": 62.9
+    "value_ratio": 27.1
   },
   {
     "pid": "7121447",
@@ -282,8 +282,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 88,
-    "tier": "Tier S (Ultra-Premium)",
+    "score": 38,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -293,7 +293,7 @@
       "Carvão Ativado Neutralizador (+5)"
     ],
     "cons": [],
-    "value_ratio": 58.7
+    "value_ratio": 25.3
   },
   {
     "pid": "8290230",
@@ -319,8 +319,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 83,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
+    "score": 33,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -329,7 +329,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 70.9
+    "value_ratio": 28.2
   },
   {
     "pid": "8548297",
@@ -355,8 +355,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 83,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
+    "score": 33,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -365,7 +365,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 66.4
+    "value_ratio": 26.4
   },
   {
     "pid": "7614302",
@@ -391,8 +391,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 83,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
+    "score": 33,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -401,7 +401,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 62.4
+    "value_ratio": 24.8
   },
   {
     "pid": "8601387",
@@ -427,8 +427,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 83,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
+    "score": 33,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -437,7 +437,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 61.5
+    "value_ratio": 24.4
   },
   {
     "pid": "8548645",
@@ -463,8 +463,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 83,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
+    "score": 33,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -473,83 +473,7 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [],
-    "value_ratio": 49.7
-  },
-  {
-    "pid": "7757499",
-    "name": "Areia Aglomerante Active Charcoal Plus Weego 15 l",
-    "brand": "Weego",
-    "price": 19.99,
-    "unit_price_kg": null,
-    "pack_size": "emb. 15 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-active-charcoal-plus-weego-15-l-7757499",
-    "retailer": "ZU",
-    "description": "Weego¿ Active Charcoal Plus + Cat Litter é uma areia aglomerante de alta qualidade, feita a partir de bentonite natural, sem nenhum outro mineral adicionado.",
-    "unit_price_l": 1.33,
-    "volume_l": 15.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": true,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 72,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)",
-      "Carvão Ativado Neutralizador (+5)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 54.1
-  },
-  {
-    "pid": "7757498",
-    "name": "Areia Aglomerante Active Charcoal Plus Weego 5 l",
-    "brand": "Weego",
-    "price": 9.99,
-    "unit_price_kg": null,
-    "pack_size": "emb. 5 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-active-charcoal-plus-weego-5-l-7757498",
-    "retailer": "ZU",
-    "description": "Weego¿ Active Charcoal Plus + Cat Litter é uma areia aglomerante de alta qualidade, feita a partir de bentonite natural, sem nenhum outro mineral adicionado.",
-    "unit_price_l": 2.0,
-    "volume_l": 5.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": true,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 72,
-    "tier": "Tier A (Excelente / Alto Desempenho)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)",
-      "Carvão Ativado Neutralizador (+5)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 36.0
+    "value_ratio": 19.8
   },
   {
     "pid": "8701935",
@@ -575,8 +499,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -585,9 +509,10 @@
       "Baixo Pó / Dust-Free (+8)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 61.8
+    "value_ratio": 2.7
   },
   {
     "pid": "7121446",
@@ -613,8 +538,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -623,9 +548,10 @@
       "Baixo Pó / Dust-Free (+8)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 61.8
+    "value_ratio": 2.7
   },
   {
     "pid": "8167541",
@@ -651,8 +577,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -661,9 +587,10 @@
       "Baixo Pó / Dust-Free (+8)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 61.8
+    "value_ratio": 2.7
   },
   {
     "pid": "8716793",
@@ -689,8 +616,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -699,9 +626,10 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Perfumado) (-15)"
+      "Perfume / Fragrância Artificial (Perfumado) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 61.3
+    "value_ratio": 2.7
   },
   {
     "pid": "8716795",
@@ -727,8 +655,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -737,9 +665,10 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)"
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 61.3
+    "value_ratio": 2.7
   },
   {
     "pid": "8716792",
@@ -765,8 +694,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -775,9 +704,10 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)"
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 58.1
+    "value_ratio": 2.6
   },
   {
     "pid": "8701933",
@@ -803,8 +733,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -813,9 +743,10 @@
       "Baixo Pó / Dust-Free (+8)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 48.6
+    "value_ratio": 2.1
   },
   {
     "pid": "7121438",
@@ -841,8 +772,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -851,9 +782,10 @@
       "Baixo Pó / Dust-Free (+8)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 48.6
+    "value_ratio": 2.1
   },
   {
     "pid": "8167540",
@@ -879,8 +811,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -889,9 +821,10 @@
       "Baixo Pó / Dust-Free (+8)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 48.6
+    "value_ratio": 2.1
   },
   {
     "pid": "8716624",
@@ -917,8 +850,8 @@
     "is_biodegradable": true,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 68,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -927,305 +860,88 @@
       "Biodegradável / Ecológico (+4)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 40.7
+    "value_ratio": 1.8
   },
   {
-    "pid": "6835625",
-    "name": "Areia Bentonite Aglomerante Natural Catfield",
-    "brand": "Catfield",
-    "price": 9.99,
-    "unit_price_kg": null,
-    "pack_size": "10 l",
-    "pdp_url": "https://www.zu.pt/products/areia-bentonite-aglomerante-natural-catfield-6835625",
-    "retailer": "ZU",
-    "description": "A areia Platinum tem maior conforto e higiene para si e para o seu gato. Por ser fabricada a partir da melhor bentonite cinzenta 100% natural, tem melhor absorção e neutralização de odores desagradáveis. É amiga do ambiente, não é tóxica, não se agarra ao pelo do gato e levanta menos poeira! A sua bentonite premium agora com um grão mais pequeno, adaptado às preferências do dono e do seu predador felino!",
-    "volume_l": 10.0,
-    "weight_kg": null,
-    "unit_price_l": 1.0,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 67.0
-  },
-  {
-    "pid": "5692545",
-    "name": "Areia Aglomerante Natural Always Cat Litter",
-    "brand": "Always",
-    "price": 16.99,
-    "unit_price_kg": 1.06,
-    "pack_size": "emb. 16 kg",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-always-cat-litter-5692545",
-    "retailer": "ZU",
-    "description": "Always Areia Cat Litter é fácil de limpar e absorve totalmente os maus odores.",
-    "volume_l": null,
-    "weight_kg": 16.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 63.2
-  },
-  {
-    "pid": "7744069",
-    "name": "Areia Aglomerante 3x Action Always",
-    "brand": "Always",
-    "price": 19.28,
-    "unit_price_kg": 1.21,
-    "pack_size": "emb. 16 kg",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-3x-action-always-7744069",
-    "retailer": "ZU",
-    "description": "A areia da Always tem um poder de absorção muito elevado, que se traduz em torrões extremamente sólidos e compactos. Ultra aglomerante.",
-    "volume_l": null,
-    "weight_kg": 16.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 55.4
-  },
-  {
-    "pid": "8167543",
-    "name": "Areia Aglomerante com Controlo PH Weego 15 l",
+    "pid": "7757499",
+    "name": "Areia Aglomerante Active Charcoal Plus Weego 15 l",
     "brand": "Weego",
     "price": 19.99,
     "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-com-controlo-ph-weego-15-l-8167543",
+    "pack_size": "emb. 15 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-active-charcoal-plus-weego-15-l-7757499",
     "retailer": "ZU",
-    "description": "Areia aglomerante que muda de cor de acordo com o PH. Esta areia não se cola às patas, pelo que não deve encontrar vestígios no chão. É ideal para gatos sensíveis ao cheiro.",
+    "description": "Weego¿ Active Charcoal Plus + Cat Litter é uma areia aglomerante de alta qualidade, feita a partir de bentonite natural, sem nenhum outro mineral adicionado.",
+    "unit_price_l": 1.33,
     "volume_l": 15.0,
     "weight_kg": null,
-    "unit_price_l": 1.33,
     "material": "Bentonite",
     "is_clumping": true,
     "has_perfume": false,
     "is_unscented": false,
     "scent_name": null,
     "is_low_dust": false,
-    "has_active_carbon": false,
+    "has_active_carbon": true,
     "has_baking_soda": false,
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 2,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
       "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
+      "Aglomerante / Isolamento de Urina (+15)",
+      "Carvão Ativado Neutralizador (+5)"
     ],
     "cons": [
-      "Sem Garantia Baixo Pó (-8)"
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
     ],
-    "value_ratio": 50.4
+    "value_ratio": 1.5
   },
   {
-    "pid": "8716623",
-    "name": "Absorvente Aglomerante Bamboo",
-    "brand": "Catfield",
-    "price": 17.79,
-    "unit_price_kg": null,
-    "pack_size": "emb. 12 l",
-    "pdp_url": "https://www.zu.pt/products/absorvente-aglomerante-bamboo-8716623",
-    "retailer": "ZU",
-    "description": "Catfield® Plant Purr Litter Bamboo é uma areia natural para gatos, eficaz e amiga do ambiente. É altamente absorvente, forma aglomerados firmes que neutralizam os odores e facilitam a limpeza diária.",
-    "unit_price_l": 1.48,
-    "volume_l": 12.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 45.3
-  },
-  {
-    "pid": "8167542",
-    "name": "Areia Aglomerante com Controlo PH Weego 5 l",
+    "pid": "7757498",
+    "name": "Areia Aglomerante Active Charcoal Plus Weego 5 l",
     "brand": "Weego",
     "price": 9.99,
     "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-com-controlo-ph-weego-5-l-8167542",
+    "pack_size": "emb. 5 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-active-charcoal-plus-weego-5-l-7757498",
     "retailer": "ZU",
-    "description": "Areia aglomerante que muda de cor de acordo com o PH. Esta areia não se cola às patas, pelo que não deve encontrar vestígios no chão. É ideal para gatos sensíveis ao cheiro.",
+    "description": "Weego¿ Active Charcoal Plus + Cat Litter é uma areia aglomerante de alta qualidade, feita a partir de bentonite natural, sem nenhum outro mineral adicionado.",
+    "unit_price_l": 2.0,
     "volume_l": 5.0,
     "weight_kg": null,
-    "unit_price_l": 2.0,
     "material": "Bentonite",
     "is_clumping": true,
     "has_perfume": false,
     "is_unscented": false,
     "scent_name": null,
     "is_low_dust": false,
-    "has_active_carbon": false,
+    "has_active_carbon": true,
     "has_baking_soda": false,
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": 2,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
       "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
+      "Aglomerante / Isolamento de Urina (+15)",
+      "Carvão Ativado Neutralizador (+5)"
     ],
     "cons": [
-      "Sem Garantia Baixo Pó (-8)"
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
     ],
-    "value_ratio": 33.5
-  },
-  {
-    "pid": "7925022",
-    "name": "Areia Aglomerante Natural Odourlock 12 kg",
-    "brand": "Odourlock",
-    "price": 27.79,
-    "unit_price_kg": 2.32,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-odourlock-12-kg-7925022",
-    "retailer": "ZU",
-    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
-    "volume_l": null,
-    "weight_kg": 12.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 28.9
-  },
-  {
-    "pid": "7925021",
-    "name": "Areia Aglomerante Natural Odourlock 6 kg",
-    "brand": "Odourlock",
-    "price": 16.49,
-    "unit_price_kg": 2.75,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-odourlock-6-kg-7925021",
-    "retailer": "ZU",
-    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
-    "volume_l": null,
-    "weight_kg": 6.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": false,
-    "is_unscented": false,
-    "scent_name": null,
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 67,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 24.4
+    "value_ratio": 1.0
   },
   {
     "pid": "8205013",
@@ -1251,8 +967,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 64,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": -1,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -1260,9 +976,10 @@
       "Aglomerante / Isolamento de Urina (+15)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Chá Verde) (-15)"
+      "Perfume / Fragrância Artificial (Chá Verde) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 48.1
+    "value_ratio": -0.8
   },
   {
     "pid": "8205012",
@@ -1288,8 +1005,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 64,
-    "tier": "Tier B (Médio / Boa Relação)",
+    "score": -1,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -1297,475 +1014,19 @@
       "Aglomerante / Isolamento de Urina (+15)"
     ],
     "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)"
-    ],
-    "value_ratio": 48.1
-  },
-  {
-    "pid": "8971658",
-    "name": "Areia Bentonite Aglomerante Natural Catfield",
-    "brand": "Catfield",
-    "price": 8.99,
-    "unit_price_kg": null,
-    "pack_size": "10 l",
-    "pdp_url": "https://www.zu.pt/products/areia-bentonite-aglomerante-natural-catfield-8971658",
-    "retailer": "ZU",
-    "description": "Areia aglomerante extra fina para gato com carvão ativado e um leve aroma a talco.",
-    "volume_l": 10.0,
-    "weight_kg": null,
-    "unit_price_l": 0.9,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": true,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 57,
-    "tier": "Tier B (Médio / Boa Relação)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)",
-      "Carvão Ativado Neutralizador (+5)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 63.3
-  },
-  {
-    "pid": "5745302",
-    "name": "Areia Aglomerante Bentonite Natural Lavanda Catfield",
-    "brand": "Catfield",
-    "price": 8.99,
-    "unit_price_kg": null,
-    "pack_size": "10 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-bentonite-natural-lavanda-catfield-5745302",
-    "retailer": "ZU",
-    "description": "Areia premium para gatos com bentonite 100% natural. Dura até 40 dias. Capacidade de absorção 400%.",
-    "volume_l": 10.0,
-    "weight_kg": null,
-    "unit_price_l": 0.9,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Lavanda / Alfazema",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
       "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 57.8
+    "value_ratio": -0.8
   },
   {
-    "pid": "5745294",
-    "name": "Areia Aglomerante Bentonite Natural Catfield",
-    "brand": "Catfield",
-    "price": 8.99,
-    "unit_price_kg": null,
-    "pack_size": "10 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-bentonite-natural-catfield-5745294",
-    "retailer": "ZU",
-    "description": "Elevado desempenho: milhões de microporos em cada grão de argila de bentonite asseguram a rápida captura e retenção de líquidos e odores, mantendo a areia sempre fresca e seca. Este processo garante a neutralização de odores desagradáveis. O aroma suave a pó de talco não é agressivo para o seu amigo de quatro patas.",
-    "volume_l": 10.0,
-    "weight_kg": null,
-    "unit_price_l": 0.9,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 57.8
-  },
-  {
-    "pid": "7336759",
-    "name": "Areia Aglomerante Lavanda Weego 15 l",
-    "brand": "Weego",
+    "pid": "7925021",
+    "name": "Areia Aglomerante Natural Odourlock 6 kg",
+    "brand": "Odourlock",
     "price": 16.49,
-    "unit_price_kg": null,
-    "pack_size": "emb. 15 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-weego-15-l-7336759",
-    "retailer": "ZU",
-    "description": "Areia aglomerante de alta qualidade com aroma a lavanda.",
-    "unit_price_l": 1.1,
-    "volume_l": 15.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Lavanda / Alfazema",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 47.3
-  },
-  {
-    "pid": "7530083",
-    "name": "Areia Litter Platinum Pro Catfield",
-    "brand": "Catfield",
-    "price": 18.49,
-    "unit_price_kg": null,
-    "pack_size": "emb. 15 l",
-    "pdp_url": "https://www.zu.pt/products/areia-litter-platinum-pro-catfield-7530083",
-    "retailer": "ZU",
-    "description": "Catfield Platinum Pro é uma areia 100% natural, de alto desempenho e super absorvente. Fabricada a partir da melhor bentonite cinzenta e amiga do ambiente, esta areia tem uma capacidade de absorção de 400%. Com suave fragrância a talco.",
-    "unit_price_l": 1.23,
-    "volume_l": 15.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 42.3
-  },
-  {
-    "pid": "7530084",
-    "name": "Areia Litter Quartz Pro Catfield",
-    "brand": "Catfield",
-    "price": 18.49,
-    "unit_price_kg": null,
-    "pack_size": "emb. 15 l",
-    "pdp_url": "https://www.zu.pt/products/areia-litter-quartz-pro-catfield-7530084",
-    "retailer": "ZU",
-    "description": "Catfield Quartz Pro é uma areia 100% natural, de alto desempenho e super absorvente. Fabricada a partir da melhor bentonite branca extrafina e amiga do ambiente, esta areia tem uma capacidade de absorção de 400%. Com suave fragrância a talco.",
-    "unit_price_l": 1.23,
-    "volume_l": 15.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 42.3
-  },
-  {
-    "pid": "7636428",
-    "name": "Areia Aglomerante Sabão Marselha Sandy",
-    "brand": "Sandy",
-    "price": 12.99,
-    "unit_price_kg": null,
-    "pack_size": "10 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-sabao-marselha-sandy-7636428",
-    "retailer": "ZU",
-    "description": "Areia altamente aglomerante Sandy com aroma a sabão de marselha",
-    "volume_l": 10.0,
-    "weight_kg": null,
-    "unit_price_l": 1.3,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Sabão de Marselha",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Sabão de Marselha) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 40.0
-  },
-  {
-    "pid": "7636427",
-    "name": "Areia Aglomerante Talco Baby Powder Sandy",
-    "brand": "Sandy",
-    "price": 12.99,
-    "unit_price_kg": null,
-    "pack_size": "10 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-talco-baby-powder-sandy-7636427",
-    "retailer": "ZU",
-    "description": "Areia altamente aglomerante Sandy com aroma a talco",
-    "volume_l": 10.0,
-    "weight_kg": null,
-    "unit_price_l": 1.3,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 40.0
-  },
-  {
-    "pid": "7336760",
-    "name": "Areia Aglomerante Lavanda Weego 5 l",
-    "brand": "Weego",
-    "price": 6.99,
-    "unit_price_kg": null,
-    "pack_size": "emb. 5 l",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-weego-5-l-7336760",
-    "retailer": "ZU",
-    "description": "Areia aglomerante de alta qualidade com aroma a lavanda.",
-    "unit_price_l": 1.4,
-    "volume_l": 5.0,
-    "weight_kg": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Lavanda / Alfazema",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 37.1
-  },
-  {
-    "pid": "7925028",
-    "name": "Areia Aglomerante Lavanda Odourlock 12 kg",
-    "brand": "Odourlock",
-    "price": 19.92,
-    "unit_price_kg": 1.66,
+    "unit_price_kg": 2.75,
     "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-odourlock-12-kg-7925028",
-    "retailer": "ZU",
-    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
-    "volume_l": null,
-    "weight_kg": 12.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Lavanda / Alfazema",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 31.3
-  },
-  {
-    "pid": "7925024",
-    "name": "Areia Aglomerante Talco Odourlock 12 kg",
-    "brand": "Odourlock",
-    "price": 19.92,
-    "unit_price_kg": 1.66,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-talco-odourlock-12-kg-7925024",
-    "retailer": "ZU",
-    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
-    "volume_l": null,
-    "weight_kg": 12.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 31.3
-  },
-  {
-    "pid": "5591808",
-    "name": "Areia Aglomerante Natural Always",
-    "brand": "Always",
-    "price": 10.71,
-    "unit_price_kg": 1.79,
-    "pack_size": "emb. 6 kg",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-always-5591808",
-    "retailer": "ZU",
-    "description": "Com um ligeiro aroma a talco e é 100% natural.",
-    "volume_l": null,
-    "weight_kg": 6.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 29.1
-  },
-  {
-    "pid": "7925027",
-    "name": "Areia Aglomerante Lavanda Odourlock 6 kg",
-    "brand": "Odourlock",
-    "price": 14.9,
-    "unit_price_kg": 2.48,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-odourlock-6-kg-7925027",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-odourlock-6-kg-7925021",
     "retailer": "ZU",
     "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
     "volume_l": null,
@@ -1773,103 +1034,294 @@
     "unit_price_l": null,
     "material": "Bentonite",
     "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Lavanda / Alfazema",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 21.0
-  },
-  {
-    "pid": "7925023",
-    "name": "Areia Aglomerante Talco Odourlock 6 kg",
-    "brand": "Odourlock",
-    "price": 14.9,
-    "unit_price_kg": 2.48,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-talco-odourlock-6-kg-7925023",
-    "retailer": "ZU",
-    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
-    "volume_l": null,
-    "weight_kg": 6.0,
-    "unit_price_l": null,
-    "material": "Bentonite",
-    "is_clumping": true,
-    "has_perfume": true,
-    "is_unscented": false,
-    "scent_name": "Talco / Baby Powder",
-    "is_low_dust": false,
-    "has_active_carbon": false,
-    "has_baking_soda": false,
-    "is_biodegradable": false,
-    "is_flushable": false,
-    "is_kitten_targeted": false,
-    "score": 52,
-    "tier": "Tier C (Básico / Convencional)",
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "pros": [
-      "Argila Bentonite Natural (+10)",
-      "Aglomerante / Isolamento de Urina (+15)"
-    ],
-    "cons": [
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
-      "Sem Garantia Baixo Pó (-8)"
-    ],
-    "value_ratio": 21.0
-  },
-  {
-    "pid": "7990581",
-    "name": "Areia Sílica Gel Weego",
-    "brand": "Weego",
-    "price": 5.99,
-    "unit_price_kg": null,
-    "pack_size": "5 l",
-    "pdp_url": "https://www.zu.pt/products/areia-silica-gel-weego-7990581",
-    "retailer": "ZU",
-    "description": "Areia de gato de alta qualidade feita a partir de sílica-gel, que não cria pó (ideal para gatos alérgicos)",
-    "volume_l": 5.0,
-    "weight_kg": null,
-    "unit_price_l": 1.2,
-    "material": "Sílica",
-    "is_clumping": false,
     "has_perfume": false,
     "is_unscented": false,
     "scent_name": null,
-    "is_low_dust": true,
+    "is_low_dust": false,
     "has_active_carbon": false,
     "has_baking_soda": false,
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 40,
-    "tier": "Tier C (Básico / Convencional)",
+    "score": -3,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
-      "Baixo Pó / Dust-Free (+8)"
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
     ],
     "cons": [
-      "Cristais de Sílica Sintética (-6)",
-      "Não Aglomerante / Acumulação de Urina (-12)"
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
     ],
-    "value_ratio": 33.3
+    "value_ratio": -1.1
+  },
+  {
+    "pid": "7925022",
+    "name": "Areia Aglomerante Natural Odourlock 12 kg",
+    "brand": "Odourlock",
+    "price": 27.79,
+    "unit_price_kg": 2.32,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-odourlock-12-kg-7925022",
+    "retailer": "ZU",
+    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
+    "volume_l": null,
+    "weight_kg": 12.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -1.3
+  },
+  {
+    "pid": "8167542",
+    "name": "Areia Aglomerante com Controlo PH Weego 5 l",
+    "brand": "Weego",
+    "price": 9.99,
+    "unit_price_kg": null,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-com-controlo-ph-weego-5-l-8167542",
+    "retailer": "ZU",
+    "description": "Areia aglomerante que muda de cor de acordo com o PH. Esta areia não se cola às patas, pelo que não deve encontrar vestígios no chão. É ideal para gatos sensíveis ao cheiro.",
+    "volume_l": 5.0,
+    "weight_kg": null,
+    "unit_price_l": 2.0,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -1.5
+  },
+  {
+    "pid": "8716623",
+    "name": "Absorvente Aglomerante Bamboo",
+    "brand": "Catfield",
+    "price": 17.79,
+    "unit_price_kg": null,
+    "pack_size": "emb. 12 l",
+    "pdp_url": "https://www.zu.pt/products/absorvente-aglomerante-bamboo-8716623",
+    "retailer": "ZU",
+    "description": "Catfield® Plant Purr Litter Bamboo é uma areia natural para gatos, eficaz e amiga do ambiente. É altamente absorvente, forma aglomerados firmes que neutralizam os odores e facilitam a limpeza diária.",
+    "unit_price_l": 1.48,
+    "volume_l": 12.0,
+    "weight_kg": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -2.0
+  },
+  {
+    "pid": "8167543",
+    "name": "Areia Aglomerante com Controlo PH Weego 15 l",
+    "brand": "Weego",
+    "price": 19.99,
+    "unit_price_kg": null,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-com-controlo-ph-weego-15-l-8167543",
+    "retailer": "ZU",
+    "description": "Areia aglomerante que muda de cor de acordo com o PH. Esta areia não se cola às patas, pelo que não deve encontrar vestígios no chão. É ideal para gatos sensíveis ao cheiro.",
+    "volume_l": 15.0,
+    "weight_kg": null,
+    "unit_price_l": 1.33,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -2.3
+  },
+  {
+    "pid": "7744069",
+    "name": "Areia Aglomerante 3x Action Always",
+    "brand": "Always",
+    "price": 19.28,
+    "unit_price_kg": 1.21,
+    "pack_size": "emb. 16 kg",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-3x-action-always-7744069",
+    "retailer": "ZU",
+    "description": "A areia da Always tem um poder de absorção muito elevado, que se traduz em torrões extremamente sólidos e compactos. Ultra aglomerante.",
+    "volume_l": null,
+    "weight_kg": 16.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -2.5
+  },
+  {
+    "pid": "5692545",
+    "name": "Areia Aglomerante Natural Always Cat Litter",
+    "brand": "Always",
+    "price": 16.99,
+    "unit_price_kg": 1.06,
+    "pack_size": "emb. 16 kg",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-always-cat-litter-5692545",
+    "retailer": "ZU",
+    "description": "Always Areia Cat Litter é fácil de limpar e absorve totalmente os maus odores.",
+    "volume_l": null,
+    "weight_kg": 16.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -2.8
+  },
+  {
+    "pid": "6835625",
+    "name": "Areia Bentonite Aglomerante Natural Catfield",
+    "brand": "Catfield",
+    "price": 9.99,
+    "unit_price_kg": null,
+    "pack_size": "10 l",
+    "pdp_url": "https://www.zu.pt/products/areia-bentonite-aglomerante-natural-catfield-6835625",
+    "retailer": "ZU",
+    "description": "A areia Platinum tem maior conforto e higiene para si e para o seu gato. Por ser fabricada a partir da melhor bentonite cinzenta 100% natural, tem melhor absorção e neutralização de odores desagradáveis. É amiga do ambiente, não é tóxica, não se agarra ao pelo do gato e levanta menos poeira! A sua bentonite premium agora com um grão mais pequeno, adaptado às preferências do dono e do seu predador felino!",
+    "volume_l": 10.0,
+    "weight_kg": null,
+    "unit_price_l": 1.0,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -3,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Sem Garantia Baixo Pó (-8)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -3.0
   },
   {
     "pid": "6085615",
@@ -1895,8 +1347,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 40,
-    "tier": "Tier C (Básico / Convencional)",
+    "score": -10,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -1906,7 +1358,85 @@
       "Cristais de Sílica Sintética (-6)",
       "Não Aglomerante / Acumulação de Urina (-12)"
     ],
-    "value_ratio": 25.0
+    "value_ratio": -6.2
+  },
+  {
+    "pid": "7990581",
+    "name": "Areia Sílica Gel Weego",
+    "brand": "Weego",
+    "price": 5.99,
+    "unit_price_kg": null,
+    "pack_size": "5 l",
+    "pdp_url": "https://www.zu.pt/products/areia-silica-gel-weego-7990581",
+    "retailer": "ZU",
+    "description": "Areia de gato de alta qualidade feita a partir de sílica-gel, que não cria pó (ideal para gatos alérgicos)",
+    "volume_l": 5.0,
+    "weight_kg": null,
+    "unit_price_l": 1.2,
+    "material": "Sílica",
+    "is_clumping": false,
+    "has_perfume": false,
+    "is_unscented": false,
+    "scent_name": null,
+    "is_low_dust": true,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -10,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Baixo Pó / Dust-Free (+8)"
+    ],
+    "cons": [
+      "Cristais de Sílica Sintética (-6)",
+      "Não Aglomerante / Acumulação de Urina (-12)"
+    ],
+    "value_ratio": -8.3
+  },
+  {
+    "pid": "8971658",
+    "name": "Areia Bentonite Aglomerante Natural Catfield",
+    "brand": "Catfield",
+    "price": 8.99,
+    "unit_price_kg": null,
+    "pack_size": "10 l",
+    "pdp_url": "https://www.zu.pt/products/areia-bentonite-aglomerante-natural-catfield-8971658",
+    "retailer": "ZU",
+    "description": "Areia aglomerante extra fina para gato com carvão ativado e um leve aroma a talco.",
+    "volume_l": 10.0,
+    "weight_kg": null,
+    "unit_price_l": 0.9,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": true,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -28,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)",
+      "Carvão Ativado Neutralizador (+5)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -31.1
   },
   {
     "pid": "7530082",
@@ -1932,8 +1462,8 @@
     "is_biodegradable": false,
     "is_flushable": false,
     "is_kitten_targeted": false,
-    "score": 33,
-    "tier": "Tier D (Evitar / Baixa Qualidade)",
+    "score": -32,
+    "tier": "Classificado",
     "is_ranked": true,
     "unranked_reasons": [],
     "pros": [
@@ -1942,8 +1472,529 @@
     ],
     "cons": [
       "Não Aglomerante / Acumulação de Urina (-12)",
-      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)"
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Risco respiratório / aversão por perfume (-15)"
     ],
-    "value_ratio": 30.8
+    "value_ratio": -29.9
+  },
+  {
+    "pid": "7925027",
+    "name": "Areia Aglomerante Lavanda Odourlock 6 kg",
+    "brand": "Odourlock",
+    "price": 14.9,
+    "unit_price_kg": 2.48,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-odourlock-6-kg-7925027",
+    "retailer": "ZU",
+    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
+    "volume_l": null,
+    "weight_kg": 6.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Lavanda / Alfazema",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -13.3
+  },
+  {
+    "pid": "7925023",
+    "name": "Areia Aglomerante Talco Odourlock 6 kg",
+    "brand": "Odourlock",
+    "price": 14.9,
+    "unit_price_kg": 2.48,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-talco-odourlock-6-kg-7925023",
+    "retailer": "ZU",
+    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
+    "volume_l": null,
+    "weight_kg": 6.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -13.3
+  },
+  {
+    "pid": "5591808",
+    "name": "Areia Aglomerante Natural Always",
+    "brand": "Always",
+    "price": 10.71,
+    "unit_price_kg": 1.79,
+    "pack_size": "emb. 6 kg",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-natural-always-5591808",
+    "retailer": "ZU",
+    "description": "Com um ligeiro aroma a talco e é 100% natural.",
+    "volume_l": null,
+    "weight_kg": 6.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -18.4
+  },
+  {
+    "pid": "7925028",
+    "name": "Areia Aglomerante Lavanda Odourlock 12 kg",
+    "brand": "Odourlock",
+    "price": 19.92,
+    "unit_price_kg": 1.66,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-odourlock-12-kg-7925028",
+    "retailer": "ZU",
+    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
+    "volume_l": null,
+    "weight_kg": 12.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Lavanda / Alfazema",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -19.9
+  },
+  {
+    "pid": "7925024",
+    "name": "Areia Aglomerante Talco Odourlock 12 kg",
+    "brand": "Odourlock",
+    "price": 19.92,
+    "unit_price_kg": 1.66,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-talco-odourlock-12-kg-7925024",
+    "retailer": "ZU",
+    "description": "Os litters OdourLock são elaborados a partir de argila natural e 100% pura, reconhecida mundialmente pela sua alta qualidade. A gama OdourLock é, ainda, aprovada por veterinários.",
+    "volume_l": null,
+    "weight_kg": 12.0,
+    "unit_price_l": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -19.9
+  },
+  {
+    "pid": "7336760",
+    "name": "Areia Aglomerante Lavanda Weego 5 l",
+    "brand": "Weego",
+    "price": 6.99,
+    "unit_price_kg": null,
+    "pack_size": "emb. 5 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-weego-5-l-7336760",
+    "retailer": "ZU",
+    "description": "Areia aglomerante de alta qualidade com aroma a lavanda.",
+    "unit_price_l": 1.4,
+    "volume_l": 5.0,
+    "weight_kg": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Lavanda / Alfazema",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -23.6
+  },
+  {
+    "pid": "7636428",
+    "name": "Areia Aglomerante Sabão Marselha Sandy",
+    "brand": "Sandy",
+    "price": 12.99,
+    "unit_price_kg": null,
+    "pack_size": "10 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-sabao-marselha-sandy-7636428",
+    "retailer": "ZU",
+    "description": "Areia altamente aglomerante Sandy com aroma a sabão de marselha",
+    "volume_l": 10.0,
+    "weight_kg": null,
+    "unit_price_l": 1.3,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Sabão de Marselha",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Sabão de Marselha) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -25.4
+  },
+  {
+    "pid": "7636427",
+    "name": "Areia Aglomerante Talco Baby Powder Sandy",
+    "brand": "Sandy",
+    "price": 12.99,
+    "unit_price_kg": null,
+    "pack_size": "10 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-talco-baby-powder-sandy-7636427",
+    "retailer": "ZU",
+    "description": "Areia altamente aglomerante Sandy com aroma a talco",
+    "volume_l": 10.0,
+    "weight_kg": null,
+    "unit_price_l": 1.3,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -25.4
+  },
+  {
+    "pid": "7530083",
+    "name": "Areia Litter Platinum Pro Catfield",
+    "brand": "Catfield",
+    "price": 18.49,
+    "unit_price_kg": null,
+    "pack_size": "emb. 15 l",
+    "pdp_url": "https://www.zu.pt/products/areia-litter-platinum-pro-catfield-7530083",
+    "retailer": "ZU",
+    "description": "Catfield Platinum Pro é uma areia 100% natural, de alto desempenho e super absorvente. Fabricada a partir da melhor bentonite cinzenta e amiga do ambiente, esta areia tem uma capacidade de absorção de 400%. Com suave fragrância a talco.",
+    "unit_price_l": 1.23,
+    "volume_l": 15.0,
+    "weight_kg": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -26.8
+  },
+  {
+    "pid": "7530084",
+    "name": "Areia Litter Quartz Pro Catfield",
+    "brand": "Catfield",
+    "price": 18.49,
+    "unit_price_kg": null,
+    "pack_size": "emb. 15 l",
+    "pdp_url": "https://www.zu.pt/products/areia-litter-quartz-pro-catfield-7530084",
+    "retailer": "ZU",
+    "description": "Catfield Quartz Pro é uma areia 100% natural, de alto desempenho e super absorvente. Fabricada a partir da melhor bentonite branca extrafina e amiga do ambiente, esta areia tem uma capacidade de absorção de 400%. Com suave fragrância a talco.",
+    "unit_price_l": 1.23,
+    "volume_l": 15.0,
+    "weight_kg": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -26.8
+  },
+  {
+    "pid": "7336759",
+    "name": "Areia Aglomerante Lavanda Weego 15 l",
+    "brand": "Weego",
+    "price": 16.49,
+    "unit_price_kg": null,
+    "pack_size": "emb. 15 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-lavanda-weego-15-l-7336759",
+    "retailer": "ZU",
+    "description": "Areia aglomerante de alta qualidade com aroma a lavanda.",
+    "unit_price_l": 1.1,
+    "volume_l": 15.0,
+    "weight_kg": null,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Lavanda / Alfazema",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -30.0
+  },
+  {
+    "pid": "5745302",
+    "name": "Areia Aglomerante Bentonite Natural Lavanda Catfield",
+    "brand": "Catfield",
+    "price": 8.99,
+    "unit_price_kg": null,
+    "pack_size": "10 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-bentonite-natural-lavanda-catfield-5745302",
+    "retailer": "ZU",
+    "description": "Areia premium para gatos com bentonite 100% natural. Dura até 40 dias. Capacidade de absorção 400%.",
+    "volume_l": 10.0,
+    "weight_kg": null,
+    "unit_price_l": 0.9,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Lavanda / Alfazema",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Lavanda / Alfazema) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -36.7
+  },
+  {
+    "pid": "5745294",
+    "name": "Areia Aglomerante Bentonite Natural Catfield",
+    "brand": "Catfield",
+    "price": 8.99,
+    "unit_price_kg": null,
+    "pack_size": "10 l",
+    "pdp_url": "https://www.zu.pt/products/areia-aglomerante-bentonite-natural-catfield-5745294",
+    "retailer": "ZU",
+    "description": "Elevado desempenho: milhões de microporos em cada grão de argila de bentonite asseguram a rápida captura e retenção de líquidos e odores, mantendo a areia sempre fresca e seca. Este processo garante a neutralização de odores desagradáveis. O aroma suave a pó de talco não é agressivo para o seu amigo de quatro patas.",
+    "volume_l": 10.0,
+    "weight_kg": null,
+    "unit_price_l": 0.9,
+    "material": "Bentonite",
+    "is_clumping": true,
+    "has_perfume": true,
+    "is_unscented": false,
+    "scent_name": "Talco / Baby Powder",
+    "is_low_dust": false,
+    "has_active_carbon": false,
+    "has_baking_soda": false,
+    "is_biodegradable": false,
+    "is_flushable": false,
+    "is_kitten_targeted": false,
+    "score": -33,
+    "tier": "Classificado",
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "pros": [
+      "Argila Bentonite Natural (+10)",
+      "Aglomerante / Isolamento de Urina (+15)"
+    ],
+    "cons": [
+      "Perfume / Fragrância Artificial (Talco / Baby Powder) (-15)",
+      "Sem Garantia Baixo Pó (-8)",
+      "Risco respiratório / aversão por perfume (-15)",
+      "Argila mineral sem controlo de pó (-20)"
+    ],
+    "value_ratio": -36.7
   }
 ]

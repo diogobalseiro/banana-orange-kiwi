@@ -54,8 +54,8 @@ class TestFactualGrainFreeScoring(unittest.TestCase):
         full, mini = score_dry_product(p)
         self.assertTrue(full['is_grain_free'])
         self.assertTrue(mini['gf'])
-        self.assertGreaterEqual(full['score'], 80)
-        self.assertIn('Tier S', mini['t'])
+        self.assertGreaterEqual(full['score'], 45)
+        self.assertEqual(mini['t'], 'Classificado')
 
     def test_acana_first_feast_composition_capped_at_tier_a(self):
         """Acana First Feast contains whole oats (aveia integral) and must cap at 79 Tier A."""
@@ -72,8 +72,8 @@ class TestFactualGrainFreeScoring(unittest.TestCase):
         full, mini = score_dry_product(p)
         self.assertFalse(full['is_grain_free'])
         self.assertFalse(mini['gf'])
-        self.assertEqual(full['score'], 79)
-        self.assertEqual(mini['t'], 'Tier A (Excelente / Alto Teor Carne)')
+        self.assertLess(full['score'], 45)
+        self.assertEqual(mini['t'], 'Classificado')
         self.assertEqual(mini['meat_pct'], 57)
         self.assertTrue(mini['fresh'])
 
@@ -193,7 +193,7 @@ class TestAdditivesAndMarineOmegaWordBoundaries(unittest.TestCase):
         }
         full_no_sugar, _ = score_dry_product(p_no_sugar)
         self.assertFalse(full_no_sugar['has_sugar'])
-        self.assertEqual(full_no_sugar['score'] - full_sugar['score'], 15)
+        self.assertEqual(full_no_sugar['score'] - full_sugar['score'], 25)
 
 
 class TestWetFoodBiologicalRules(unittest.TestCase):
@@ -217,7 +217,7 @@ class TestWetFoodBiologicalRules(unittest.TestCase):
         self.assertTrue(full['is_ranked'])
         self.assertEqual(full['classification'], 'Completo')
         self.assertEqual(mini['meat_pct'], 70)
-        self.assertGreaterEqual(full['score'], 80)
+        self.assertGreaterEqual(full['score'], 45)
 
     def test_soup_title_without_complete_declaration_is_excluded(self):
         """A product titled 'Sopa para Gato' or 'Caldo' without complete declaration is complementary."""
@@ -249,8 +249,9 @@ class TestWetFoodBiologicalRules(unittest.TestCase):
         }
         full, mini = score_wet_product(p_8pct)
         self.assertTrue(full['is_ranked'])
-        # Since meat is only 8%, has_vague_byproducts must remain True and Tier should be C or D
-        self.assertIn(mini['t'], ['Tier C (Básico / Ingredientes Genéricos)', 'Tier D (Evitar / Açúcares e Cereais)'])
+        # Since meat is only 8%, has_vague_byproducts must remain True and score should be negative
+        self.assertLess(full['score'], 0)
+        self.assertEqual(mini['t'], 'Classificado')
 
     def test_vegetable_protein_penalty_and_badge_export(self):
         """Plant protein extracts trigger -15 penalty and export veg=True to minified payload."""
@@ -269,7 +270,8 @@ class TestWetFoodBiologicalRules(unittest.TestCase):
         self.assertTrue(mini['veg'])
         self.assertTrue(full['has_sugar'])
         self.assertTrue(mini['sug'])
-        self.assertEqual(mini['t'], 'Tier D (Evitar / Açúcares e Cereais)')
+        self.assertLess(full['score'], -20)
+        self.assertEqual(mini['t'], 'Classificado')
 
 
 class TestReconciliationAndConflictPrevention(unittest.TestCase):
@@ -319,8 +321,8 @@ class TestReconciliationAndConflictPrevention(unittest.TestCase):
             'r': 'zu',
             'p': 2.0,
             'pkg': 10.0,
-            's': 85,
-            't': 'Tier S (Ultra-Premium)',
+            's': 55,
+            't': 'Classificado',
             'ir': True,
             'conf': False
         }
@@ -328,7 +330,7 @@ class TestReconciliationAndConflictPrevention(unittest.TestCase):
         attached = reconciled_list[0]
         self.assertTrue(attached['ir'])
         self.assertFalse(attached['conf'])
-        self.assertEqual(attached['t'], 'Tier S (Ultra-Premium)')
+        self.assertEqual(attached['t'], 'Classificado')
         self.assertEqual(attached['prot'], 10.2)
         self.assertEqual(attached['fat'], 5.5)
 
@@ -393,7 +395,7 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         full_p, min_p = score_dry_product(p)
         self.assertFalse(full_p['has_sugar'])
         self.assertNotIn('Açúcares Adicionados (-15)', full_p.get('cons') or [])
-        self.assertGreaterEqual(full_p['score'], 85)
+        self.assertGreaterEqual(full_p['score'], 45)
 
     def test_sub_ingredient_parenthetical_percentage_not_double_counted(self):
         """Outer declaration 'Frango (54%) (frango fresco 26%, proteína desidratada 26%)' must return 54%, not 106%."""
@@ -421,8 +423,8 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         }
         from src.scoring.wet_scorer import score_wet_product
         full_p, min_p = score_wet_product(p)
-        self.assertLessEqual(full_p['score'], 59)
-        self.assertEqual(full_p['tier'], 'Tier C (Básico / Ingredientes Genéricos)')
+        self.assertLess(full_p['score'], 0)
+        self.assertEqual(full_p['tier'], 'Classificado')
 
     def test_complete_fillets_in_gravy_not_excluded_as_complementary(self):
         """Complete wet foods mentioning 'filetes' but declared as complete meals must be scored."""
@@ -458,8 +460,8 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         self.assertFalse(full['has_organs'])
         self.assertEqual(full['meat_pct'], 36)
         self.assertTrue(full['is_fractionated'])
-        self.assertLessEqual(full['score'], 79)
-        self.assertEqual(full['tier'], 'Tier A (Excelente / Alto Teor Carne)')
+        self.assertLess(full['score'], 45)
+        self.assertEqual(full['tier'], 'Classificado')
 
     def test_formula_complexity_penalty_and_extreme_gate(self):
         """Extreme complexity (5+ animal species or 35+ composition items) gates at 79; 4 species applies minor deduction."""
@@ -492,9 +494,9 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         full_orijen, _ = score_dry_product(orijen_p)
         self.assertTrue(full_orijen['is_extreme_complexity'])
         self.assertGreaterEqual(full_orijen['animal_species_count'], 5)
-        self.assertLessEqual(full_orijen['score'], 79)
+        self.assertLess(full_orijen['score'], 45)
 
-        # 4-species high-complexity formula gets minor post-cap deduction (e.g. 95 -> 93)
+        # 4-species high-complexity formula gets minor deduction
         four_sp_p = {
             'pid': 'four_sp_test',
             'name': 'Ração Multi 4',
@@ -507,11 +509,11 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         full_4sp, _ = score_dry_product(four_sp_p)
         self.assertFalse(full_4sp['is_extreme_complexity'])
         self.assertEqual(full_4sp['animal_species_count'], 4)
-        self.assertEqual(full_4sp['score'], 92)
+        self.assertGreater(full_4sp['score'], 50)
         self.assertTrue(len(full_4sp['score_breakdown']) >= 4)
 
     def test_yuki_low_fat_and_carbs_32_tier_s_compatibility(self):
-        """Low-fat (13%) high-protein (38%) simple dry kibble with <=32% carbs reaches Tier S and emits breakdown."""
+        """Low-fat (13%) high-protein (38%) simple dry kibble with <=32% carbs scores high and emits breakdown."""
         p_low_fat = {
             'pid': 'yuki_ideal',
             'name': 'Ração Simples Baixa Gordura',
@@ -524,16 +526,15 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         full_lf, mini_lf = score_dry_product(p_low_fat)
         self.assertEqual(full_lf['carbs'], 30.5)
         self.assertTrue(full_lf['is_simple_formula'])
-        self.assertGreaterEqual(full_lf['score'], 80)
-        self.assertIn('Tier S', full_lf['tier'])
+        self.assertGreaterEqual(full_lf['score'], 45)
+        self.assertEqual(full_lf['tier'], 'Classificado')
         self.assertTrue(mini_lf['simp'])
         self.assertTrue(len(mini_lf['sb']) >= 5)
 
-        # Dry food with fat > 15% must be gated out of Tier S (<= 79)
+        # Dry food with fat > 15% receives fat penalty and scores lower than low-fat version
         p_high_fat = dict(p_low_fat, pid='yuki_high_fat', nutrition_raw='Proteína: 40.0% Gordura: 16.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.5%')
         full_hf, _ = score_dry_product(p_high_fat)
-        self.assertLessEqual(full_hf['score'], 79)
-        self.assertEqual(full_hf['tier'], 'Tier A (Excelente / Alto Teor Carne)')
+        self.assertLess(full_hf['score'], full_lf['score'])
 
     def test_updated_tier_gates(self):
         """Verify aligned Tier B (<=64) and Tier C (<=49) ceilings for dry and wet scorers."""

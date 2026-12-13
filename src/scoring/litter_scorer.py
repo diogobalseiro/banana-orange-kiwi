@@ -81,7 +81,7 @@ def score_litter_product(p):
     cons = []
 
     if is_ranked:
-        score = 50
+        score = 0
 
         # 1. Substrate Material & Ingestion Safety
         mat = ev['material']
@@ -149,28 +149,16 @@ def score_litter_product(p):
             score += 2
             pros.append('Deitável na Sanita (+2)')
 
-        # Clamping strictly to [10, 95]
-        score = max(10, min(95, score))
+        # Respiratory & perfume deductions (replaces former hard caps)
+        if ev['has_perfume']:
+            score -= 15
+            cons.append('Risco respiratório / aversão por perfume (-15)')
 
-        # Veterinary Ceiling Cap: Heavily perfumed litters cause respiratory distress and litter box avoidance
-        if ev['has_perfume'] and score >= 70:
-            score = 69
+        if mat in [LitterMaterial.BENTONITE, LitterMaterial.SEPIOLITE, LitterMaterial.OTHER_MINERAL] and not ev['is_low_dust']:
+            score -= 20
+            cons.append('Argila mineral sem controlo de pó (-20)')
 
-        # Respiratory Safety Cap: Un-dedusted mineral clay poses chronic asthma/bronchitis risk, cannot exceed Tier B
-        if mat in [LitterMaterial.BENTONITE, LitterMaterial.SEPIOLITE, LitterMaterial.OTHER_MINERAL] and not ev['is_low_dust'] and score >= 75:
-            score = 74
-
-        # Tier assignment
-        if score >= 85:
-            tier = 'Tier S (Ultra-Premium)'
-        elif score >= 70:
-            tier = 'Tier A (Excelente / Alto Desempenho)'
-        elif score >= 55:
-            tier = 'Tier B (Médio / Boa Relação)'
-        elif score >= 40:
-            tier = 'Tier C (Básico / Convencional)'
-        else:
-            tier = 'Tier D (Evitar / Baixa Qualidade)'
+        tier = 'Classificado'
 
     # Calculate Value Ratio: Score / (€ per Liter or € per kg)
     value_ratio = None
@@ -183,7 +171,7 @@ def score_litter_product(p):
 
         if ref_price is not None and ref_price > 0:
             vr = score / ref_price
-            if not math.isnan(vr) and not math.isinf(vr) and vr > 0:
+            if not math.isnan(vr) and not math.isinf(vr):
                 value_ratio = round(vr, 1)
 
     p['score'] = score

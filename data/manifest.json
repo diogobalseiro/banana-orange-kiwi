@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "scorer_version": "2.0-biological-reliable",
-  "active_generation_id": "gen_20261206_104520",
-  "last_accepted_timestamp": "2026-12-06T10:45:25.583509+00:00",
+  "active_generation_id": "gen_20261213_114951",
+  "last_accepted_timestamp": "2026-12-13T11:49:56.494790+00:00",
   "datasets": {
     "continente_wet": {
       "product_count": 254,
@@ -13,12 +13,12 @@
       "unranked_count": 29,
       "is_partial": false,
       "retrieved_at": "2026-12-04T18:06:06.734095+00:00",
-      "rescored_at": "2026-12-06T10:45:21.034276+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_continente_wet.json",
+      "rescored_at": "2026-12-13T11:49:52.094319+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_continente_wet.json",
       "file_mini": "continente_wet.json",
       "file_full": "continente_wet_full.json",
       "file_csv": "continente_wet.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "continente_dry": {
@@ -30,12 +30,12 @@
       "unranked_count": 19,
       "is_partial": false,
       "retrieved_at": "2026-12-04T18:06:49.874526+00:00",
-      "rescored_at": "2026-12-06T10:45:21.652245+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_continente_dry.json",
+      "rescored_at": "2026-12-13T11:49:52.699072+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_continente_dry.json",
       "file_mini": "continente_dry.json",
       "file_full": "continente_dry_full.json",
       "file_csv": "continente_dry.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "zu_wet": {
@@ -47,12 +47,12 @@
       "unranked_count": 8,
       "is_partial": false,
       "retrieved_at": "2026-10-27T18:52:47.208932+00:00",
-      "rescored_at": "2026-12-06T10:45:22.708458+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_zu_wet.json",
+      "rescored_at": "2026-12-13T11:49:53.710779+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_zu_wet.json",
       "file_mini": "zu_wet.json",
       "file_full": "zu_wet_full.json",
       "file_csv": "zu_wet.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "zu_dry": {
@@ -64,12 +64,12 @@
       "unranked_count": 3,
       "is_partial": false,
       "retrieved_at": "2026-10-27T19:05:23.270045+00:00",
-      "rescored_at": "2026-12-06T10:45:23.342004+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_zu_dry.json",
+      "rescored_at": "2026-12-13T11:49:54.325618+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_zu_dry.json",
       "file_mini": "zu_dry.json",
       "file_full": "zu_dry_full.json",
       "file_csv": "zu_dry.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "zooplus_wet": {
@@ -81,12 +81,12 @@
       "unranked_count": 54,
       "is_partial": false,
       "retrieved_at": "2026-12-04T18:08:53.116210+00:00",
-      "rescored_at": "2026-12-06T10:45:24.254836+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_zooplus_wet.json",
+      "rescored_at": "2026-12-13T11:49:55.220805+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_zooplus_wet.json",
       "file_mini": "zooplus_wet.json",
       "file_full": "zooplus_wet_full.json",
       "file_csv": "zooplus_wet.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "zooplus_dry": {
@@ -98,12 +98,12 @@
       "unranked_count": 31,
       "is_partial": false,
       "retrieved_at": "2026-12-04T18:10:42.003619+00:00",
-      "rescored_at": "2026-12-06T10:45:25.484749+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_zooplus_dry.json",
+      "rescored_at": "2026-12-13T11:49:56.396969+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_zooplus_dry.json",
       "file_mini": "zooplus_dry.json",
       "file_full": "zooplus_dry_full.json",
       "file_csv": "zooplus_dry.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "continente_litter": {
@@ -114,7 +114,7 @@
       "ranked_count": 62,
       "unranked_count": 0,
       "is_partial": false,
-      "avg_score": 61.7,
+      "avg_score": -2.5,
       "substrate_breakdown": {
         "Tofu / Vegetal": 15,
         "Bentonite": 36,
@@ -123,12 +123,12 @@
         "Sepiolite": 3
       },
       "retrieved_at": "2026-12-04T18:07:00.618583+00:00",
-      "rescored_at": "2026-12-06T10:45:22.088799+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_continente_litter.json",
+      "rescored_at": "2026-12-13T11:49:53.124261+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_continente_litter.json",
       "file_mini": "continente_litter.json",
       "file_full": "continente_litter_full.json",
       "file_csv": "continente_litter.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "zooplus_litter": {
@@ -139,7 +139,7 @@
       "ranked_count": 370,
       "unranked_count": 17,
       "is_partial": false,
-      "avg_score": 65.2,
+      "avg_score": 2.5,
       "substrate_breakdown": {
         "Tofu / Vegetal": 85,
         "Madeira": 36,
@@ -149,12 +149,12 @@
         "Sepiolite": 7
       },
       "retrieved_at": "2026-12-04T18:11:54.139606+00:00",
-      "rescored_at": "2026-12-06T10:45:25.583501+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_zooplus_litter.json",
+      "rescored_at": "2026-12-13T11:49:56.494784+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_zooplus_litter.json",
       "file_mini": "zooplus_litter.json",
       "file_full": "zooplus_litter_full.json",
       "file_csv": "zooplus_litter.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     },
     "zu_litter": {
@@ -165,7 +165,7 @@
       "ranked_count": 52,
       "unranked_count": 0,
       "is_partial": false,
-      "avg_score": 66.4,
+      "avg_score": -0.6,
       "substrate_breakdown": {
         "Bentonite": 34,
         "Tofu / Vegetal": 15,
@@ -173,14 +173,14 @@
         "Argila Mineral": 1
       },
       "retrieved_at": "2026-10-28T09:37:50.485893+00:00",
-      "rescored_at": "2026-12-06T10:45:23.366526+00:00",
-      "snapshot_file": "snapshots/gen_20261206_104520_zu_litter.json",
+      "rescored_at": "2026-12-13T11:49:54.349552+00:00",
+      "snapshot_file": "snapshots/gen_20261213_114951_zu_litter.json",
       "file_mini": "zu_litter.json",
       "file_full": "zu_litter_full.json",
       "file_csv": "zu_litter.csv",
-      "generation_id": "gen_20261206_104520",
+      "generation_id": "gen_20261213_114951",
       "status": "accepted"
     }
   },
-  "previous_generation_id": "gen_20261206_104001"
+  "previous_generation_id": "gen_20261206_104520"
 }

@@ -173,8 +173,8 @@ def score_wet_product(p):
 
     score_breakdown = []
     if is_ready:
-        score = 50
-        score_breakdown.append(['Base inicial', 50])
+        score = 0
+        score_breakdown.append(['Base inicial', 0])
 
         def add_pts(label, pts):
             nonlocal score
@@ -195,24 +195,24 @@ def score_wet_product(p):
         if is_monoproteic:
             add_pts('Fórmula monoproteica', 3)
 
-        # Penalties for low-grade slaughter derivatives and plant fillers
+        # Penalties for low-grade slaughter derivatives and plant fillers (replaces former gates)
         if first_is_plant:
-            add_pts('1º ingrediente: origem vegetal', -20)
+            add_pts('1º ingrediente: origem vegetal', -25)
         if first_is_vague_animal:
-            add_pts('1º ingrediente: subprodutos vagos', -8)
+            add_pts('1º ingrediente: subprodutos vagos', -20)
         if is_token_4pct:
-            add_pts('Truque de rotulagem 4%', -15)
+            add_pts('Truque de rotulagem 4%', -28)
         elif has_vague_byproducts:
-            add_pts('Subprodutos animais vagos', -12)
+            add_pts('Subprodutos animais vagos', -15)
 
         # 2. Fillers & Additives
         if has_sugar:
             add_pts('Açúcares adicionados', -25)
         if has_grains:
             if high_meat_pct and high_meat_pct >= 60:
-                add_pts('Contém cereais (com carne ≥60%)', -8)
+                add_pts('Contém cereais (com carne ≥60%)', -12)
             else:
-                add_pts('Contém cereais', -15)
+                add_pts('Contém cereais', -20)
         if has_veg_protein:
             add_pts('Extratos de proteína vegetal', -15)
         if has_carrageenan:
@@ -265,36 +265,7 @@ def score_wet_product(p):
             elif ca_p > 1.8 or ca_p < 0.9:
                 add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -6)
 
-        raw_clamped = max(10, min(95, score))
-        if raw_clamped != score:
-            score_breakdown.append(['Ajuste teto/piso (10–95)', raw_clamped - score])
-        score = raw_clamped
-
-        # Grain-inclusive wet food cannot exceed Tier A (ceiling of 79)
-        if has_grains and score >= 80:
-            score = 79
-            score_breakdown.append(['Limite Tier A (máx. 79): Contém cereais', 'cap 79'])
-
-        # Formulas based on vague slaughterhouse byproducts cannot exceed Tier B (ceiling of 64)
-        if first_is_vague_animal and score >= 65:
-            score = 64
-            score_breakdown.append(['Limite Tier B (máx. 64): Subprodutos vagos', 'cap 64'])
-
-        # Products relying on 4% EU marketing token trick cannot exceed Tier C (ceiling of 49)
-        if is_token_4pct and score >= 50:
-            score = 49
-            score_breakdown.append(['Limite Tier C (máx. 49): Truque 4%', 'cap 49'])
-
-        if score >= 80:
-            tier = 'Tier S (Ultra-Premium)'
-        elif score >= 65:
-            tier = 'Tier A (Excelente / Alto Teor Carne)'
-        elif score >= 50:
-            tier = 'Tier B (Médio-Alto / Boa Relação)'
-        elif score >= 35:
-            tier = 'Tier C (Básico / Ingredientes Genéricos)'
-        else:
-            tier = 'Tier D (Evitar / Açúcares e Cereais)'
+        tier = 'Classificado'
 
         if pkg and pkg > 0:
             val_ratio = round(score / pkg, 2)

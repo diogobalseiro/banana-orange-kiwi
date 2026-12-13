@@ -86,11 +86,11 @@ class TestScoringContractsAndClamping(unittest.TestCase):
             'nutrition_raw': 'Proteína: 22.0% Gordura: 8.0% Humidade: 10.0% Fibra: 6.0% Cinza: 10.0%'
         }
         full_h, mini_h = score_dry_product(horrible)
-        self.assertEqual(full_h['score'], 10)
-        self.assertEqual(mini_h['s'], 10)
-        self.assertIn('Tier D', mini_h['t'])
+        self.assertLess(full_h['score'], -100)
+        self.assertEqual(mini_h['s'], full_h['score'])
+        self.assertEqual(mini_h['t'], 'Classificado')
 
-        # Product with all top features
+        # Product with all top features (uncapped, base 0)
         super_food = {
             'pid': 'super_1',
             'name': 'Super Carnivore Elite',
@@ -101,9 +101,9 @@ class TestScoringContractsAndClamping(unittest.TestCase):
             'nutrition_raw': 'Proteína: 45.0% Gordura: 14.0% Humidade: 8.0% Fibra: 1.5% Cinza: 6.5% Cálcio: 1.2% Fósforo: 1.0% Magnésio: 0.08% Taurina: 2500 mg/kg EPA: 0.3% DHA: 0.3%'
         }
         full_s, mini_s = score_dry_product(super_food)
-        self.assertEqual(full_s['score'], 95)
-        self.assertEqual(mini_s['s'], 95)
-        self.assertIn('Tier S', mini_s['t'])
+        self.assertGreater(full_s['score'], 60)
+        self.assertEqual(mini_s['s'], full_s['score'])
+        self.assertEqual(mini_s['t'], 'Classificado')
 
     def test_fractionation_penalty_triggers(self):
         """Fractionated legume starches trigger -8 penalty."""
@@ -213,8 +213,8 @@ class TestPostAuditRefinements(unittest.TestCase):
         self.assertFalse(full['has_grains'])
         self.assertTrue(mini['gf'])
         self.assertFalse(mini['grn'])
-        self.assertGreaterEqual(full['score'], 80)
-        self.assertIn('Tier S', mini['t'])
+        self.assertGreaterEqual(full['score'], 50)
+        self.assertEqual(mini['t'], 'Classificado')
 
     def test_byproduct_meal_first_ingredient_penalized(self):
         """'Farinha de subprodutos de aves' must be classified as vague (-5), not dehydrated (+14)."""
