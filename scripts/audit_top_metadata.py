@@ -24,11 +24,19 @@ os.makedirs(AUDIT_DIR, exist_ok=True)
 def normalize_key(brand, name):
     b = re.sub(r'[^a-z0-9]', '', (brand or '').lower())
     n = (name or '').lower()
+    
+    # Detect life stage from name
+    life_stage = 'adult'  # default
+    if any(k in n for k in ['kitten', 'júnior', 'junior', 'gatinho', 'filhote', 'crescimento', 'baby']):
+        life_stage = 'kitten'
+    elif any(k in n for k in ['esterilizado', 'esterilizada', 'neutered', 'castrado', 'castrada', 'sterilised', 'sterilized']):
+        life_stage = 'neutered'
+    
     # Strip pack size / retailer boilerplate
     n = re.sub(r'\b\d+(?:[.,]\d+)?\s*(?:k?g|ml|l|un)\b', '', n)
     n = re.sub(r'\b(?:ração|racao|comida\s+h[úu]mida|para\s+gato|gatos?|adulto|j[úu]nior|junior|kitten|esterilizado|sem\s+cereais)\b', '', n)
     n = re.sub(r'[^a-z0-9]', '', n)
-    return f"{b}:{n[:35]}"
+    return f"{b}:{n[:35]}:{life_stage}"
 
 
 def get_nutri_val(p, key):
@@ -52,10 +60,19 @@ def audit_category(cat, min_score=20):
 
     items.sort(key=lambda x: x[1]['score'], reverse=True)
 
-    # Group by brand + normalized name to spot cross-store discrepancies
-    groups = defaultdict(list)
+    # Group by formulation_id first (most accurate), then by normalized name
+    # This ensures we only compare products that are actually the same formulation
+    formulation_groups = defaultdict(list)
+    name_groups = defaultdict(list)
+    
     for ret, p in items:
-        groups[normalize_key(p.get('brand'), p.get('name'))].append((ret, p))
+        fid = p.get('formulation_id') or p.get('fid')
+        if fid:
+            formulation_groups[fid].append((ret, p))
+        else:
+            # Fall back to name-based grouping for unreconciled products
+            key = normalize_key(p.get('brand'), p.get('name'))
+            name_groups[key].append((ret, p))
 
     audit_rows = []
     for ret, p in items:
@@ -68,15 +85,35 @@ def audit_category(cat, min_score=20):
         if p.get('has_material_conflict'):
             flags.append('material_conflict')
 
-        key = normalize_key(p.get('brand'), p.get('name'))
-        siblings = groups[key]
-        if len(siblings) > 1:
-            prots = {get_nutri_val(sp, 'protein') for _, sp in siblings if get_nutri_val(sp, 'protein') is not None}
-            fats = {get_nutri_val(sp, 'fat') for _, sp in siblings if get_nutri_val(sp, 'fat') is not None}
-            if len(prots) > 1 and (max(prots) - min(prots)) >= 2.0:
-                flags.append(f'cross_store_protein_diff({sorted(prots)})')
-            if len(fats) > 1 and (max(fats) - min(fats)) >= 2.0:
-                flags.append(f'cross_store_fat_diff({sorted(fats)})')
+        # Check cross-store discrepancies only for products with the same formulation_id
+        fid = p.get('formulation_id') or p.get('fid')
+        if fid and fid in formulation_groups:
+            siblings = formulation_groups[fid]
+            # Only check if there are siblings from different retailers
+            retailers = set(r for r, _ in siblings)
+            if len(retailers) > 1:
+                prots = {get_nutri_val(sp, 'protein') for _, sp in siblings if get_nutri_val(sp, 'protein') is not None}
+                fats = {get_nutri_val(sp, 'fat') for _, sp in siblings if get_nutri_val(sp, 'fat') is not None}
+                if len(prots) > 1 and (max(prots) - min(prots)) >= 2.0:
+                    flags.append(f'cross_store_protein_diff({sorted(prots)})')
+                if len(fats) > 1 and (max(fats) - min(fats)) >= 2.0:
+                    flags.append(f'cross_store_fat_diff({sorted(fats)})')
+        # For unreconciled products, also check name-based grouping
+        elif not fid:
+            key = normalize_key(p.get('brand'), p.get('name'))
+            siblings = name_groups.get(key, [])
+            if len(siblings) > 1:
+                # Be more conservative with unreconciled products
+                # Only flag if the name is EXACTLY the same (not just normalized)
+                exact_name = p.get('name', '')
+                exact_siblings = [(r, sp) for r, sp in siblings if sp.get('name', '') == exact_name]
+                if len(exact_siblings) > 1:
+                    prots = {get_nutri_val(sp, 'protein') for _, sp in exact_siblings if get_nutri_val(sp, 'protein') is not None}
+                    fats = {get_nutri_val(sp, 'fat') for _, sp in exact_siblings if get_nutri_val(sp, 'fat') is not None}
+                    if len(prots) > 1 and (max(prots) - min(prots)) >= 2.0:
+                        flags.append(f'cross_store_protein_diff({sorted(prots)})')
+                    if len(fats) > 1 and (max(fats) - min(fats)) >= 2.0:
+                        flags.append(f'cross_store_fat_diff({sorted(fats)})')
 
         if flags:
             audit_rows.append({
