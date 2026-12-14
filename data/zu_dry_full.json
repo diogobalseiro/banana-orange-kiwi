@@ -80,7 +80,7 @@
     "value_ratio": 28.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.666922+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.521937+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -236,7 +236,7 @@
     "value_ratio": 19.47,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.667198+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.522215+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -396,7 +396,7 @@
     "value_ratio": 22.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.667340+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.522357+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -543,7 +543,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.667499+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.522512+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -700,7 +700,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.667658+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.522665+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -918,7 +918,7 @@
     "fiber": 1.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.667828+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.522829+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1074,7 +1074,7 @@
     "fiber": 1.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.667997+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.523002+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1170,7 +1170,7 @@
     "value_ratio": 8.8,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.668242+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.523263+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1334,7 +1334,7 @@
     "value_ratio": 18.46,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.668394+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.523405+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1490,7 +1490,7 @@
     "value_ratio": 12.37,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.668552+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.523549+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1646,7 +1646,7 @@
     "value_ratio": 11.83,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.668668+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.523662+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1802,7 +1802,7 @@
     "value_ratio": 10.91,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.668809+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.523818+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1958,7 +1958,7 @@
     "value_ratio": 13.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.669079+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.524090+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2114,7 +2114,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.669233+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.524253+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2338,7 +2338,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.669394+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.524399+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2510,7 +2510,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.669556+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.524571+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2606,7 +2606,7 @@
     "value_ratio": 6.58,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.669702+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.524730+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2834,7 +2834,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.669876+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.524895+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -3002,7 +3002,7 @@
     "fiber": 6.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.670048+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.525052+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -3158,7 +3158,7 @@
     "fiber": 2.5,
     "ash": 7.7,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.670202+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.525199+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -3254,7 +3254,7 @@
     "value_ratio": 10.68,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.670430+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.525432+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3402,7 +3402,7 @@
     "value_ratio": 8.18,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.670594+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.525601+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3550,7 +3550,7 @@
     "value_ratio": 7.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.670745+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.525761+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3698,7 +3698,7 @@
     "value_ratio": 7.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.670910+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.525911+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3846,7 +3846,7 @@
     "value_ratio": 6.45,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.671090+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.526078+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4006,7 +4006,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.671582+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.526574+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4154,7 +4154,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.672026+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.527011+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4302,7 +4302,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.672181+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.527177+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4450,7 +4450,7 @@
     "value_ratio": 8.14,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.672344+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.527327+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4602,7 +4602,7 @@
     "value_ratio": 14.13,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.672488+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.527479+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4758,7 +4758,7 @@
     "value_ratio": 8.63,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.672823+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.527761+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4914,7 +4914,7 @@
     "value_ratio": 7.76,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.672984+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.527891+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5118,7 +5118,7 @@
     "fiber": 5.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.673152+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.528068+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -5270,7 +5270,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.673359+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.528280+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -5442,7 +5442,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.673600+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.528537+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -5538,7 +5538,7 @@
     "value_ratio": 5.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.673846+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.528788+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5690,7 +5690,7 @@
     "value_ratio": 5.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.673973+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.528922+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5838,7 +5838,7 @@
     "value_ratio": 4.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.674138+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.529102+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5986,7 +5986,7 @@
     "value_ratio": 4.01,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.674273+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.529232+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6134,7 +6134,7 @@
     "value_ratio": 3.97,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.674454+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.529399+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6281,7 +6281,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.674629+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.529584+00:00",
     "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba",
     "nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "classification": "complete",
@@ -6431,7 +6431,7 @@
     "value_ratio": 3.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.674752+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.529715+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6575,7 +6575,7 @@
     "value_ratio": 4.25,
     "carb_band": "<=15% (Baixo / Ideal) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.674916+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.529880+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6787,7 +6787,7 @@
     "fiber": 1.5,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.675073+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.530050+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -6890,7 +6890,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.675328+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.530300+00:00",
     "ingredients": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%), aveia, amido de batata, salmão fresco (3%), polpa de beterraba, fibra vegetal, linhaça em pó, minerais, vitaminas, algas marinhas, mananoligossacarídeos, frutoligossacarídeos, arando, extrato de Yucca Schidigera.",
     "nutrition_raw": "Constituintes analíticos: Proteína bruta 38%, Matéria Gorda Bruta 20,0%, Cinzas 7%, Fibra bruta 3,5%, Humidade 8%, Cálcio 1,7%, Fósforo 1,1%",
     "classification": "complete",
@@ -7092,7 +7092,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.675501+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.530468+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -7240,7 +7240,7 @@
     "fiber": 2.0,
     "ash": 8.4,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.675701+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.530679+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -7336,7 +7336,7 @@
     "value_ratio": 3.38,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.675860+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.530823+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7488,7 +7488,7 @@
     "value_ratio": 2.46,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.676007+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.530969+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7640,7 +7640,7 @@
     "value_ratio": 1.32,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.676137+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.531104+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7792,7 +7792,7 @@
     "value_ratio": 1.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.676270+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.531234+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8008,7 +8008,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.676460+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.531410+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -8104,7 +8104,7 @@
     "value_ratio": 0.75,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.676682+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.531641+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8352,7 +8352,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.677024+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.531967+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -8528,7 +8528,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.677210+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.532156+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -8624,7 +8624,7 @@
     "value_ratio": 0.44,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.677399+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.532334+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8776,7 +8776,7 @@
     "value_ratio": 0.38,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.677647+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.532589+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8944,7 +8944,7 @@
     "value_ratio": 0.36,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.677984+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.532913+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9096,7 +9096,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.678164+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.533098+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9248,7 +9248,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.678428+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.533353+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9456,7 +9456,7 @@
     "fiber": 9.3,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.678631+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.533556+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -9608,7 +9608,7 @@
     "fiber": 10.2,
     "ash": 5.2,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.678916+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.533832+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -9704,7 +9704,7 @@
     "value_ratio": -0.48,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.679256+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.534174+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9916,7 +9916,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.679460+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.534364+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10068,7 +10068,7 @@
     "fiber": 4.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.679681+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.534589+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10220,7 +10220,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.679908+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.534806+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10316,7 +10316,7 @@
     "value_ratio": -1.01,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.680132+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.535032+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -10524,7 +10524,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.680334+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.535228+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10684,7 +10684,7 @@
     "fiber": 4.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.680558+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.535447+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10852,7 +10852,7 @@
     "fiber": 2.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.680778+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.535670+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11000,7 +11000,7 @@
     "fiber": 2.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.681000+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.535884+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11095,7 +11095,7 @@
     "value_ratio": null,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.681201+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.536087+00:00",
     "ingredients": "Farinha de frango e peru (frango 29%; total de aves 45%), milho, gorduras animais, polpa de beterraba desidratada, minerais, hidrolisado proteico, óleo de peixe (1,5%), óleo de soja, linhaça, celulose, bagaço de aveia, vitaminas, fruto-oligossacarídeos, taurina, oligoelementos e betacaroteno. Com antioxidante natural (tocoferóis mistos). Aditivos Aditivos nutricionais: Vitamina A (8.898 UI/kg), Vitamina D3 (713 UI/kg), Vitamina E (600 mg/kg), Vitamina C (106 mg/kg), ferro (63,6 mg/kg), iodo (1,6 mg/kg), cobre (6,3 mg/kg), manganês (6,6 mg/kg), zinco (111 mg/kg), selénio (0,1 mg/kg). Com antioxidante natural",
     "nutrition_raw": "Proteína: 38.5%; Gordura: 21.7%; Fibra: 1.8%; Cinza: 7.6%; Cálcio: 1.3%; Fósforo: 1.1%; Magnésio: 0.11%; Potássio: 0.97%; Sódio: 0.47%; EPA / DHA: 0.16%",
     "classification": "complete",
@@ -11309,7 +11309,7 @@
     "fiber": 3.0,
     "ash": 6.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.681437+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.536313+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11405,7 +11405,7 @@
     "value_ratio": -1.77,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.681784+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.536659+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -11605,7 +11605,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.681997+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.536861+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11757,7 +11757,7 @@
     "fiber": 12.6,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.682194+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.537057+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11913,7 +11913,7 @@
     "fiber": 8.9,
     "ash": 6.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.682491+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.537344+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12065,7 +12065,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.682776+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.537640+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12217,7 +12217,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.682982+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.537835+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12313,7 +12313,7 @@
     "value_ratio": -3.53,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.683180+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.538037+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12525,7 +12525,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.683394+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.538242+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12681,7 +12681,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.683603+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.538448+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12833,7 +12833,7 @@
     "fiber": 1.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.683810+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.538655+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12993,7 +12993,7 @@
     "fiber": 4.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.684090+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.538925+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13165,7 +13165,7 @@
     "fiber": 4.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.684307+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.539143+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13317,7 +13317,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.684499+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.539325+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13469,7 +13469,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.684755+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.539583+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13565,7 +13565,7 @@
     "value_ratio": -4.41,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.685009+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.539828+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -13769,7 +13769,7 @@
     "fiber": 1.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.685268+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.540086+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13925,7 +13925,7 @@
     "fiber": 3.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.685508+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.540326+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14081,7 +14081,7 @@
     "fiber": 3.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.685775+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.540594+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14177,7 +14177,7 @@
     "value_ratio": -3.46,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.686044+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.540853+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -14341,7 +14341,7 @@
     "value_ratio": -4.36,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.686314+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.541122+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -14549,7 +14549,7 @@
     "fiber": 3.4,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.686556+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.541354+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14701,7 +14701,7 @@
     "fiber": 2.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.686876+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.541677+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14861,7 +14861,7 @@
     "fiber": 9.8,
     "ash": 7.4,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.687134+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.541924+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15013,7 +15013,7 @@
     "fiber": 1.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.687430+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.542217+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15161,7 +15161,7 @@
     "fiber": 1.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.687668+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.542449+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15257,7 +15257,7 @@
     "value_ratio": -12.12,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.687907+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.542686+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -15461,7 +15461,7 @@
     "fiber": 2.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.688138+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.542909+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15557,7 +15557,7 @@
     "value_ratio": -16.29,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.688279+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.543051+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -15765,7 +15765,7 @@
     "fiber": 2.4,
     "ash": 7.2,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.688480+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.543249+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15861,7 +15861,7 @@
     "value_ratio": -5.82,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.688928+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.543704+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16021,7 +16021,7 @@
     "value_ratio": -10.23,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.689218+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.543985+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16237,7 +16237,7 @@
     "fiber": 7.9,
     "ash": 7.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.689435+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.544198+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -16401,7 +16401,7 @@
     "fiber": 7.9,
     "ash": 7.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.689669+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.544425+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -16497,7 +16497,7 @@
     "value_ratio": -7.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.689901+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.544656+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16641,7 +16641,7 @@
     "value_ratio": -8.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.690110+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.544856+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16805,7 +16805,7 @@
     "value_ratio": -9.39,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.690409+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.545154+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16957,7 +16957,7 @@
     "value_ratio": -13.64,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.690643+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.545379+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -17165,7 +17165,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.690875+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.545616+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17261,7 +17261,7 @@
     "value_ratio": -6.13,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.691109+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.545842+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -17469,7 +17469,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.691327+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.546057+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17617,7 +17617,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.691612+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.546337+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17765,7 +17765,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.691894+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.546627+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17917,7 +17917,7 @@
     "fiber": 1.6,
     "ash": 5.7,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.692178+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.546903+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18065,7 +18065,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.692508+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.547235+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18213,7 +18213,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.692803+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.547525+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18377,7 +18377,7 @@
     "fiber": 3.7,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.693083+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.547802+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18473,7 +18473,7 @@
     "value_ratio": -5.37,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.693372+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.548091+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -18681,7 +18681,7 @@
     "fiber": 2.3,
     "ash": 7.7,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.693608+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.548315+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18825,7 +18825,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.693860+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.548563+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18977,7 +18977,7 @@
     "fiber": 2.8,
     "ash": 7.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.694094+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.548787+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -19129,7 +19129,7 @@
     "fiber": 0.93,
     "ash": 6.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.694360+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.549053+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -19225,7 +19225,7 @@
     "value_ratio": -15.49,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.694757+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.549441+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19373,7 +19373,7 @@
     "value_ratio": -6.07,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.694995+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.549664+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19525,7 +19525,7 @@
     "value_ratio": -20.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.695213+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.549873+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19729,7 +19729,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.695436+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.550094+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -19825,7 +19825,7 @@
     "value_ratio": -6.0,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.695680+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.550328+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19989,7 +19989,7 @@
     "value_ratio": -6.19,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.696033+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.550675+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20149,7 +20149,7 @@
     "value_ratio": -7.06,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.696378+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.551016+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20309,7 +20309,7 @@
     "value_ratio": -7.24,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.696724+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.551353+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20469,7 +20469,7 @@
     "value_ratio": -7.86,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.697069+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.551696+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20629,7 +20629,7 @@
     "value_ratio": -8.06,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.697412+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.552037+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20789,7 +20789,7 @@
     "value_ratio": -8.12,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.697758+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.552374+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20949,7 +20949,7 @@
     "value_ratio": -8.17,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.698113+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.552714+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21109,7 +21109,7 @@
     "value_ratio": -8.39,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.698465+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.553060+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21269,7 +21269,7 @@
     "value_ratio": -8.53,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.698812+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.553413+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21429,7 +21429,7 @@
     "value_ratio": -8.74,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.699159+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.553760+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21589,7 +21589,7 @@
     "value_ratio": -8.95,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.699507+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.554107+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21749,7 +21749,7 @@
     "value_ratio": -10.24,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.699854+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.554450+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21961,7 +21961,7 @@
     "fiber": 5.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.700200+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.554797+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -22109,7 +22109,7 @@
     "fiber": 1.7,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.700410+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.555005+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -22257,7 +22257,7 @@
     "fiber": 1.7,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.700731+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.555319+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -22353,7 +22353,7 @@
     "value_ratio": -26.75,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.701094+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.555679+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22501,7 +22501,7 @@
     "value_ratio": -34.71,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.701306+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.555884+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22649,7 +22649,7 @@
     "value_ratio": -38.18,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.701431+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.556009+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22797,7 +22797,7 @@
     "value_ratio": -38.65,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.701679+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.556258+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22945,7 +22945,7 @@
     "value_ratio": -34.68,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.701804+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.556382+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -23153,7 +23153,7 @@
     "fiber": 5.0,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.702010+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.556588+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23313,7 +23313,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.702339+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.556911+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23457,7 +23457,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.702599+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.557172+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23617,7 +23617,7 @@
     "fiber": 7.7,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.702892+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.557463+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23777,7 +23777,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.703213+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.557779+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23937,7 +23937,7 @@
     "fiber": 1.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.703477+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.558042+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -24097,7 +24097,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.703747+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.558302+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -24241,7 +24241,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.704010+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.558561+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -24337,7 +24337,7 @@
     "value_ratio": -20.8,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.704331+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.558874+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24485,7 +24485,7 @@
     "value_ratio": -10.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.704560+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.559102+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24641,7 +24641,7 @@
     "value_ratio": -14.04,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.704841+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.559383+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24785,7 +24785,7 @@
     "value_ratio": -15.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.705050+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.559608+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24941,7 +24941,7 @@
     "value_ratio": -31.89,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.705364+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.559912+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25085,7 +25085,7 @@
     "value_ratio": -10.47,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.705574+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.560127+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25233,7 +25233,7 @@
     "value_ratio": -14.56,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.705803+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.560352+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25381,7 +25381,7 @@
     "value_ratio": -14.73,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.706038+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.560579+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25541,7 +25541,7 @@
     "value_ratio": -10.94,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.706332+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.560866+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25701,7 +25701,7 @@
     "value_ratio": -12.03,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.706607+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.561140+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25917,7 +25917,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.706879+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.561411+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -26013,7 +26013,7 @@
     "value_ratio": -30.28,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.707094+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.561624+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26161,7 +26161,7 @@
     "value_ratio": -41.22,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.707346+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.561865+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26357,7 +26357,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.707594+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.562112+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -26453,7 +26453,7 @@
     "value_ratio": -14.36,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.707869+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.562380+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26605,7 +26605,7 @@
     "value_ratio": -10.49,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.708131+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.562640+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26757,7 +26757,7 @@
     "value_ratio": -12.06,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.708365+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.562876+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26969,7 +26969,7 @@
     "fiber": 2.2,
     "ash": 6.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.708626+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.563148+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27141,7 +27141,7 @@
     "fiber": 10.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.708958+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.563470+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27237,7 +27237,7 @@
     "value_ratio": -15.49,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.709184+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.563695+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27389,7 +27389,7 @@
     "value_ratio": -16.84,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.709450+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.563952+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27561,7 +27561,7 @@
     "value_ratio": -15.25,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.709676+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.564177+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27717,7 +27717,7 @@
     "value_ratio": -33.77,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.709950+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.564447+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27917,7 +27917,7 @@
     "fiber": 3.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.710211+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.564707+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28013,7 +28013,7 @@
     "value_ratio": -11.23,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.710461+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.564947+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -28225,7 +28225,7 @@
     "fiber": 5.1,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.710738+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.565217+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28373,7 +28373,7 @@
     "fiber": 0.67,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.711127+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.565595+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28469,7 +28469,7 @@
     "value_ratio": -13.12,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.711444+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.565906+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -28621,7 +28621,7 @@
     "value_ratio": -17.77,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.711790+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.566248+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -28829,7 +28829,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.712130+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.566590+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28989,7 +28989,7 @@
     "fiber": 1.4,
     "ash": 5.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.712394+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.566845+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29141,7 +29141,7 @@
     "fiber": 0.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.712733+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.567184+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29237,7 +29237,7 @@
     "value_ratio": -11.5,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.712990+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.567444+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -29389,7 +29389,7 @@
     "value_ratio": -15.17,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.713224+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.567681+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -29541,7 +29541,7 @@
     "value_ratio": -20.6,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.713513+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.567969+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -29749,7 +29749,7 @@
     "fiber": 2.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.713777+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.568226+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29897,7 +29897,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.714047+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.568475+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30045,7 +30045,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.714315+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.568731+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30205,7 +30205,7 @@
     "fiber": 1.2,
     "ash": 5.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.714586+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.568993+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30301,7 +30301,7 @@
     "value_ratio": -13.17,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.714927+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.569332+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -30521,7 +30521,7 @@
     "fiber": 1.2,
     "ash": 5.2,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.715189+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.569592+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30617,7 +30617,7 @@
     "value_ratio": -17.73,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.715528+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.569931+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -30773,7 +30773,7 @@
     "value_ratio": -19.45,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.715789+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.570189+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -30989,7 +30989,7 @@
     "fiber": 3.5,
     "ash": 6.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.716089+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.570487+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31133,7 +31133,7 @@
     "fiber": 5.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.716347+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.570738+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31229,7 +31229,7 @@
     "value_ratio": -11.79,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.716612+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.570997+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -31445,7 +31445,7 @@
     "fiber": 7.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.717173+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.571556+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31541,7 +31541,7 @@
     "value_ratio": -43.13,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.717448+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.571825+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -31757,7 +31757,7 @@
     "fiber": 1.0,
     "ash": 5.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.717688+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.572063+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31853,7 +31853,7 @@
     "value_ratio": -18.86,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.717964+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.572332+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -32013,7 +32013,7 @@
     "value_ratio": -47.0,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.718240+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.572601+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -32221,7 +32221,7 @@
     "fiber": 2.0,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.718485+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.572835+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32377,7 +32377,7 @@
     "fiber": 2.0,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.718825+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.573168+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32473,7 +32473,7 @@
     "value_ratio": -18.54,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.719173+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.573498+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -32681,7 +32681,7 @@
     "fiber": 0.94,
     "ash": 5.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.719465+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.573779+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32829,7 +32829,7 @@
     "fiber": 5.3,
     "ash": 5.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.719818+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.574128+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32977,7 +32977,7 @@
     "fiber": 5.3,
     "ash": 5.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.720155+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.574444+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33125,7 +33125,7 @@
     "fiber": 0.57,
     "ash": 5.4,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.720477+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.574764+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33281,7 +33281,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.720850+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.575137+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33377,7 +33377,7 @@
     "value_ratio": -18.38,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.721097+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.575377+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -33530,7 +33530,7 @@
     "carb_band": ">35% (Muito Alto) (Est.)",
     "has_material_conflict": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.721629+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.575906+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33733,7 +33733,7 @@
     "fiber": 0.9,
     "ash": 5.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.721866+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.576140+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33889,7 +33889,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.722205+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.576475+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34045,7 +34045,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.722544+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.576798+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34201,7 +34201,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.722877+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.577129+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34357,7 +34357,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.723209+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.577455+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34513,7 +34513,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.723540+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.577787+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34609,7 +34609,7 @@
     "value_ratio": -17.83,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.723871+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.578116+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -34769,7 +34769,7 @@
     "value_ratio": -21.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.724209+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.578449+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -34929,7 +34929,7 @@
     "value_ratio": -21.54,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.724542+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.578772+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35085,7 +35085,7 @@
     "value_ratio": -22.11,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.724878+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.579107+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35241,7 +35241,7 @@
     "value_ratio": -22.82,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.725210+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.579434+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35397,7 +35397,7 @@
     "value_ratio": -19.14,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.725546+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.579768+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35549,7 +35549,7 @@
     "value_ratio": -22.2,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.725871+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.580091+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35705,7 +35705,7 @@
     "value_ratio": -22.15,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.726115+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.580319+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35861,7 +35861,7 @@
     "value_ratio": -19.06,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.726403+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.580605+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -36073,7 +36073,7 @@
     "fiber": 2.3,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.726756+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.580952+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36233,7 +36233,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.727082+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.581275+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36329,7 +36329,7 @@
     "value_ratio": -22.06,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.727430+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.581614+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -36541,7 +36541,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.727728+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.581904+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36701,7 +36701,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.728069+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.582242+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36861,7 +36861,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.728417+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.582578+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36957,7 +36957,7 @@
     "value_ratio": -20.47,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.728752+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.582909+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -37105,7 +37105,7 @@
     "value_ratio": -27.21,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.729037+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.583192+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -37253,7 +37253,7 @@
     "value_ratio": -22.33,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.729325+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.583476+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -37465,7 +37465,7 @@
     "fiber": 0.95,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.729607+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.583748+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37621,7 +37621,7 @@
     "fiber": 0.95,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.729964+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.584107+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37777,7 +37777,7 @@
     "fiber": 0.95,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.730322+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.584454+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37873,7 +37873,7 @@
     "value_ratio": -31.78,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.730678+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.584808+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -38025,7 +38025,7 @@
     "value_ratio": -22.06,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.730975+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.585107+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -38233,7 +38233,7 @@
     "fiber": 2.5,
     "ash": 5.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.731295+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.585428+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -38346,7 +38346,7 @@
     "fiber": 9.3,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:52.731528+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:49.585660+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",

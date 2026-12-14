@@ -926,7 +926,7 @@
       
       countEl.textContent = `${comparisonProducts.length} produtos selecionados (max 4)`;
       
-      let html = '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">';
+      let html = '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">';
       for (const p of comparisonProducts) {
         const tierClass = getScoreBadgeClass(p.s, p.ir);
         const scoreDisplay = (p.ir && p.s != null) ? p.s : '—';
@@ -941,23 +941,20 @@
         ).join('') : '<div class="text-xs text-slate-500 py-2">Sem detalhes</div>';
         
         html += `
-        <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-4 space-y-3">
+        <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-3 space-y-2">
           <div class="flex items-start justify-between gap-2">
             <div class="flex-1 min-w-0">
-              <h4 class="font-bold text-white truncate">${p.n || 'Produto'}</h4>
+              <h4 class="font-bold text-white truncate text-sm">${p.n || 'Produto'}</h4>
               <p class="text-xs text-slate-400 truncate">${p.b || ''} • ${p.r || ''}</p>
             </div>
-            <button onclick="removeFromComparison('${p.id}')" class="text-slate-400 hover:text-white text-xs flex items-center gap-1">
-              <span>✕</span>
-              <span>Remover</span>
-            </button>
+            <button onclick="removeFromComparison('${p.id}')" title="Remover" class="text-slate-400 hover:text-white text-lg">✕</button>
           </div>
           <div class="flex items-center gap-2">
-            <span class="text-xl font-black px-2 py-1 rounded-lg ${tierClass}">${scoreDisplay}</span>
+            <span class="text-lg font-black px-2 py-1 rounded-lg ${tierClass}">${scoreDisplay}</span>
             <span class="text-xs text-slate-400">VR: ${vrDisplay}</span>
           </div>
-          <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Detalhe do Cálculo</div>
-          <div class="text-xs">${breakdownItems}</div>
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1">Detalhe do Cálculo</div>
+          <div class="text-xs max-h-[200px] overflow-y-auto">${breakdownItems}</div>
         </div>
         `;
       }
@@ -1389,7 +1386,7 @@
         </div>
         <button onclick="closeComparisonModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2">✕</button>
       </div>
-      <div id="comparisonContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div id="comparisonContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
       </div>
     </div>
   </div>

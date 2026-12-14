@@ -116,7 +116,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.040149+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.985076+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -243,7 +243,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.042488+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.987429+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -370,7 +370,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.042639+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.987578+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -497,7 +497,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.043223+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.988156+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -631,7 +631,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.043779+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.988680+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -769,7 +769,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.044073+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.988959+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -899,7 +899,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.044334+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.989221+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -935,7 +935,7 @@
     "raw_classification": "Completo",
     "formulation_id": "catit_cuisine_pate_tuna_sardine_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.044595+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.989496+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1061,7 +1061,7 @@
     "raw_classification": "Completo",
     "formulation_id": "catit_cuisine_pate_chicken_liver_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.044722+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.989622+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1191,7 +1191,7 @@
     "raw_classification": "Completo",
     "formulation_id": "naturo_wet_grain_free_salmao",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.044864+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.989763+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1317,7 +1317,7 @@
     "raw_classification": "Completo",
     "formulation_id": "weego_wet_esterilizado_salmao",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.045534+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.990382+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1537,7 +1537,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.045709+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.990537+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -1663,7 +1663,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.045993+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.990796+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -1789,7 +1789,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.046279+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.991066+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -1914,7 +1914,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.046482+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.991245+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -2039,7 +2039,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.046668+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.991418+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -2164,7 +2164,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.046845+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.991594+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -2199,7 +2199,7 @@
     "raw_classification": "Completo",
     "formulation_id": "catit_cuisine_stew_beef_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.046980+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.991730+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2329,7 +2329,7 @@
     "raw_classification": "Completo",
     "formulation_id": "catit_cuisine_stew_chicken_pumpkin_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.047103+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.991853+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2549,7 +2549,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.047263+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.992010+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -2674,7 +2674,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.047441+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.992186+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -2799,7 +2799,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.047625+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.992363+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -2924,7 +2924,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.047808+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.992538+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3049,7 +3049,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.047995+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.992714+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3174,7 +3174,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.048182+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.992888+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3303,7 +3303,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.048389+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.993062+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3433,7 +3433,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.048715+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.993326+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3556,7 +3556,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.049422+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.994010+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3679,7 +3679,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.049612+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.994199+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3802,7 +3802,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.049787+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.994374+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -3831,7 +3831,7 @@
     "raw_classification": "Completo",
     "formulation_id": "catit_cuisine_mousse_fish_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.049924+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.994504+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -4039,7 +4039,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.050101+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.994667+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -4177,7 +4177,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.050937+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.995369+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -4303,7 +4303,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.051399+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.995778+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -4437,7 +4437,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.051700+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.995967+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -4473,7 +4473,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_delicias_peixe_oceano_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.052025+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.996182+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -4689,7 +4689,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.052215+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.996341+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -4804,7 +4804,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.052421+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:44.996525+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -5682,7 +5682,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_duo_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.056197+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.000034+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -5812,7 +5812,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_vaca_tomate_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.056319+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.000149+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -5942,7 +5942,7 @@
     "raw_classification": "Completo",
     "formulation_id": "vitakraft_poesie_terrina_salmao_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.056439+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.000265+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -6072,7 +6072,7 @@
     "raw_classification": "Completo",
     "formulation_id": "vitakraft_poesie_terrina_frango_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.056567+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.000388+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -6546,7 +6546,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_junior_veal_mousse_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.058318+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.001940+00:00",
     "classification": "Completo",
     "formulation_notes": "Kitten formula with elevated protein and fat for growth. Contains taurine for eye and heart development.",
     "has_material_conflict": false,
@@ -6676,7 +6676,7 @@
     "raw_classification": "Completo",
     "formulation_id": "vitakraft_poesie_delice_peru_salmao_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.058473+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.002056+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7885,7 +7885,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_delicias_suculentas_frango_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.062796+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.006323+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -8130,7 +8130,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_frango_cenouras_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.063374+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.006910+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9616,7 +9616,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_senior",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.069146+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.012107+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -9749,7 +9749,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_junior_esterilizado",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.069545+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.012222+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -10501,7 +10501,7 @@
     "raw_classification": "Completo",
     "formulation_id": "sheba_terrina_galinha_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.071919+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.014600+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11733,7 +11733,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_hairball",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.076643+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.019211+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11866,7 +11866,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_urinario",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.076769+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.019329+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -11999,7 +11999,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_peixe",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.076886+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.019452+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -12132,7 +12132,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_peixe",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.077103+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.019668+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -12265,7 +12265,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_urinario",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.077217+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.019793+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -12652,7 +12652,7 @@
     "raw_classification": "Completo",
     "formulation_id": "sheba_terrina_salmao_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.078284+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.020818+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -12908,7 +12908,7 @@
     "raw_classification": "Completo",
     "formulation_id": "uppy_natur_wet_frango_pato",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.079176+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.021653+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -13037,7 +13037,7 @@
     "raw_classification": "Completo",
     "formulation_id": "uppy_natur_wet_peru_vaca",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.079574+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.022025+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -14908,7 +14908,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_selecao_peixe_gelatina",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.087055+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.028997+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15041,7 +15041,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_adulto_carne",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.087458+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.029342+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15174,7 +15174,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_adulto_peixe",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.087851+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.029726+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15307,7 +15307,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_adulto_peixe",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.088190+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.030067+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15440,7 +15440,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_selecao_peixe_gelatina",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.088313+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.030184+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15811,7 +15811,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_adulto_peixe",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.089704+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.031487+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -15944,7 +15944,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_adulto_carne",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.090051+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.031860+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -22466,7 +22466,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_apetite_dificil",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.115458+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.056483+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23714,7 +23714,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_nature_wet_vaca_peru",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.120260+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.060995+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23851,7 +23851,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_frango_peru",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.120425+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061124+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -23988,7 +23988,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_salmao",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.120571+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061278+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24125,7 +24125,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_vaca",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.120719+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061422+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24262,7 +24262,7 @@
     "raw_classification": "Completo",
     "formulation_id": "ultima_wet_esterilizado_frango_peru",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.120843+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061534+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24399,7 +24399,7 @@
     "raw_classification": "Completo",
     "formulation_id": "perfect_fit_wet_sterilised_pescada_salmao",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.120982+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061678+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24536,7 +24536,7 @@
     "raw_classification": "Completo",
     "formulation_id": "perfect_fit_wet_esterilizado_sensitive",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.121119+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061826+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -24673,7 +24673,7 @@
     "raw_classification": "Completo",
     "formulation_id": "perfect_fit_wet_esterilizado_sensitive",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.121263+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.061960+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26012,7 +26012,7 @@
     "raw_classification": "Completo",
     "formulation_id": "sheba_delicias_do_dia_aves_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.126324+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.066911+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26534,7 +26534,7 @@
     "raw_classification": "Completo",
     "formulation_id": "sheba_wet_adulto_peru",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.128104+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.068635+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26663,7 +26663,7 @@
     "raw_classification": "Completo",
     "formulation_id": "sheba_wet_adulto_peru",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.128471+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.068986+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -26919,7 +26919,7 @@
     "raw_classification": "Completo",
     "formulation_id": "whiskas_wet_selecao_carnes_molho",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:07:48.129137+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.069618+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -27762,7 +27762,7 @@
     "fat": null,
     "score_breakdown": [],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.132017+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.072366+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -27862,7 +27862,7 @@
     "fat": null,
     "score_breakdown": [],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.135357+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.075303+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -27962,7 +27962,7 @@
     "fat": null,
     "score_breakdown": [],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.135693+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.075624+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -28062,7 +28062,7 @@
     "fat": null,
     "score_breakdown": [],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.136008+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.075933+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
@@ -28162,7 +28162,7 @@
     "fat": null,
     "score_breakdown": [],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:07:48.136345+00:00",
+    "reconciliation_timestamp": "2026-12-14T21:12:45.076233+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "continente",
