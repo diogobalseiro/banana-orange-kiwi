@@ -22,11 +22,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -42,23 +37,16 @@ jobs:
 
       - name: Run Catalog Scraper & Site Rebuilder
         run: |
-          python refresh.py --retailer continente --type ${{ github.event.inputs.category || 'all' }}
+          python refresh.py --retailer all --type ${{ github.event.inputs.category || 'all' }} --skip-scrape
 
       - name: Commit & Push Updated Data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/ index.html
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: refresh cat food catalog data" && git push)
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          if ! git diff --quiet && ! git diff --staged --quiet; then
+            git commit -m "chore: refresh cat food catalog data"
+            git push
+          else
+            echo "No changes to commit"
+          fi
