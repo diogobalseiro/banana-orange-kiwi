@@ -2060,8 +2060,198 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-hipoalergenica-sem-cereais-frango-uppy-nutri-7391320.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_esterilizado_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "467656",
+    "n": "Ração para Gato Adulto Esterilizado Hipoalergénica Sem Cereais Frango Uppy Nutri",
+    "b": "Uppy Nutri",
+    "p": 6.29,
+    "pkg": 7.86,
+    "fi": "Frango (54%) (Frango fresco 26%, Proteína de frango desidratada 26%, Proteína de frango hidrolisada 2%)",
+    "fresh": true,
+    "meat_pct": 54,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 114,
+    "vr": 14.5,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 15.0,
+    "fib": 2.8,
+    "ash": 7.5,
+    "carb": 30.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (54%)",
+        18
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos equilibrados (30.7%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-hipoalergenica-sem-cereais-frango-uppy-nutri-7391318.html",
+    "r": "Continente",
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_esterilizado_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7391318",
+    "n": "Ração para Gato Adulto Esterilizado Hipoalergénica Sem Cereais Frango Uppy Nutri",
+    "b": "Uppy Nutri",
+    "p": 6.29,
+    "pkg": 7.86,
+    "fi": "Frango (54%) (Frango fresco 26%, Proteína de frango desidratada 26%, Proteína de frango hidrolisada 2%)",
+    "fresh": true,
+    "meat_pct": 54,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 114,
+    "vr": 14.5,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 15.0,
+    "fib": 2.8,
+    "ash": 7.5,
+    "carb": 30.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (54%)",
+        18
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos equilibrados (30.7%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-hipoalergenica-sem-cereais-frango-uppy-nutri-7391318.html",
+    "r": "Continente",
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_esterilizado_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -2243,196 +2433,6 @@
     "conf": false
   },
   {
-    "id": "467656",
-    "n": "Ração para Gato Adulto Esterilizado Hipoalergénica Sem Cereais Frango Uppy Nutri",
-    "b": "Uppy Nutri",
-    "p": 6.29,
-    "pkg": 7.86,
-    "fi": "Frango (54%) (frango fresco 26%, proteína de frango desidratada 26%, proteína de frango hidrolisada 2%)",
-    "fresh": true,
-    "meat_pct": 54,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 102,
-    "vr": 12.98,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 12.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 32.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (54%)",
-        18
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (12.0%)",
-        18
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 32.5%)",
-        -36
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-hipoalergenica-sem-cereais-frango-uppy-nutri-7391318.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7391318",
-    "n": "Ração para Gato Adulto Esterilizado Hipoalergénica Sem Cereais Frango Uppy Nutri",
-    "b": "Uppy Nutri",
-    "p": 6.29,
-    "pkg": 7.86,
-    "fi": "Frango (54%) (frango fresco 26%, proteína de frango desidratada 26%, proteína de frango hidrolisada 2%)",
-    "fresh": true,
-    "meat_pct": 54,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 102,
-    "vr": 12.98,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 12.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 32.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (54%)",
-        18
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (12.0%)",
-        18
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 32.5%)",
-        -36
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-hipoalergenica-sem-cereais-frango-uppy-nutri-7391318.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "8060934",
     "n": "Ração para Gato Gastrointestinal Natural Greatness",
     "b": "Natural Greatness",
@@ -2599,6 +2599,101 @@
     "conf": false
   },
   {
+    "id": "7153195",
+    "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
+    "b": "Uppy Nutri",
+    "p": 18.49,
+    "pkg": 6.16,
+    "fi": "Frango (57%) (Farinha de frango 29%, Frango fresco 26%, Proteína de frango hidrolisada 2%)",
+    "fresh": true,
+    "meat_pct": 57,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 99,
+    "vr": 16.07,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 15.0,
+    "fib": 2.8,
+    "ash": 7.5,
+    "carb": 30.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (57%)",
+        18
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos equilibrados (30.7%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ],
+      [
+        "Complexidade (20 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-7153195.html",
+    "r": "Continente",
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "8289762",
     "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
     "b": "Uppy Nutri",
@@ -2689,8 +2784,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-8289762.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -2781,6 +2876,196 @@
     "u": "https://www.continente.pt/produto/racao-para-gato-quinta-harper-bone-7830232.html",
     "r": "Continente",
     "fid": "harper_bone_quinta_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "467655",
+    "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
+    "b": "Uppy Nutri",
+    "p": 6.29,
+    "pkg": 7.86,
+    "fi": "Frango (57%) (Farinha de frango 29%, Frango fresco 26%, Proteína de frango hidrolisada 2%)",
+    "fresh": true,
+    "meat_pct": 57,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 99,
+    "vr": 12.6,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 15.0,
+    "fib": 2.8,
+    "ash": 7.5,
+    "carb": 30.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (57%)",
+        18
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos equilibrados (30.7%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ],
+      [
+        "Complexidade (20 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-7153196.html",
+    "r": "Continente",
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7153196",
+    "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
+    "b": "Uppy Nutri",
+    "p": 6.29,
+    "pkg": 7.86,
+    "fi": "Frango (57%) (Farinha de frango 29%, Frango fresco 26%, Proteína de frango hidrolisada 2%)",
+    "fresh": true,
+    "meat_pct": 57,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 99,
+    "vr": 12.6,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 36.0,
+    "fat": 15.0,
+    "fib": 2.8,
+    "ash": 7.5,
+    "carb": 30.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (57%)",
+        18
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos equilibrados (30.7%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.8%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ],
+      [
+        "Complexidade (20 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-7153196.html",
+    "r": "Continente",
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
     "rec": true,
     "conf": false
   },
@@ -3239,281 +3524,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-trato-urinario-salmao-continente-pet-care-8607742.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7153195",
-    "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
-    "b": "Uppy Nutri",
-    "p": 18.49,
-    "pkg": 6.16,
-    "fi": "Frango (57%) (farinha de frango 29%, frango fresco* 26%, proteínas de frango hidrolisadas 2%)",
-    "fresh": true,
-    "meat_pct": 57,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 90,
-    "vr": 14.61,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 15.0,
-    "fib": 2.8,
-    "ash": 7.5,
-    "carb": 30.2,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (57%)",
-        18
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura acima do ideal (>13%: 15.0%)",
-        -18
-      ],
-      [
-        "Hidratos equilibrados (30.2%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ],
-      [
-        "Complexidade (20 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-7153195.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "467655",
-    "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
-    "b": "Uppy Nutri",
-    "p": 6.29,
-    "pkg": 7.86,
-    "fi": "Frango (57%) (farinha de frango 29%, frango fresco* 26%, proteínas de frango hidrolisadas 2%)",
-    "fresh": true,
-    "meat_pct": 57,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 90,
-    "vr": 11.45,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 15.0,
-    "fib": 2.8,
-    "ash": 7.5,
-    "carb": 30.2,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (57%)",
-        18
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura acima do ideal (>13%: 15.0%)",
-        -18
-      ],
-      [
-        "Hidratos equilibrados (30.2%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ],
-      [
-        "Complexidade (20 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-7153196.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7153196",
-    "n": "Ração para Gato Adulto Hipoalergénica Sem Cereais Frango Uppy Nutri",
-    "b": "Uppy Nutri",
-    "p": 6.29,
-    "pkg": 7.86,
-    "fi": "Frango (57%) (farinha de frango 29%, frango fresco* 26%, proteínas de frango hidrolisadas 2%)",
-    "fresh": true,
-    "meat_pct": 57,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 90,
-    "vr": 11.45,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 36.0,
-    "fat": 15.0,
-    "fib": 2.8,
-    "ash": 7.5,
-    "carb": 30.2,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (57%)",
-        18
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura acima do ideal (>13%: 15.0%)",
-        -18
-      ],
-      [
-        "Hidratos equilibrados (30.2%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.8%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ],
-      [
-        "Complexidade (20 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-hipoalergenica-sem-cereais-frango-uppy-nutri-7153196.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_care_ra_o_para_gato_adulto_trato_urin_rio_salm_o_continente_pet_care",
+    "rec": true,
     "conf": false
   },
   {
@@ -3611,8 +3623,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-pacifica-acana-6068505.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_pacifica_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -3710,8 +3722,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-pacifica-acana-6068499.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_pacifica_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -3809,8 +3821,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-pacifica-acana-6068479.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_pacifica_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -3908,8 +3920,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-pacifica-acana-6068479.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_pacifica_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -3995,8 +4007,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-sem-cereais-salmao-affinity-ultima-nature-8857534.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "affinity_ultima_nature_ra_o_para_gato_adulto_esterilizado_sem_cereais_salm_o_affinity_ultima_nature",
+    "rec": true,
     "conf": false
   },
   {
@@ -4098,8 +4110,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-grasslands-acana-7306698.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_grasslands_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4201,8 +4213,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-grasslands-acana-7306697.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_grasslands_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4304,8 +4316,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-grasslands-acana-6068481.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_grasslands_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4403,8 +4415,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-indoor-entree-acana-7306932.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_indoor_entr_e_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4502,8 +4514,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-indoor-entree-acana-7306931.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_indoor_entr_e_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4601,8 +4613,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-indoor-entree-acana-7306931.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_indoor_entr_e_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4692,8 +4704,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-esterilizado-sem-cereais-salmao-uppy-nutri-7391348.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_esterilizado_sem_cereais_salm_o_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -4783,8 +4795,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-sem-cereais-salmao-uppy-nutri-7391341.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_esterilizado_sem_cereais_salm_o_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -4874,8 +4886,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-sem-cereais-salmao-uppy-nutri-7391341.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_adulto_esterilizado_sem_cereais_salm_o_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -5048,8 +5060,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-hipoalergenica-sem-cereais-frango-uppy-nutri-7153193.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_j_nior_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -5135,8 +5147,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-hipoalergenica-sem-cereais-frango-uppy-nutri-7153193.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_ra_o_para_gato_j_nior_hipoalerg_nica_sem_cereais_frango_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -5305,8 +5317,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-esterilizado-oceano-harper-bone-7830233.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "harper_bone_ra_o_para_gato_esterilizado_oceano_harper_bone",
+    "rec": true,
     "conf": false
   },
   {
@@ -5408,8 +5420,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-wild-prairie-acana-7288346.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_wild_prairie_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -5511,8 +5523,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-wild-prairie-acana-6068498.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_wild_prairie_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -5614,8 +5626,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-wild-prairie-acana-6068498.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_wild_prairie_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -5717,8 +5729,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-wild-prairie-acana-7306678.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_wild_prairie_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -6452,8 +6464,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-first-feast-acana-7306909.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_j_nior_first_feast_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -6555,8 +6567,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-first-feast-acana-7306908.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_j_nior_first_feast_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -6658,8 +6670,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-first-feast-acana-7306908.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_j_nior_first_feast_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -6741,8 +6753,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-high-protein-salmao-purina-one-8821615.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_high_protein_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -7144,8 +7156,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-senior-frango-continente-pet-premium-8607737.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_premium_ra_o_para_gato_s_nior_frango_continente_pet_premium",
+    "rec": true,
     "conf": false
   },
   {
@@ -7227,8 +7239,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-continente-pet-premium-8607605.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_premium_ra_o_para_gato_j_nior_salm_o_continente_pet_premium",
+    "rec": true,
     "conf": false
   },
   {

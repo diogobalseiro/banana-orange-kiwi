@@ -57,8 +57,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-dark-filetes-frango-e-presunto-schesir-7995554.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_dark_filetes_frango_e_presunto_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -119,8 +119,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-dark-filetes-frango-e-carne-schesir-7995552.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_dark_filetes_frango_e_carne_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -181,8 +181,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-dark-filetes-frango-e-ovo-schesir-7995551.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_dark_filetes_frango_e_ovo_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -243,8 +243,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-senior-frango-naturo-8716839.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "naturo_comida_h_mida_para_gato_s_nior_frango_naturo",
+    "rec": true,
     "conf": false
   },
   {
@@ -305,8 +305,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-junior-frango-naturo-8716837.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "naturo_comida_h_mida_para_gato_j_nior_frango_naturo",
+    "rec": true,
     "conf": false
   },
   {
@@ -371,8 +371,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-frango-naturo-8716841.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "naturo_comida_h_mida_para_gato_adulto_frango_naturo",
+    "rec": true,
     "conf": false
   },
   {
@@ -429,8 +429,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-atum-naturo-8716840.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "naturo_comida_h_mida_para_gato_adulto_atum_naturo",
+    "rec": true,
     "conf": false
   },
   {
@@ -707,8 +707,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-tasty-cuts-frango-lilys-kitchen-7757497.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "lilys_kitchen_comida_h_mida_para_gato_adulto_tasty_cuts_frango_lilys_kitchen",
+    "rec": true,
     "conf": false
   },
   {
@@ -761,8 +761,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-sem-cereais-frango-e-truta-saquetas-smaak-8375396.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "smaak_comida_h_mida_para_gato_adulto_sem_cereais_frango_e_truta_saquetas_smaak",
+    "rec": true,
     "conf": false
   },
   {
@@ -815,8 +815,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-atum-classico-kit-cat-9013867.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_atum_cl_ssico_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -869,8 +869,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-frango-e-salmao-kit-cat-9013937.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_frango_e_salm_o_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -923,8 +923,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-atum-e-camarao-kit-cat-9013914.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_atum_e_camar_o_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -977,8 +977,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-frango-e-marisco-kit-cat-9013862.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_frango_e_marisco_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1147,8 +1147,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-frango-classico-kit-cat-9013841.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_frango_cl_ssico_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1201,8 +1201,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-gravy-frango-e-atum-kit-cat-9013905.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_gravy_frango_e_atum_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-gravy-frango-e-salmao-kit-cat-9013906.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_gravy_frango_e_salm_o_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1309,8 +1309,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-gravy-frango-e-vaca-kit-cat-9013933.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_gravy_frango_e_vaca_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1363,8 +1363,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-gravy-atum-classico-kit-cat-9013869.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_gravy_atum_cl_ssico_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1417,8 +1417,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-gravy-frango-classico-kit-cat-9013930.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "kit_cat_comida_h_mida_para_gato_gravy_frango_cl_ssico_kit_cat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1475,8 +1475,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-junior-sem-cereais-frango-saquetas-smaak-8375398.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "smaak_comida_h_mida_para_gato_j_nior_sem_cereais_frango_saquetas_smaak",
+    "rec": true,
     "conf": false
   },
   {
@@ -1533,8 +1533,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-frango-com-carne-em-caldo-schesir-8547068.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_adulto_frango_com_carne_em_caldo_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -1591,8 +1591,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-frango-e-robalo-gelatina-schesir-8547065.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_adulto_frango_e_robalo_gelatina_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -1649,8 +1649,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-atum-e-lulas-schesir-8492394.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_adulto_atum_e_lulas_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -1707,8 +1707,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-atum-e-charuteiro-schesir-8492404.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_atum_e_charuteiro_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -1807,8 +1807,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-tasty-cuts-lilys-kitchen-7757500.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "lilys_kitchen_comida_h_mida_para_gato_adulto_tasty_cuts_lilys_kitchen",
+    "rec": true,
     "conf": false
   },
   {
@@ -1873,8 +1873,8 @@
     ],
     "u": "https://www.continente.pt/produto/alimento-humido-para-gato-adulto-esterilizado-frango-e-salmao-uppy-nutri-8290069.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_nutri_alimento_h_mido_para_gato_adulto_esterilizado_frango_e_salm_o_uppy_nutri",
+    "rec": true,
     "conf": false
   },
   {
@@ -1927,8 +1927,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-tasty-cuts-peixe-lilys-kitchen-7757496.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "lilys_kitchen_comida_h_mida_para_gato_adulto_tasty_cuts_peixe_lilys_kitchen",
+    "rec": true,
     "conf": false
   },
   {
@@ -1989,8 +1989,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-esterilizado-sem-cereais-frango-saquetas-smaak-8375249.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "smaak_comida_h_mida_para_gato_adulto_esterilizado_sem_cereais_frango_saquetas_smaak",
+    "rec": true,
     "conf": false
   },
   {
@@ -2054,7 +2054,7 @@
     "p": 1.79,
     "pkg": 25.57,
     "c": "Completo",
-    "fi": "Atum: 51% Algas (Porphyra Spp): 0,2% Arroz: 1,5%.",
+    "fi": "Atum: 51% Algas (Porphyra Spp): 0,2% Arroz: 1,5%",
     "k": false,
     "t": "Classificado",
     "s": 21,
@@ -2097,8 +2097,8 @@
     ],
     "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-atum-e-algas-schesir-8465225.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_comida_h_mida_para_gato_adulto_atum_e_algas_schesir",
+    "rec": true,
     "conf": false
   },
   {
@@ -2147,8 +2147,8 @@
     ],
     "u": "https://www.continente.pt/produto/snack-sopa-para-gato-frango-cenoura-e-abobora-saquetas-schesir-8492345.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_snack_sopa_para_gato_frango_cenoura_e_ab_bora_saquetas_schesir",
+    "rec": true,
     "conf": false
   },
   {

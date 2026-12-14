@@ -61,8 +61,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/menus_duo/565077?activeVariant=565077.6",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_classic_meat_menu_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -127,8 +127,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/single_protein/977362?activeVariant=977362.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_single_protein_adult_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -185,8 +185,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/feringa_packs_economicos/1331873?activeVariant=1331873.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_kitten_24_x_200_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -243,8 +243,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/kitten/565076?activeVariant=565076.7",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_kitten_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -301,8 +301,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/kitten/565076?activeVariant=565076.9",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_kitten_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -367,380 +367,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/kattovit/convalescencia_recuperacao/435815?activeVariant=435815.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "1359284_4037934",
-    "n": "Animonda Carny Adult 12 x 800 g - Pack económico",
-    "b": "Animonda Carny",
-    "p": 48.99,
-    "pkg": 5.1,
-    "c": "Completo",
-    "fi": "Cocktail de carne: vaca (30 %, pulmão, carne, coração, rins e úbere )",
-    "k": false,
-    "t": "Classificado",
-    "s": 153,
-    "vr": 30.0,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 100,
-    "prot": 11.5,
-    "fat": 5.5,
-    "carb": 10.0,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor muito alto de carne (100%)",
-        66
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (54.8%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (26.2%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (10.0%)",
-        30
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/1359284?activeVariant=1359284.1",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "1359284_4037914",
-    "n": "Animonda Carny Adult 12 x 800 g - Pack económico",
-    "b": "Animonda Carny",
-    "p": 52.99,
-    "pkg": 5.52,
-    "c": "Completo",
-    "fi": "Cocktail de carne: vaca (30 %, pulmão, carne, coração, rins e úbere )",
-    "k": false,
-    "t": "Classificado",
-    "s": 153,
-    "vr": 27.72,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 100,
-    "prot": 11.5,
-    "fat": 5.5,
-    "carb": 10.0,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor muito alto de carne (100%)",
-        66
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (54.8%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (26.2%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (10.0%)",
-        30
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/1359284?activeVariant=1359284.2",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "1359284_4037933",
-    "n": "Animonda Carny Adult 12 x 800 g - Pack económico",
-    "b": "Animonda Carny",
-    "p": 52.99,
-    "pkg": 5.52,
-    "c": "Completo",
-    "fi": "Cocktail de carne: vaca (30 %, pulmão, carne, coração, rins e úbere )",
-    "k": false,
-    "t": "Classificado",
-    "s": 153,
-    "vr": 27.72,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 100,
-    "prot": 11.5,
-    "fat": 5.5,
-    "carb": 10.0,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor muito alto de carne (100%)",
-        66
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (54.8%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (26.2%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (10.0%)",
-        30
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/1359284?activeVariant=1359284.0",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "432263_2495453",
-    "n": "animonda vom Feinsten Adult 6 x 100 g",
-    "b": "Animonda Vom Feinsten",
-    "p": 8.29,
-    "pkg": 13.82,
-    "c": "Completo",
-    "fi": "63% de carne e derivados (vaca, aves, porco, 8% corações de peru)",
-    "k": false,
-    "t": "Classificado",
-    "s": 153,
-    "vr": 11.07,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 63,
-    "prot": 11.0,
-    "fat": 5.0,
-    "carb": 5.8,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor elevado de carne (63%)",
-        45
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB excelente (57.9%)",
-        36
-      ],
-      [
-        "Gordura DMB baixa/moderada (26.3%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (5.8%)",
-        30
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_vom_feinsten_tarrina/432263?activeVariant=432263.8",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "432263_2495390",
-    "n": "animonda vom Feinsten Adult 6 x 100 g",
-    "b": "Animonda Vom Feinsten",
-    "p": 8.29,
-    "pkg": 13.82,
-    "c": "Completo",
-    "fi": "63% de carne e derivados (vaca, aves, porco, 8% corações de peru)",
-    "k": false,
-    "t": "Classificado",
-    "s": 153,
-    "vr": 11.07,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 63,
-    "prot": 11.0,
-    "fat": 5.0,
-    "carb": 5.8,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor elevado de carne (63%)",
-        45
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB excelente (57.9%)",
-        36
-      ],
-      [
-        "Gordura DMB baixa/moderada (26.3%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (5.8%)",
-        30
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_vom_feinsten_tarrina/432263?activeVariant=432263.10",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "432263_2735700",
-    "n": "animonda vom Feinsten Adult 6 x 100 g",
-    "b": "Animonda Vom Feinsten",
-    "p": 8.29,
-    "pkg": 13.82,
-    "c": "Completo",
-    "fi": "63% de carne e derivados (vaca, aves, porco, 8% corações de peru)",
-    "k": false,
-    "t": "Classificado",
-    "s": 153,
-    "vr": 11.07,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 63,
-    "prot": 11.0,
-    "fat": 5.0,
-    "carb": 5.8,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor elevado de carne (63%)",
-        45
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB excelente (57.9%)",
-        36
-      ],
-      [
-        "Gordura DMB baixa/moderada (26.3%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (5.8%)",
-        30
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_vom_feinsten_tarrina/432263?activeVariant=432263.14",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "kattovit_kattovit_revitalizante_em_latas_185_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -801,8 +429,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/purizon_comida_humida/purizon_comida_humida_adult/2225523?activeVariant=2225523.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "purizon_purizon_adult_sterilised_6_x_70_g_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -863,8 +491,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/menus_duo/1247395?activeVariant=1247395.7",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_classic_meat_menu_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -925,8 +553,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/menus_duo/1247395?activeVariant=1247395.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_classic_meat_menu_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -987,8 +615,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/singlemeat/1610014?activeVariant=1610014.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_single_meat_menu_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -1049,8 +677,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/rosies_farm/packs_economicos/1399777?activeVariant=1399777.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "rosie_s_farm_rosie_s_farm_adult_12_x_400_g_para_gatos_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1111,8 +739,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/rosies_farm/packs_economicos/857634?activeVariant=857634.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "rosie_s_farm_rosie_s_farm_adult_32_x_100_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1173,8 +801,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/rosies_farm/rosiesfarm_adult_cat/857716?activeVariant=857716.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "rosie_s_farm_rosie_s_farm_adult_16_x_100_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -1235,8 +863,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/rosies_farm/rosiesfarm_adult_cat/857716?activeVariant=857716.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "rosie_s_farm_rosie_s_farm_adult_16_x_100_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -1297,8 +925,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/rosies_farm/rosiesfarm_adult_cat/857716?activeVariant=857716.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "rosie_s_farm_rosie_s_farm_adult_16_x_100_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -1351,8 +979,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_pure/2223796?activeVariant=2223796.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_pure_24_x_80_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1417,8 +1045,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/1882108?activeVariant=1882108.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_6_x_800_g_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -1483,8 +1111,194 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/singlemeat/1247334?activeVariant=1247334.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_single_meat_menu_6_x_410_g",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1359284_4037934",
+    "n": "Animonda Carny Adult 12 x 800 g - Pack económico",
+    "b": "Animonda Carny",
+    "p": 48.99,
+    "pkg": 5.1,
+    "c": "Completo",
+    "fi": "Cocktail de carne: vaca (30 %, pulmão, carne, coração, rins e úbere )",
+    "k": false,
+    "t": "Classificado",
+    "s": 141,
+    "vr": 27.65,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 100,
+    "prot": 11.5,
+    "fat": 5.5,
+    "carb": 10.0,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor muito alto de carne (100%)",
+        66
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB boa (54.8%)",
+        15
+      ],
+      [
+        "Gordura DMB baixa/moderada (26.2%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (10.0%)",
+        30
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/1359284?activeVariant=1359284.1",
+    "r": "Zooplus",
+    "fid": "animonda_carny_animonda_carny_adult_12_x_800_g_pack_econ_mico",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1359284_4037914",
+    "n": "Animonda Carny Adult 12 x 800 g - Pack económico",
+    "b": "Animonda Carny",
+    "p": 52.99,
+    "pkg": 5.52,
+    "c": "Completo",
+    "fi": "Cocktail de carne: vaca (30 %, pulmão, carne, coração, rins e úbere )",
+    "k": false,
+    "t": "Classificado",
+    "s": 141,
+    "vr": 25.54,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 100,
+    "prot": 11.5,
+    "fat": 5.5,
+    "carb": 10.0,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor muito alto de carne (100%)",
+        66
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB boa (54.8%)",
+        15
+      ],
+      [
+        "Gordura DMB baixa/moderada (26.2%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (10.0%)",
+        30
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/1359284?activeVariant=1359284.2",
+    "r": "Zooplus",
+    "fid": "animonda_carny_animonda_carny_adult_12_x_800_g_pack_econ_mico",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1359284_4037933",
+    "n": "Animonda Carny Adult 12 x 800 g - Pack económico",
+    "b": "Animonda Carny",
+    "p": 52.99,
+    "pkg": 5.52,
+    "c": "Completo",
+    "fi": "Cocktail de carne: vaca (30 %, pulmão, carne, coração, rins e úbere )",
+    "k": false,
+    "t": "Classificado",
+    "s": 141,
+    "vr": 25.54,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 100,
+    "prot": 11.5,
+    "fat": 5.5,
+    "carb": 10.0,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor muito alto de carne (100%)",
+        66
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB boa (54.8%)",
+        15
+      ],
+      [
+        "Gordura DMB baixa/moderada (26.2%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (10.0%)",
+        30
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/1359284?activeVariant=1359284.0",
+    "r": "Zooplus",
+    "fid": "animonda_carny_animonda_carny_adult_12_x_800_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1541,8 +1355,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1975794?activeVariant=1975794.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_24_x_80_g_comida_h_mida_para_gatos_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1599,8 +1413,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1975794?activeVariant=1975794.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_24_x_80_g_comida_h_mida_para_gatos_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1657,8 +1471,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1975794?activeVariant=1975794.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_24_x_80_g_comida_h_mida_para_gatos_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -1715,8 +1529,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1967923?activeVariant=1967923.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_6_x_80_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -1773,8 +1587,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1967923?activeVariant=1967923.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_6_x_80_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -1831,8 +1645,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1967923?activeVariant=1967923.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_6_x_80_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -1889,8 +1703,194 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_bowl/1967923?activeVariant=1967923.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_bowl_6_x_80_g_comida_h_mida_para_gatos",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "432263_2495453",
+    "n": "animonda vom Feinsten Adult 6 x 100 g",
+    "b": "Animonda Vom Feinsten",
+    "p": 8.29,
+    "pkg": 13.82,
+    "c": "Completo",
+    "fi": "63% de carne e derivados (vaca, aves, porco, 8% corações de peru)",
+    "k": false,
+    "t": "Classificado",
+    "s": 141,
+    "vr": 10.2,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 63,
+    "prot": 11.0,
+    "fat": 5.0,
+    "carb": 5.8,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor elevado de carne (63%)",
+        45
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB excelente (57.9%)",
+        36
+      ],
+      [
+        "Gordura DMB baixa/moderada (26.3%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (5.8%)",
+        30
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_vom_feinsten_tarrina/432263?activeVariant=432263.8",
+    "r": "Zooplus",
+    "fid": "animonda_vom_feinsten_animonda_vom_feinsten_adult_6_x_100_g",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "432263_2495390",
+    "n": "animonda vom Feinsten Adult 6 x 100 g",
+    "b": "Animonda Vom Feinsten",
+    "p": 8.29,
+    "pkg": 13.82,
+    "c": "Completo",
+    "fi": "63% de carne e derivados (vaca, aves, porco, 8% corações de peru)",
+    "k": false,
+    "t": "Classificado",
+    "s": 141,
+    "vr": 10.2,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 63,
+    "prot": 11.0,
+    "fat": 5.0,
+    "carb": 5.8,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor elevado de carne (63%)",
+        45
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB excelente (57.9%)",
+        36
+      ],
+      [
+        "Gordura DMB baixa/moderada (26.3%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (5.8%)",
+        30
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_vom_feinsten_tarrina/432263?activeVariant=432263.10",
+    "r": "Zooplus",
+    "fid": "animonda_vom_feinsten_animonda_vom_feinsten_adult_6_x_100_g",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "432263_2735700",
+    "n": "animonda vom Feinsten Adult 6 x 100 g",
+    "b": "Animonda Vom Feinsten",
+    "p": 8.29,
+    "pkg": 13.82,
+    "c": "Completo",
+    "fi": "63% de carne e derivados (vaca, aves, porco, 8% corações de peru)",
+    "k": false,
+    "t": "Classificado",
+    "s": 141,
+    "vr": 10.2,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 63,
+    "prot": 11.0,
+    "fat": 5.0,
+    "carb": 5.8,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor elevado de carne (63%)",
+        45
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB excelente (57.9%)",
+        36
+      ],
+      [
+        "Gordura DMB baixa/moderada (26.3%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (5.8%)",
+        30
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_vom_feinsten_tarrina/432263?activeVariant=432263.14",
+    "r": "Zooplus",
+    "fid": "animonda_vom_feinsten_animonda_vom_feinsten_adult_6_x_100_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -1947,8 +1947,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/435988?activeVariant=435988.21",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_adult_12_x_400_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -2005,8 +2005,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/363108?activeVariant=363108.14",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_adult_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2063,8 +2063,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_senior/2499342?activeVariant=2499342.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_senior_24_x_200_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -2121,8 +2121,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_senior/363110?activeVariant=363110.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_senior_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2179,8 +2179,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/363107?activeVariant=363107.22",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_adult_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2237,8 +2237,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/carny_adult/363107?activeVariant=363107.25",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_adult_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2411,8 +2411,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/wild_freedom_kitten_comidahumida/704013?activeVariant=704013.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_kitten_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2473,8 +2473,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/catz_finefood/purrr/2125205?activeVariant=2125205.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "catz_finefood_catz_finefood_pure_6_x_800_g_750g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2535,8 +2535,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/packs_economicos/868382?activeVariant=868382.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_terrinas_24_x_85_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -2597,8 +2597,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/868381?activeVariant=868381.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_terrinas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2659,8 +2659,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/hfc_complete/1660711?activeVariant=1660711.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_hfc_almo_nature_hfc_complete_6_x_70_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2721,8 +2721,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/hfc_complete/1660711?activeVariant=1660711.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_hfc_almo_nature_hfc_complete_6_x_70_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -2783,8 +2783,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_megapacks/577946?activeVariant=577946.20",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_kitten_12_x_200_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -2845,8 +2845,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_megapacks/577946?activeVariant=577946.14",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_kitten_12_x_200_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -2907,8 +2907,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/animonda_carny_gato/animonda_megapacks/542614?activeVariant=542614.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "animonda_carny_animonda_carny_kitten_12_x_200_g_pack_misto",
+    "rec": true,
     "conf": false
   },
   {
@@ -2973,8 +2973,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/660332?activeVariant=660332.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3039,8 +3039,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/660332?activeVariant=660332.9",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3105,8 +3105,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/660332?activeVariant=660332.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_6_x_400_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3171,8 +3171,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/660331?activeVariant=660331.9",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3237,8 +3237,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/660331?activeVariant=660331.6",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_6_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3303,8 +3303,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/catz_finefood/catz_finefood_latas/687456?activeVariant=687456.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "catz_finefood_catz_finefood_latas_pack_econ_mico_12_x_200_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3365,8 +3365,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/purizon_comida_humida/purizon_comida_humida_adult/1339908?activeVariant=1339908.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "purizon_purizon_adult_6_x_400_g_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -3427,8 +3427,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/purizon_comida_humida/purizon_comida_humida_adult/1919998?activeVariant=1919998.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "purizon_purizon_adult_6_x_70_g_comida_h_mida_para_gatos_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -3485,124 +3485,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/miamor/miamor_latas/436693?activeVariant=436693.6",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "1879596_6591034",
-    "n": "catz finefood Pure Pouch 8 x 85 g",
-    "b": "catz finefood",
-    "p": 18.79,
-    "pkg": 27.63,
-    "c": "Completo",
-    "fi": "Frango: Frango (70%, composto por coração, 15% carne magra, fígado, estômago, pescoço e gordura)",
-    "k": false,
-    "t": "Classificado",
-    "s": 111,
-    "vr": 4.02,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 100,
-    "prot": 10.0,
-    "fat": 7.0,
-    "carb": 12.6,
-    "cb": "10-20% DMB (Moderado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor muito alto de carne (100%)",
-        66
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Fórmula monoproteica",
-        9
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Hidratos DMB moderados (12.6%)",
-        9
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/catz_finefood/purrr/1879596?activeVariant=1879596.6",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "1879596_5057738",
-    "n": "catz finefood Pure Pouch 8 x 85 g",
-    "b": "catz finefood",
-    "p": 18.79,
-    "pkg": 27.63,
-    "c": "Completo",
-    "fi": "Frango: Frango (70%, composto por coração, 15% carne magra, fígado, estômago, pescoço e gordura)",
-    "k": false,
-    "t": "Classificado",
-    "s": 111,
-    "vr": 4.02,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": true,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": 100,
-    "prot": 10.0,
-    "fat": 7.0,
-    "carb": 12.6,
-    "cb": "10-20% DMB (Moderado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Teor muito alto de carne (100%)",
-        66
-      ],
-      [
-        "Contém miudezas nobres",
-        15
-      ],
-      [
-        "Fórmula monoproteica",
-        9
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Hidratos DMB moderados (12.6%)",
-        9
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/catz_finefood/purrr/1879596?activeVariant=1879596.5",
-    "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "miamor_miamor_feine_filets_naturelle_24_x_80_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -3667,8 +3551,124 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/2122903?activeVariant=2122903.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_triple_taste_pouches_8_x_85_g",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1879596_6591034",
+    "n": "catz finefood Pure Pouch 8 x 85 g",
+    "b": "catz finefood",
+    "p": 18.79,
+    "pkg": 27.63,
+    "c": "Completo",
+    "fi": "Frango: Frango (70%, composto por coração, 15% carne magra, fígado, estômago, pescoço e gordura)",
+    "k": false,
+    "t": "Classificado",
+    "s": 102,
+    "vr": 3.69,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": true,
+    "omg": false,
+    "meat_pct": 100,
+    "prot": 10.0,
+    "fat": 7.0,
+    "carb": 12.6,
+    "cb": "10-20% DMB (Moderado)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor muito alto de carne (100%)",
+        66
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Fórmula monoproteica",
+        9
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Hidratos DMB moderados (12.6%)",
+        9
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/catz_finefood/purrr/1879596?activeVariant=1879596.6",
+    "r": "Zooplus",
+    "fid": "catz_finefood_catz_finefood_pure_pouch_8_x_85_g",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1879596_5057738",
+    "n": "catz finefood Pure Pouch 8 x 85 g",
+    "b": "catz finefood",
+    "p": 18.79,
+    "pkg": 27.63,
+    "c": "Completo",
+    "fi": "Frango: Frango (70%, composto por coração, 15% carne magra, fígado, estômago, pescoço e gordura)",
+    "k": false,
+    "t": "Classificado",
+    "s": 102,
+    "vr": 3.69,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": true,
+    "carr": false,
+    "tau": true,
+    "omg": false,
+    "meat_pct": 100,
+    "prot": 10.0,
+    "fat": 7.0,
+    "carb": 12.6,
+    "cb": "10-20% DMB (Moderado)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Teor muito alto de carne (100%)",
+        66
+      ],
+      [
+        "Contém miudezas nobres",
+        15
+      ],
+      [
+        "Fórmula monoproteica",
+        9
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Hidratos DMB moderados (12.6%)",
+        9
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/catz_finefood/purrr/1879596?activeVariant=1879596.5",
+    "r": "Zooplus",
+    "fid": "catz_finefood_catz_finefood_pure_pouch_8_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3729,8 +3729,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/packs_economicos/660303?activeVariant=660303.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_12_x_200_g_pack_econ_mico",
+    "rec": true,
     "conf": false
   },
   {
@@ -3791,8 +3791,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/wild_freedom_senior/961782?activeVariant=961782.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_senior_wild_hills_pato_e_frango",
+    "rec": true,
     "conf": false
   },
   {
@@ -3857,8 +3857,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3923,8 +3923,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.9",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -3989,8 +3989,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.7",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4055,8 +4055,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4121,8 +4121,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.10",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4187,8 +4187,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.11",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4253,8 +4253,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.6",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4319,8 +4319,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4385,8 +4385,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4451,8 +4451,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.12",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4517,8 +4517,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4583,8 +4583,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4649,8 +4649,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314704?activeVariant=2314704.8",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_em_latas_6_x_85_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4707,8 +4707,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/feringa/feringa_terrinas/708153?activeVariant=708153.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "feringa_feringa_classic_meat_menu_em_terrinas_6_x_100_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -4769,8 +4769,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/1882103?activeVariant=1882103.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_sterilised_6_x_200_g_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -4831,8 +4831,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314859?activeVariant=2314859.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_6_x_140_g_em_latas",
+    "rec": true,
     "conf": false
   },
   {
@@ -4893,8 +4893,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314859?activeVariant=2314859.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_6_x_140_g_em_latas",
+    "rec": true,
     "conf": false
   },
   {
@@ -4955,8 +4955,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314859?activeVariant=2314859.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_6_x_140_g_em_latas",
+    "rec": true,
     "conf": false
   },
   {
@@ -5017,8 +5017,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314859?activeVariant=2314859.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_6_x_140_g_em_latas",
+    "rec": true,
     "conf": false
   },
   {
@@ -5079,8 +5079,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314859?activeVariant=2314859.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_6_x_140_g_em_latas",
+    "rec": true,
     "conf": false
   },
   {
@@ -5141,8 +5141,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/schesir/schesir_pequeno/2314859?activeVariant=2314859.4",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "schesir_schesir_complete_nutrition_filete_em_gelatina_6_x_140_g_em_latas",
+    "rec": true,
     "conf": false
   },
   {
@@ -5319,8 +5319,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/concept_for_life_veterinary_diet_gato_humida/concept_for_life_veterinary_diet_alergias/1784909?activeVariant=1784909.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "concept_for_life_vet_concept_for_life_veterinary_diet_hypoallergenic_com_salm_o_em_saquetas",
+    "rec": true,
     "conf": false
   },
   {
@@ -5439,8 +5439,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/concept_for_life_veterinary_diet_gato_humida/concept_for_life_veterinary_diet_gastrointestinal/739401?activeVariant=739401.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "concept_for_life_vet_concept_for_life_veterinary_diet_gastrointestinal",
+    "rec": true,
     "conf": false
   },
   {
@@ -5450,7 +5450,7 @@
     "p": 13.49,
     "pkg": 13.23,
     "c": "Completo",
-    "fi": "Concept for Life Veterinary Diet Gastrointestinal é um alimento dietético completo para gatos. Composição : 58 % composto por corações de peru",
+    "fi": "Concept for Life Veterinary Diet Gastrointestinal é um alimento dietético completo para gatos adultos. Composição: 58 % composto por corações de peru",
     "k": false,
     "t": "Classificado",
     "s": 66,
@@ -5497,8 +5497,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/concept_for_life_veterinary_diet_gato_humida/concept_for_life_veterinary_diet_gastrointestinal/1739266?activeVariant=1739266.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "concept_for_life_vet_concept_for_life_veterinary_diet_gastrointestinal",
+    "rec": true,
     "conf": false
   },
   {
@@ -5555,8 +5555,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/2221391?activeVariant=2221391.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_red_6_x_400_g_receita_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -5613,8 +5613,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/wild_freedom_humida/adult/2221516?activeVariant=2221516.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "wild_freedom_wild_freedom_adult_red_6_x_200_g_receita_sem_cereais",
+    "rec": true,
     "conf": false
   },
   {
@@ -5675,8 +5675,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/concept_for_life_veterinary_diet_gato_humida/renal/1739261?activeVariant=1739261.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "concept_for_life_vet_concept_for_life_veterinary_diet_renal_com_frango_em_saquetas_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -5729,8 +5729,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/bozita_humido_gato/tetra_recart/363132?activeVariant=363132.15",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "bozita_bozita_tetra_peda_os_em_molho_6_x_370_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -5787,8 +5787,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_classico/1101197?activeVariant=1101197.0",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_hfc_almo_nature_hfc_natural_light_4_x_50_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -5845,8 +5845,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_classico/1101197?activeVariant=1101197.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_hfc_almo_nature_hfc_natural_light_4_x_50_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -5903,8 +5903,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_original/363145?activeVariant=363145.8",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_original_em_gelatina_6_x_170_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -5961,8 +5961,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/cosma/cosma_original/363145?activeVariant=363145.12",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "cosma_cosma_original_em_gelatina_6_x_170_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -6159,8 +6159,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/natures_variety/2336232?activeVariant=2336232.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "nature_s_variety_nature_s_variety_kitten_bites_em_molho_28_x_70_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -6217,8 +6217,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_classico/363091?activeVariant=363091.7",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_hfc_almo_nature_hfc_6_x_280_g",
+    "rec": true,
     "conf": false
   },
   {
@@ -6275,8 +6275,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.1",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -6333,8 +6333,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.3",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -6391,8 +6391,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.19",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -6449,8 +6449,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.2",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -6507,8 +6507,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.5",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -6565,8 +6565,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.25",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {
@@ -6623,8 +6623,8 @@
     ],
     "u": "https://www.zooplus.pt/shop/gato/enlatados_gato/almonature_humidos/almonature_legend/1631703?activeVariant=1631703.7",
     "r": "Zooplus",
-    "fid": null,
-    "rec": false,
+    "fid": "almo_nature_70g_almo_nature_6_x_70_g_comida_h_mida_para_gatos",
+    "rec": true,
     "conf": false
   },
   {

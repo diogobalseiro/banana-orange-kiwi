@@ -80,7 +80,7 @@
     "value_ratio": 28.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.768741+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.533553+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -236,7 +236,7 @@
     "value_ratio": 19.47,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.768950+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.533788+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -396,7 +396,7 @@
     "value_ratio": 22.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.769095+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.533940+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -462,292 +462,6 @@
     ],
     "fiber": 3.0,
     "ash": 8.5
-  },
-  {
-    "pid": "8872254",
-    "name": "Ração para Gato Adulto Peixe Wilder Purenatural",
-    "brand": "Purenatural",
-    "price": 42.49,
-    "unit_price_kg": 7.08,
-    "pack_size": "emb. 6 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872254",
-    "retailer": "ZU",
-    "ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza.",
-    "nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
-    "description": "Caraterísticas\nDescrição:\nRação seca completa e nutritiva para gatos adultos, com uma elevada proporção de peixe branco fresco, que proporciona excelente palatabilidade e proteína de fácil digestão. Esta fórmula foi desenvolvida para apoiar a saúde do seu gato ao longo da vida adulta. Com taurina, contribui para o bom funcionamento cardíaco e para a saúde da visão. Os ácidos gordos ómega?3 e ómega?6 ajudam a manter a pele saudável e o pelo brilhante, enquanto os arandos favorecem a saúde do trato urinário. O psyllium e os prebióticos (MOS e FOS) promovem uma digestão equilibrada e uma flora intestinal estável. As croquetes crocantes ajudam a manter uma boa saúde oral.\nSabor:\nPeixe",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza.",
-    "raw_nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 13.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 6.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": 92.0,
-      "protein_dmb": 43.5,
-      "fat_dmb": 14.1,
-      "carbs_nfe": 31.5,
-      "carbs_dmb": 34.2,
-      "ca_p_ratio": null
-    },
-    "score": 132,
-    "tier": "Classificado",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": true,
-    "value_ratio": 18.64,
-    "carb_band": "25-35% (Elevado)",
-    "has_material_conflict": false,
-    "protein": 40.0,
-    "fat": 13.0,
-    "carbs": 31.5,
-    "meat_pct": 55,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 22,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (55%)",
-        18
-      ],
-      [
-        "Cereais integrais de melhor digestibilidade",
-        -24
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (31.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (6.5%)",
-        6
-      ],
-      [
-        "Complexidade (22 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "fiber": 1.0,
-    "ash": 6.5
-  },
-  {
-    "pid": "8872244",
-    "name": "Ração para Gato Adulto Peixe Wilder Purenatural",
-    "brand": "Purenatural",
-    "price": 19.71,
-    "unit_price_kg": 9.86,
-    "pack_size": "emb. 2 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872244",
-    "retailer": "ZU",
-    "ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza.",
-    "nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
-    "description": "Caraterísticas\nDescrição:\nRação seca completa e nutritiva para gatos adultos, com uma elevada proporção de peixe branco fresco, que proporciona excelente palatabilidade e proteína de fácil digestão. Esta fórmula foi desenvolvida para apoiar a saúde do seu gato ao longo da vida adulta. Com taurina, contribui para o bom funcionamento cardíaco e para a saúde da visão. Os ácidos gordos ómega?3 e ómega?6 ajudam a manter a pele saudável e o pelo brilhante, enquanto os arandos favorecem a saúde do trato urinário. O psyllium e os prebióticos (MOS e FOS) promovem uma digestão equilibrada e uma flora intestinal estável. As croquetes crocantes ajudam a manter uma boa saúde oral.\nSabor:\nPeixe",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza.",
-    "raw_nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 40.0,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 13.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 8.0,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 6.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.0,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": 92.0,
-      "protein_dmb": 43.5,
-      "fat_dmb": 14.1,
-      "carbs_nfe": 31.5,
-      "carbs_dmb": 34.2,
-      "ca_p_ratio": null
-    },
-    "score": 132,
-    "tier": "Classificado",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": true,
-    "value_ratio": 13.39,
-    "carb_band": "25-35% (Elevado)",
-    "has_material_conflict": false,
-    "protein": 40.0,
-    "fat": 13.0,
-    "carbs": 31.5,
-    "meat_pct": 55,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 22,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (55%)",
-        18
-      ],
-      [
-        "Cereais integrais de melhor digestibilidade",
-        -24
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (31.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (6.5%)",
-        6
-      ],
-      [
-        "Complexidade (22 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "fiber": 1.0,
-    "ash": 6.5
   },
   {
     "pid": "8872249",
@@ -829,7 +543,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.769250+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.534105+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -986,7 +700,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.769403+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.534274+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -1062,6 +776,318 @@
     ],
     "fiber": 2.5,
     "ash": 8.0
+  },
+  {
+    "pid": "8872254",
+    "name": "Ração para Gato Adulto Peixe Wilder Purenatural",
+    "brand": "Purenatural",
+    "price": 42.49,
+    "unit_price_kg": 7.08,
+    "pack_size": "emb. 6 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872254",
+    "retailer": "ZU",
+    "ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza",
+    "nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
+    "description": "Caraterísticas\nDescrição:\nRação seca completa e nutritiva para gatos adultos, com uma elevada proporção de peixe branco fresco, que proporciona excelente palatabilidade e proteína de fácil digestão. Esta fórmula foi desenvolvida para apoiar a saúde do seu gato ao longo da vida adulta. Com taurina, contribui para o bom funcionamento cardíaco e para a saúde da visão. Os ácidos gordos ómega?3 e ómega?6 ajudam a manter a pele saudável e o pelo brilhante, enquanto os arandos favorecem a saúde do trato urinário. O psyllium e os prebióticos (MOS e FOS) promovem uma digestão equilibrada e uma flora intestinal estável. As croquetes crocantes ajudam a manter uma boa saúde oral.\nSabor:\nPeixe",
+    "is_reconciled": true,
+    "formulation_id": "purenatural_ra_o_para_gato_adulto_peixe_wilder_purenatural",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza.",
+    "raw_nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 40.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 13.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 6.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": 92.0,
+      "protein_dmb": 43.5,
+      "fat_dmb": 14.1,
+      "carbs_nfe": 31.5,
+      "carbs_dmb": 34.2,
+      "ca_p_ratio": null
+    },
+    "score": 123,
+    "tier": "Classificado",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 17.37,
+    "carb_band": "25-35% (Elevado)",
+    "has_material_conflict": false,
+    "protein": 40.0,
+    "fat": 13.0,
+    "carbs": 31.5,
+    "meat_pct": 55,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 22,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (55%)",
+        18
+      ],
+      [
+        "Cereais integrais de melhor digestibilidade",
+        -24
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (31.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (6.5%)",
+        6
+      ],
+      [
+        "Complexidade (22 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "fiber": 1.0,
+    "ash": 6.5,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.534443+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8872254",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "purenatural_ra_o_para_gato_adulto_peixe_wilder_purenatural",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
+  },
+  {
+    "pid": "8872244",
+    "name": "Ração para Gato Adulto Peixe Wilder Purenatural",
+    "brand": "Purenatural",
+    "price": 19.71,
+    "unit_price_kg": 9.86,
+    "pack_size": "emb. 2 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872244",
+    "retailer": "ZU",
+    "ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza",
+    "nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
+    "description": "Caraterísticas\nDescrição:\nRação seca completa e nutritiva para gatos adultos, com uma elevada proporção de peixe branco fresco, que proporciona excelente palatabilidade e proteína de fácil digestão. Esta fórmula foi desenvolvida para apoiar a saúde do seu gato ao longo da vida adulta. Com taurina, contribui para o bom funcionamento cardíaco e para a saúde da visão. Os ácidos gordos ómega?3 e ómega?6 ajudam a manter a pele saudável e o pelo brilhante, enquanto os arandos favorecem a saúde do trato urinário. O psyllium e os prebióticos (MOS e FOS) promovem uma digestão equilibrada e uma flora intestinal estável. As croquetes crocantes ajudam a manter uma boa saúde oral.\nSabor:\nPeixe",
+    "is_reconciled": true,
+    "formulation_id": "purenatural_ra_o_para_gato_adulto_peixe_wilder_purenatural",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca), arenque inteiro desidratado e peixe pequeno desidratado (18%), aveia, fava, molho de peixe (5%), óleo de peixe (1%), abóbora, fibra vegetal, espinheiro?marítimo, groselha preta, airela, vitaminas, minerais, linhaça, psyllium, MOS, glucosamina, condroitina, arando, extrato de yucca, inulina, óleo de colza.",
+    "raw_nutrition_raw": "Proteína bruta 40%, gordura bruta 13%, fibra bruta 1%, cinza bruta 6,5%, humidade 8%, ENA 31,5%,",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 40.0,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 13.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 8.0,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 6.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.0,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": 92.0,
+      "protein_dmb": 43.5,
+      "fat_dmb": 14.1,
+      "carbs_nfe": 31.5,
+      "carbs_dmb": 34.2,
+      "ca_p_ratio": null
+    },
+    "score": 123,
+    "tier": "Classificado",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 12.47,
+    "carb_band": "25-35% (Elevado)",
+    "has_material_conflict": false,
+    "protein": 40.0,
+    "fat": 13.0,
+    "carbs": 31.5,
+    "meat_pct": 55,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 22,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (55%)",
+        18
+      ],
+      [
+        "Cereais integrais de melhor digestibilidade",
+        -24
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (31.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (6.5%)",
+        6
+      ],
+      [
+        "Complexidade (22 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "fiber": 1.0,
+    "ash": 6.5,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.534602+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8872244",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "purenatural_ra_o_para_gato_adulto_peixe_wilder_purenatural",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "6225883",
@@ -1144,7 +1170,7 @@
     "value_ratio": 8.8,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.771046+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.534826+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1308,7 +1334,7 @@
     "value_ratio": 18.46,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.769533+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.534974+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1392,16 +1418,14 @@
     "pack_size": "emb. 3 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-author-esterilizado-frango-ownat-8031180",
     "retailer": "ZU",
-    "ingredients": "Carne desidratada de frango (32%), frango fresco (12%), ervilhas inteiras, batata desidratada, gordura de aves, salmão desidratado, levedura de cerveja, ovo desidratado, maçã fresca.",
+    "ingredients": "Carne desidratada de frango (32%), frango fresco (12%), ervilhas inteiras, batata desidratada, gordura de aves, salmão desidratado, levedura de cerveja, ovo desidratado, maçã fresca",
     "nutrition_raw": "Proteína: 38.0%, Gordura: 14.0%, Fibra: 3.5%, Cinza: 7.5%",
     "description": "Caraterísticas\nSabor:\nFrango",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "ownat_ra_o_para_gato_author_esterilizado_frango_ownat",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Carne desidratada de frango (32%), frango fresco (12%), ervilhas inteiras, batata desidratada, gordura de aves, salmão desidratado, levedura de cerveja, ovo desidratado, maçã fresca.",
     "raw_nutrition_raw": "Proteína: 38.0%, Gordura: 14.0%, Fibra: 3.5%, Cinza: 7.5%",
     "nutrition_parsed": {
@@ -1466,7 +1490,7 @@
     "value_ratio": 12.37,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.382513+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.535134+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1477,7 +1501,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "ownat_just_grain_free_sterilized_dry",
+      "formulation_id": "ownat_ra_o_para_gato_author_esterilizado_frango_ownat",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -1622,7 +1646,7 @@
     "value_ratio": 11.83,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.769861+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.535261+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1706,16 +1730,14 @@
     "pack_size": "emb. 1,5 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-esterilizado-author-grain-free-frango-ownat-8031179",
     "retailer": "ZU",
-    "ingredients": "Carne desidratada de frango (32%), frango fresco (12%), ervilhas inteiras, batata desidratada, gordura de aves, salmão desidratado, levedura de cerveja, ovo desidratado, maçã fresca.",
+    "ingredients": "Carne desidratada de frango (32%), frango fresco (12%), ervilhas inteiras, batata desidratada, gordura de aves, salmão desidratado, levedura de cerveja, ovo desidratado, maçã fresca",
     "nutrition_raw": "Proteína: 38.0%, Gordura: 14.0%, Fibra: 3.5%, Cinza: 7.5%",
     "description": "Caraterísticas\nSabor:\nFrango",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "ownat_ra_o_para_gato_esterilizado_author_grain_free_frango_ownat",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Carne desidratada de frango (32%), frango fresco (12%), ervilhas inteiras, batata desidratada, gordura de aves, salmão desidratado, levedura de cerveja, ovo desidratado, maçã fresca.",
     "raw_nutrition_raw": "Proteína: 38.0%, Gordura: 14.0%, Fibra: 3.5%, Cinza: 7.5%",
     "nutrition_parsed": {
@@ -1780,7 +1802,7 @@
     "value_ratio": 10.91,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.382530+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.535420+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1791,7 +1813,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "ownat_just_grain_free_sterilized_dry",
+      "formulation_id": "ownat_ra_o_para_gato_esterilizado_author_grain_free_frango_ownat",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -1936,7 +1958,7 @@
     "value_ratio": 13.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.772948+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.535631+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2092,7 +2114,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.773354+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.535802+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2172,16 +2194,14 @@
     "pack_size": "emb. 1,8 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-pacifica-acana-474365",
     "retailer": "ZU",
-    "ingredients": "Composição: Arenque do Pacífico inteiro cru (14%), cavala do Pacífico inteira crua (13%), pescada inteira crua (9%), arenque desidratado (8%), verdinho desidratado (8%), cavala desidratada (8%), feijão catarino inteiro, ervilhas inteiras, linguado de captura selvagem cru (5%), óleo de escamudo (5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, peixe-lobo inteiro cru (4%), óleo de girassol , fibra de lentilha, fígado de bacalhau liofilizado (1%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.2 % Fósforo 0.9 % Magnésio 0.1 % Taurina 0.1 % Omega-6 2 % Omega-3 2.2 % DHA / EPA 1 % / 0.8 %",
+    "ingredients": "Arenque do Pacífico inteiro cru (14%), cavala do Pacífico inteira crua (13%), pescada inteira crua (9%), arenque desidratado (8%), verdinho desidratado (8%), cavala desidratada (8%), feijão catarino inteiro, ervilhas inteiras, linguado de captura selvagem cru (5%), óleo de escamudo (5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, peixe-lobo inteiro cru (4%), óleo de girassol , fibra de lentilha, fígado de bacalhau liofilizado (1%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre",
+    "nutrition_raw": "Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.2 % Fósforo 0.9 % Magnésio 0.1 % Taurina 0.1 % Omega-6 2 % Omega-3 2.2 % DHA / EPA 1 % / 0.8 %",
     "description": "Caraterísticas\nDescrição:\nOs gatos estão anatomicamente preparados para comer uma dieta rica em proteína animal. Repleta de arenque, cavala, solha, pescada e peixe-rocha de captura selvagem, sempre em rácios WholePreyTM de peixes, órgãos e ossos, ACANA Pacifica fornece naturalmente os nutrientes de que seu gato necessita para ter uma saúde perfeita e estar sempre nutrido da maneira que a Mãe Natureza pretendia.\nPorte Animal:\nPorte Médio\nSabor:\nPeixe",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "acana_ra_o_para_gato_pacifica_acana",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Composição: Arenque do Pacífico inteiro cru (14%), cavala do Pacífico inteira crua (13%), pescada inteira crua (9%), arenque desidratado (8%), verdinho desidratado (8%), cavala desidratada (8%), feijão catarino inteiro, ervilhas inteiras, linguado de captura selvagem cru (5%), óleo de escamudo (5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, peixe-lobo inteiro cru (4%), óleo de girassol , fibra de lentilha, fígado de bacalhau liofilizado (1%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.2 % Fósforo 0.9 % Magnésio 0.1 % Taurina 0.1 % Omega-6 2 % Omega-3 2.2 % DHA / EPA 1 % / 0.8 %",
     "nutrition_parsed": {
@@ -2316,7 +2336,22 @@
       ]
     ],
     "fiber": 3.0,
-    "ash": 9.0
+    "ash": 9.0,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.535956+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "6068479",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "acana_ra_o_para_gato_pacifica_acana",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "7306698",
@@ -2327,16 +2362,14 @@
     "pack_size": "emb. 4.5 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-pato-acana-grasslands-7306698",
     "retailer": "ZU",
-    "ingredients": "Ingredientes: pato fresco(11%), frango fresco(11%), ovos de capoeira frescos(8%), frango desidratado(7%), peru desidratado(7%), peixe branco desidratado(7%), feijão catarino inteiro, ervilhas inteiras, peru fresco(6%), gordura de pato(5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, codorniz crua(4%), miudezas de frango fresco(fígado, coração)(2%), óleo de escamudo(2%), miudezas de peru fresco(fígado, coração)(2%), fibra de lentilha, pato desidratado(1%), fígado de pato(1%), cartilagem de pato(0.5%), fígado liofilizado de frango e peru(0.5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
+    "ingredients": "pato fresco(11%), frango fresco(11%), ovos de capoeira frescos(8%), frango desidratado(7%), peru desidratado(7%), peixe branco desidratado(7%), feijão catarino inteiro, ervilhas inteiras, peru fresco(6%), gordura de pato(5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, codorniz crua(4%), miudezas de frango fresco(fígado, coração)(2%), óleo de escamudo(2%), miudezas de peru fresco(fígado, coração)(2%), fibra de lentilha, pato desidratado(1%), fígado de pato(1%), cartilagem de pato(0.5%), fígado liofilizado de frango e peru(0.5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre",
     "nutrition_raw": "Constituintes analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.9 % Fósforo 1.3 % Magnésio 0.1 % Taurina 0.1 %Omega-6 2.5 % Omega-3 0.8 % DHA / EPA 0.2 % / 0.2 %",
     "description": "Caraterísticas\nDescrição:\nOs gatos requerem uma dieta rica em proteína animal. Todos os nossos ingredientes são entregues nas nossas cozinhas frescos ou crus por pessoas que conhecemos e em quem confiamos, para dar ao seu gato os melhores ingredientes e uma receita que irá mantê-lo feliz, saudável e forte.\nPorte Animal:\nPorte Médio\nSabor:\nPato",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "acana_ra_o_para_gato_adulto_pato_acana_grasslands",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Ingredientes: pato fresco(11%), frango fresco(11%), ovos de capoeira frescos(8%), frango desidratado(7%), peru desidratado(7%), peixe branco desidratado(7%), feijão catarino inteiro, ervilhas inteiras, peru fresco(6%), gordura de pato(5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, codorniz crua(4%), miudezas de frango fresco(fígado, coração)(2%), óleo de escamudo(2%), miudezas de peru fresco(fígado, coração)(2%), fibra de lentilha, pato desidratado(1%), fígado de pato(1%), cartilagem de pato(0.5%), fígado liofilizado de frango e peru(0.5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
     "raw_nutrition_raw": "Constituintes analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.9 % Fósforo 1.3 % Magnésio 0.1 % Taurina 0.1 %Omega-6 2.5 % Omega-3 0.8 % DHA / EPA 0.2 % / 0.2 %",
     "nutrition_parsed": {
@@ -2475,7 +2508,22 @@
       ]
     ],
     "fiber": 3.0,
-    "ash": 9.0
+    "ash": 9.0,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.536127+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7306698",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "acana_ra_o_para_gato_adulto_pato_acana_grasslands",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "7944636",
@@ -2558,7 +2606,7 @@
     "value_ratio": 6.58,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.770671+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.536289+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2638,16 +2686,14 @@
     "pack_size": "emb. 340 g",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-grasslands-acana-6068481",
     "retailer": "ZU",
-    "ingredients": "Composição: Pato fresco (11%), frango fresco (11%), ovos de capoeira frescos (8%), frango desidratado (7%), Peru desidratado (7%), peixe branco desidratado (7%), feijão catarino inteiro, ervilhas inteiras, Peru fresco(6%), gordura de pato (5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, codorniz crua (4%), miudezas de frango fresco (fígado, coração) (2%), óleo de escamudo (2%), miudezas de Peru fresco (fígado, coração) (2%), fibra de lentilha, pato desidratado (1%), fígado de pato (1%), cartilagem de pato (0.5%), fígado liofilizado de frango e Peru (0.5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.9 % Fósforo 1.3 % Magnésio 0.1 % Taurina 0.1 %Omega-6 2.5 % Omega-3 0.8 % DHA / EPA 0.2 % / 0.2 %",
+    "ingredients": "Pato fresco (11%), frango fresco (11%), ovos de capoeira frescos (8%), frango desidratado (7%), Peru desidratado (7%), peixe branco desidratado (7%), feijão catarino inteiro, ervilhas inteiras, Peru fresco(6%), gordura de pato (5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, codorniz crua (4%), miudezas de frango fresco (fígado, coração) (2%), óleo de escamudo (2%), miudezas de Peru fresco (fígado, coração) (2%), fibra de lentilha, pato desidratado (1%), fígado de pato (1%), cartilagem de pato (0.5%), fígado liofilizado de frango e Peru (0.5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre",
+    "nutrition_raw": "Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.9 % Fósforo 1.3 % Magnésio 0.1 % Taurina 0.1 %Omega-6 2.5 % Omega-3 0.8 % DHA / EPA 0.2 % / 0.2 %",
     "description": "Caraterísticas\nDescrição:\nOs gatos requerem uma dieta rica em proteína animal. Inspirada nas vastas pastagens e lagos frios do norte do Canadá, ACANA Grasslands está repleta de galinha, peru e pato, ovos de capoeira e peixes selvagens, sempre em rácios WholePreyTM de carne, órgãos, cartilagem e ossos. Todos os nossos ingredientes são entregues nas nossas cozinhas frescos ou crus por pessoas que conhecemos e em quem confiamos, para dar ao seu gato os melhores ingredientes e uma receita que irá mantê-lo feliz, saudável e forte.\nPorte Animal:\nPorte Médio\nSabor:\nPato, Frango, Ovos",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "acana_ra_o_para_gato_grasslands_acana",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Composição: Pato fresco (11%), frango fresco (11%), ovos de capoeira frescos (8%), frango desidratado (7%), Peru desidratado (7%), peixe branco desidratado (7%), feijão catarino inteiro, ervilhas inteiras, Peru fresco(6%), gordura de pato (5%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, codorniz crua (4%), miudezas de frango fresco (fígado, coração) (2%), óleo de escamudo (2%), miudezas de Peru fresco (fígado, coração) (2%), fibra de lentilha, pato desidratado (1%), fígado de pato (1%), cartilagem de pato (0.5%), fígado liofilizado de frango e Peru (0.5%), alga marinha desidratada, abóbora fresca inteira, abóbora-almiscarada fresca inteira, couve fresca, espinafres frescos, nabos frescos, cenouras frescas, maçãs frescas, peras frescas, arandos frescos inteiros, mirtilos frescos inteiros, raiz de chicória, raiz de curcuma, cardo-mariano, raiz de bardana, lavanda, raiz de alteia, roseira-silvestre.",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.9 % Fósforo 1.3 % Magnésio 0.1 % Taurina 0.1 %Omega-6 2.5 % Omega-3 0.8 % DHA / EPA 0.2 % / 0.2 %",
     "nutrition_parsed": {
@@ -2786,7 +2832,22 @@
       ]
     ],
     "fiber": 3.0,
-    "ash": 9.0
+    "ash": 9.0,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.536466+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "6068481",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "acana_ra_o_para_gato_grasslands_acana",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "7306931",
@@ -2797,16 +2858,14 @@
     "pack_size": "emb. 1,8 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-indoor-entree-acana-477271",
     "retailer": "ZU",
-    "ingredients": "Composição: Frango fresco (16%), frango desidratado (16%), arenque desidratado (16%), aveia inteira, ervilhas inteiras, gordura de frango (5%), eulalia moída, lentilhas verdes inteiras, Peru fresco (4%), arenque inteiro cru (4%), grão-de-bico inteiro, lentilhas vermelhas inteiras, fibra de lentilha, coelho inteiro cru (1%), miudezas de frango fresco (fígado, coração) (1%), miudezas de perú fresco (fígado, coração) (1%), cartilagem de frango (1%), alga marinha desidratada, abóbora-almiscarada fresca inteira, abóbora fresca inteira, arandos frescos inteiros, mirtilos frescos inteiros.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta 37%; Matéria gorda bruta 14%; Fibra bruta 6%; Cinza bruta 9%; Teor de humidade 10%; Cálcio 1,4%; Fósforo 1%; Magnésio 0,1%; Taurina 0,1%; Ómega-6 2%; Ómega-3 0,5%; DHA / EPA 0,2% / 0,1%.",
+    "ingredients": "Frango fresco (16%), frango desidratado (16%), arenque desidratado (16%), aveia inteira, ervilhas inteiras, gordura de frango (5%), eulalia moída, lentilhas verdes inteiras, Peru fresco (4%), arenque inteiro cru (4%), grão-de-bico inteiro, lentilhas vermelhas inteiras, fibra de lentilha, coelho inteiro cru (1%), miudezas de frango fresco (fígado, coração) (1%), miudezas de perú fresco (fígado, coração) (1%), cartilagem de frango (1%), alga marinha desidratada, abóbora-almiscarada fresca inteira, abóbora fresca inteira, arandos frescos inteiros, mirtilos frescos inteiros",
+    "nutrition_raw": "Proteína bruta 37%; Matéria gorda bruta 14%; Fibra bruta 6%; Cinza bruta 9%; Teor de humidade 10%; Cálcio 1,4%; Fósforo 1%; Magnésio 0,1%; Taurina 0,1%; Ómega-6 2%; Ómega-3 0,5%; DHA / EPA 0,2% / 0,1%.",
     "description": "Caraterísticas\nDescrição:\nA carne é sempre o nosso ingrediente nº1. A NOVA receita ACANA Indoor Entrée está repleta de frango e Peru criados ao ar livre e coelho tenro e delicioso, tudo em rácios WholePreyTM de carne, órgãos, cartilagem e osso que vão nutrir totalmente o seu gato com nutrientes naturais. Com um sabor salgado, ACANA Indoor Entrée tem os nutrientes de que o seu gato precisa. E sempre com um sabor que ele vai adorar.\nPorte Animal:\nPorte Médio\nSabor:\nFrango e Peru",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "acana_ra_o_para_gato_indoor_entr_e_acana",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Composição: Frango fresco (16%), frango desidratado (16%), arenque desidratado (16%), aveia inteira, ervilhas inteiras, gordura de frango (5%), eulalia moída, lentilhas verdes inteiras, Peru fresco (4%), arenque inteiro cru (4%), grão-de-bico inteiro, lentilhas vermelhas inteiras, fibra de lentilha, coelho inteiro cru (1%), miudezas de frango fresco (fígado, coração) (1%), miudezas de perú fresco (fígado, coração) (1%), cartilagem de frango (1%), alga marinha desidratada, abóbora-almiscarada fresca inteira, abóbora fresca inteira, arandos frescos inteiros, mirtilos frescos inteiros.",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 37%; Matéria gorda bruta 14%; Fibra bruta 6%; Cinza bruta 9%; Teor de humidade 10%; Cálcio 1,4%; Fósforo 1%; Magnésio 0,1%; Taurina 0,1%; Ómega-6 2%; Ómega-3 0,5%; DHA / EPA 0,2% / 0,1%.",
     "nutrition_parsed": {
@@ -2941,7 +3000,22 @@
       ]
     ],
     "fiber": 6.0,
-    "ash": 9.0
+    "ash": 9.0,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.536631+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7306931",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "acana_ra_o_para_gato_indoor_entr_e_acana",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "7413214",
@@ -2952,16 +3026,14 @@
     "pack_size": "emb. 1,25 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-selected-sem-cereais-frango-nature-s-variety-7413214",
     "retailer": "ZU",
-    "ingredients": "Ingredientes:\nCarne de frango do campo desossada* (32%), proteína desidratada de frango (32%), ervilhas desidratadas* (9%), gordura de ave* (5,5%), amido de ervilhas*, grão-de-bico desidratado* (4%), batata-doce desidratada* (4%), hidrolisado de proteína (2,5%), raiz de chicória desidratada*, óleo de peixe* (0,5%), cenoura desidratada* (0,5%, equivalente a 4% de cenoura fresca), brócolos desidratados* (0,5% equivalente a 4% de brócolos frescos), maçã desidratada* (0,3%, equivalente a 2% de maçã fresca), substâncias minerais, alga marinha desidratada* (0,01%), alecrim desidratado (0,01%). *Ingredientes naturais.",
+    "ingredients": "Carne de frango do campo desossada* (32%), proteína desidratada de frango (32%), ervilhas desidratadas* (9%), gordura de ave* (5,5%), amido de ervilhas*, grão-de-bico desidratado* (4%), batata-doce desidratada* (4%), hidrolisado de proteína (2,5%), raiz de chicória desidratada*, óleo de peixe* (0,5%), cenoura desidratada* (0,5%, equivalente a 4% de cenoura fresca), brócolos desidratados* (0,5% equivalente a 4% de brócolos frescos), maçã desidratada* (0,3%, equivalente a 2% de maçã fresca), substâncias minerais, alga marinha desidratada* (0,01%), alecrim desidratado (0,01%). *Ingredientes naturais",
     "nutrition_raw": "Constituintes Analíticos:\nProteína bruta 40%, gordura bruta 21%, fibra bruta 2,5%, cinza bruta 7,7%, ácidos gordos essenciais 3,3%, DHA 0,1%.",
     "description": "Caraterísticas\nDescrição:\nNature¿s Variety Selected Kitten é uma ração para gatinhos elaborada com ingredientes naturais para proporcionar nutrientes de qualidade. A sua fórmula é rica em vitaminas e minerais e tem um alto nível de antioxidantes para fortalecer o sistema imunológico. Além do mais, aporta um conteúdo adequado de cálcio, fósforo, magnésio e vitamina D para favorecer o desenvolvimento saudável dos ossos e dos dentes.\nA ração contém 64% de carne de frango do campo desossado e desidratado e óleo de peixe. O restante da receita está composto por legumes, frutas e verduras como as ervilhas, o grão-de-bico, a maçã, a cenoura e os brócolos.\nO óleo de salmão favorece o desenvolvimento do cérebro e da vista dos gatinhos, ao mesmo tempo em que mantém a sua pele e pelagem em bom estado. Esta receita está adaptada às necessidades naturais dos gatinhos, imitando a sua alimentação ancestral. Além do mais, não contém conservantes, corantes nem sabores artificiais.\nSabor:\nFrango",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "nature_s_variety_ra_o_para_gato_j_nior_selected_sem_cereais_frango_nature_s_variety",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Ingredientes:\nCarne de frango do campo desossada* (32%), proteína desidratada de frango (32%), ervilhas desidratadas* (9%), gordura de ave* (5,5%), amido de ervilhas*, grão-de-bico desidratado* (4%), batata-doce desidratada* (4%), hidrolisado de proteína (2,5%), raiz de chicória desidratada*, óleo de peixe* (0,5%), cenoura desidratada* (0,5%, equivalente a 4% de cenoura fresca), brócolos desidratados* (0,5% equivalente a 4% de brócolos frescos), maçã desidratada* (0,3%, equivalente a 2% de maçã fresca), substâncias minerais, alga marinha desidratada* (0,01%), alecrim desidratado (0,01%). *Ingredientes naturais.",
     "raw_nutrition_raw": "Constituintes Analíticos:\nProteína bruta 40%, gordura bruta 21%, fibra bruta 2,5%, cinza bruta 7,7%, ácidos gordos essenciais 3,3%, DHA 0,1%.",
     "nutrition_parsed": {
@@ -3084,146 +3156,22 @@
       ]
     ],
     "fiber": 2.5,
-    "ash": 7.7
-  },
-  {
-    "pid": "6586790",
-    "name": "Ração para Gato Esterilizado Presunto Schesir",
-    "brand": "Schesir",
-    "price": 9.58,
-    "unit_price_kg": 6.39,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-esterilizado-presunto-schesir-6586790",
-    "retailer": "ZU",
-    "ingredients": "Ingredientes: Presunto",
-    "nutrition_raw": "Constituintes Analíticos: Proteína 38,2%, Teor de gordura 12,8%, Fibra bruta 9,3%, Cinza bruta 5,9%, Cálcio 0,93%, Fósforo 0,72%, Sódio 0,32%, Potássio 0,71%, Magnésio 0,09%;",
-    "description": "Caraterísticas\nDescrição:\nRação seca com sabor a presunto para gatos adultos esterilizados ou com excesso de peso.\nPorte Animal:\nPorte Médio\nSabor:\nPresunto",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Ingredientes: Presunto",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 38,2%, Teor de gordura 12,8%, Fibra bruta 9,3%, Cinza bruta 5,9%, Cálcio 0,93%, Fósforo 0,72%, Sódio 0,32%, Potássio 0,71%, Magnésio 0,09%;",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 38.2,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 12.8,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 5.9,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 9.3,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 0.93,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 0.72,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": 0.09,
-        "status": "valid"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.29
+    "ash": 7.7,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.536794+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7413214",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
     },
-    "score": 72,
-    "tier": "Classificado",
-    "is_kitten": false,
-    "is_sterilised": true,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Presunto",
-    "is_grain_free": true,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": false,
-    "value_ratio": 11.27,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 38.2,
-    "fat": 12.8,
-    "carbs": 25.8,
-    "meat_pct": null,
-    "has_grains": false,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 1,
-    "animal_species_count": 0,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente não identificado como carne",
-        -30
-      ],
-      [
-        "Fórmula simples e limpa (1 ingr., 0 esp.)",
-        15
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Proteína ideal (38.2%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (12.8%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (25.8%)",
-        12
-      ],
-      [
-        "Fibra excessiva (9.3%)",
-        -12
-      ],
-      [
-        "Magnésio moderado (0.09%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.29)",
-        12
-      ]
-    ],
-    "fiber": 9.3,
-    "ash": 5.9
+    "shared_assessment": {
+      "formulation_id": "nature_s_variety_ra_o_para_gato_j_nior_selected_sem_cereais_frango_nature_s_variety",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "7422673",
@@ -3306,7 +3254,7 @@
     "value_ratio": 10.68,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.771218+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.537018+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3454,7 +3402,7 @@
     "value_ratio": 8.18,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.771376+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.537188+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3602,7 +3550,7 @@
     "value_ratio": 7.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.771533+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.537355+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3750,7 +3698,7 @@
     "value_ratio": 7.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.771683+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.537510+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3826,16 +3774,14 @@
     "pack_size": "emb. 1,25 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-sem-cereais-salmao-nature-s-variety-7991786",
     "retailer": "ZU",
-    "ingredients": "Composição Salmão norueguês sem espinhas* (30 %), ervilhas secas* (12 %), proteína de atum seca (11 %), amido de ervilha*, grão-de-bico seco* (6 %), proteína de batata, proteína de ervilha*, proteína de salmão seca (5 %), batatas secas* (4 %), proteína animal hidrolisada (aves, porco, peixe) (3 %), gordura de aves* (2 %), fibra de ervilha*, celulose em pó, polpa de beterraba*, cenoura seca* (0. 5% correspondente a 4% de cenouras frescas), minerais, maçã desidratada* (0,3% correspondente a 2% de maçãs frescas), algas desidratadas* (0,01%), alecrim desidratado* (0,01%). = ingredientes naturais. Aditivos Aditivos nutricionais e fisiológicos: Vitamina A (27. 000 UI/kg), vitamina E (650 mg/kg), vitamina C (200 mg/kg), sulfato de zinco mono-hidratado (265 mg/kg), selenito de sódio (0,24 mg/kg), iodeto de potássio (1,9 mg/kg), sulfato de manganês mono-hidratado (123 mg/kg), sulfato de ferro II mono-hidratado (260 mg/kg), sulfato de cobre II penta-hidratado (33 mg/kg), taurina (1. 000 mg/kg).",
+    "ingredients": "Salmão norueguês sem espinhas* (30 %), ervilhas secas* (12 %), proteína de atum seca (11 %), amido de ervilha*, grão-de-bico seco* (6 %), proteína de batata, proteína de ervilha*, proteína de salmão seca (5 %), batatas secas* (4 %), proteína animal hidrolisada (aves, porco, peixe) (3 %), gordura de aves* (2 %), fibra de ervilha*, celulose em pó, polpa de beterraba*, cenoura seca* (0. 5% correspondente a 4% de cenouras frescas), minerais, maçã desidratada* (0,3% correspondente a 2% de maçãs frescas), algas desidratadas* (0,01%), alecrim desidratado* (0,01%). = ingredientes naturais. Aditivos Aditivos nutricionais e fisiológicos: Vitamina A (27. 000 UI/kg), vitamina E (650 mg/kg), vitamina C (200 mg/kg), sulfato de zinco mono-hidratado (265 mg/kg), selenito de sódio (0,24 mg/kg), iodeto de potássio (1,9 mg/kg), sulfato de manganês mono-hidratado (123 mg/kg), sulfato de ferro II mono-hidratado (260 mg/kg), sulfato de cobre II penta-hidratado (33 mg/kg), taurina (1. 000 mg/kg)",
     "nutrition_raw": "Proteína: 36.0%; Gordura: 15.0%; Fibra: 5.0%; Cinza: 7.5%; Ácidos gordos Omega-3: 1.1%; Ácidos gordos Omega-6: 2.0%",
     "description": "Caraterísticas\nSabor:\nSalmão",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "nature_s_variety_ra_o_para_gato_adulto_sem_cereais_salm_o_nature_s_variety",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Composição Salmão norueguês sem espinhas* (30 %), ervilhas secas* (12 %), proteína de atum seca (11 %), amido de ervilha*, grão-de-bico seco* (6 %), proteína de batata, proteína de ervilha*, proteína de salmão seca (5 %), batatas secas* (4 %), proteína animal hidrolisada (aves, porco, peixe) (3 %), gordura de aves* (2 %), fibra de ervilha*, celulose em pó, polpa de beterraba*, cenoura seca* (0. 5% correspondente a 4% de cenouras frescas), minerais, maçã desidratada* (0,3% correspondente a 2% de maçãs frescas), algas desidratadas* (0,01%), alecrim desidratado* (0,01%). = ingredientes naturais. Aditivos Aditivos nutricionais e fisiológicos: Vitamina A (27. 000 UI/kg), vitamina E (650 mg/kg), vitamina C (200 mg/kg), sulfato de zinco mono-hidratado (265 mg/kg), selenito de sódio (0,24 mg/kg), iodeto de potássio (1,9 mg/kg), sulfato de manganês mono-hidratado (123 mg/kg), sulfato de ferro II mono-hidratado (260 mg/kg), sulfato de cobre II penta-hidratado (33 mg/kg), taurina (1. 000 mg/kg).",
     "raw_nutrition_raw": "Proteína: 36.0%; Gordura: 15.0%; Fibra: 5.0%; Cinza: 7.5%; Ácidos gordos Omega-3: 1.1%; Ácidos gordos Omega-6: 2.0%",
     "nutrition_parsed": {
@@ -3899,8 +3845,8 @@
     "has_marine_omega": true,
     "value_ratio": 6.45,
     "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": null,
-    "reconciliation_timestamp": "2026-10-27T19:26:00.235978+00:00",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.537693+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3911,7 +3857,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "zoo_nature_s_variety_nature_s_variety_no_grain_sterilized_adult_salm_o_da_noruega_dry",
+      "formulation_id": "nature_s_variety_ra_o_para_gato_adulto_sem_cereais_salm_o_nature_s_variety",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -4060,7 +4006,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.772236+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.538133+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4208,7 +4154,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.772601+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.538528+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4356,7 +4302,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.772761+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.538695+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4504,7 +4450,7 @@
     "value_ratio": 8.14,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.774826+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.538860+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4656,7 +4602,7 @@
     "value_ratio": 14.13,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.774960+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.538995+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4812,7 +4758,7 @@
     "value_ratio": 8.63,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.775166+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.539231+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4968,7 +4914,7 @@
     "value_ratio": 7.76,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.775297+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.539376+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5048,16 +4994,14 @@
     "pack_size": "emb. 7 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-sem-cereais-frango-nature-s-variety-458105",
     "retailer": "ZU",
-    "ingredients": "Ingredientes: Carne de frango de capoeira sem ossos* (30 %), proteína de frango desidratada (26 %), ervilhas desidratadas* (9 %), fécula de batata*, grão-de-bico desidratado* (5 %), fibra de ervilhas*, batata-doce desidratada* (4 %), proteína de batata,  proteínas hidrolisadas (3 %), gordura de aves* (2,5 %), raiz de chicória desidratada*, minerais, cenoura desidratada* (0,5 % correspondendo a 4 % de cenoura fresca), brócolos desidratados* (0,5 % correspondendo a 4 % de brócolos frescos), maçã desidratada* (0,3 % correspondendo a 2 % de maçã fresca), algas desidratadas* (0,01 %), alecrim seco* (0,01 %).\n*Ingredientes naturais.",
+    "ingredients": "Carne de frango de capoeira sem ossos* (30 %), proteína de frango desidratada (26 %), ervilhas desidratadas* (9 %), fécula de batata*, grão-de-bico desidratado* (5 %), fibra de ervilhas*, batata-doce desidratada* (4 %), proteína de batata,  proteínas hidrolisadas (3 %), gordura de aves* (2,5 %), raiz de chicória desidratada*, minerais, cenoura desidratada* (0,5 % correspondendo a 4 % de cenoura fresca), brócolos desidratados* (0,5 % correspondendo a 4 % de brócolos frescos), maçã desidratada* (0,3 % correspondendo a 2 % de maçã fresca), algas desidratadas* (0,01 %), alecrim seco* (0,01 %).\n*Ingredientes naturais",
     "nutrition_raw": "Constituintes Analíticos:\nProteína bruta 37%, gordura bruta 15%, fibra bruta 5%, cinza bruta 8%, ?3 0,2%, ?6 2%.",
     "description": "Caraterísticas\nDescrição:\nA ração para gatos Nature¿s Variety Selected Sterilized Frango está formulada com uma alta percentagem de proteína, o que significa um extra de energia. Se o seu gato está esterilizado e tem uma atividade física intensa, este é o alimento que precisa para conseguir a energia necessária para o dia-a-dia. O seu ingrediente principal é o frango (56%) combinado com uma seleção de frutas, legumes e plantas cujo resultado acaba por ser um alimento natural e nutritivo.\nO seu elevado conteúdo de carne adapta-se à natureza felina, ao satisfazer a nutrição instintiva do gato (sem cereais e baixo em carboidratos). Além disso, a sua composição melhora o metabolismo e ajuda a melhorar a condição corporal e a manutenção da massa muscular.\nO alto nível de antioxidantes contidos nas vitaminas E, C e o selênio, contribuem para melhorar o sistema imunológico. Por outro lado, os ácidos gordos ómega 3 e 6 serão os responsáveis do cuidado da pele e do pelo do seu felino.\nSabor:\nFrango",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "nature_s_variety_ra_o_para_gato_adulto_esterilizado_sem_cereais_frango_nature_s_variety",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Ingredientes: Carne de frango de capoeira sem ossos* (30 %), proteína de frango desidratada (26 %), ervilhas desidratadas* (9 %), fécula de batata*, grão-de-bico desidratado* (5 %), fibra de ervilhas*, batata-doce desidratada* (4 %), proteína de batata,  proteínas hidrolisadas (3 %), gordura de aves* (2,5 %), raiz de chicória desidratada*, minerais, cenoura desidratada* (0,5 % correspondendo a 4 % de cenoura fresca), brócolos desidratados* (0,5 % correspondendo a 4 % de brócolos frescos), maçã desidratada* (0,3 % correspondendo a 2 % de maçã fresca), algas desidratadas* (0,01 %), alecrim seco* (0,01 %).\n*Ingredientes naturais.",
     "raw_nutrition_raw": "Constituintes Analíticos:\nProteína bruta 37%, gordura bruta 15%, fibra bruta 5%, cinza bruta 8%, ?3 0,2%, ?6 2%.",
     "nutrition_parsed": {
@@ -5172,7 +5116,22 @@
       ]
     ],
     "fiber": 5.0,
-    "ash": 8.0
+    "ash": 8.0,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.539551+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7413217",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "nature_s_variety_ra_o_para_gato_adulto_esterilizado_sem_cereais_frango_nature_s_variety",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "8291033",
@@ -5183,16 +5142,14 @@
     "pack_size": "emb. 1,25 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-sem-cereais-salmao-nature-s-variety-458106",
     "retailer": "ZU",
-    "ingredients": "Ingredientes: Carne de salmão da Noruega sem espinhas* (30%), ervilhas desidratadas* (13%), proteína de batata, proteína desidratada de atum (11%), grão-de-bico desidratado* (4,5%), proteína desidratada de salmão (4,5%), batata-doce desidratada* (4%), amido de ervilha*, gordura de aves de capoeira* (3,5%), hidrolisado de proteína (3%), fibra de ervilha*, raiz de chicória desidratada*, substâncias minerais, cenoura desidratada* (0,5%, equivalente a 4% de cenoura fresca), brócolos desidratados* (0,5%, equivalente a 4% de brócolos frescos), maçã desidratada* (0,3%, equivalente a 2% de maçã fresca), alga desidratada* (0,01%), alecrim desidratado* (0,01%). *Ingredientes naturais",
+    "ingredients": "Carne de salmão da Noruega sem espinhas* (30%), ervilhas desidratadas* (13%), proteína de batata, proteína desidratada de atum (11%), grão-de-bico desidratado* (4,5%), proteína desidratada de salmão (4,5%), batata-doce desidratada* (4%), amido de ervilha*, gordura de aves de capoeira* (3,5%), hidrolisado de proteína (3%), fibra de ervilha*, raiz de chicória desidratada*, substâncias minerais, cenoura desidratada* (0,5%, equivalente a 4% de cenoura fresca), brócolos desidratados* (0,5%, equivalente a 4% de brócolos frescos), maçã desidratada* (0,3%, equivalente a 2% de maçã fresca), alga desidratada* (0,01%), alecrim desidratado* (0,01%). *Ingredientes naturais",
     "nutrition_raw": "Constituintes Analíticos: Proteína bruta 36 %; matéria gorda bruta 15 %; fibra bruta 5 %; cinza bruta 7,5 %; ómega 3 1,1 %; ómega 6 2 %. METABOLIZABLE ENERGY: 3800 Kcal/kg.",
     "description": "Caraterísticas\nDescrição:\nOs gatos exigentes que adoram o sabor do peixe irão apreciar Nature's Variety Selected Sterilised salmão da Noruega. Esta ração tem um elevado conteúdo de delicioso salmão norueguês e, graças à sua receita equilibrada, é particularmente indicada para gatos esterilizados e castrados.\nNão contém cereais e o seu teor de nutrientes e energia pode ajudar na gestão do peso. Contém fontes de hidratos de carbono de fácil digestão, como batata-doce e grão-de-bico. Os\nSabor:\nSalmão",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "nature_s_variety_ra_o_para_gato_adulto_esterilizado_sem_cereais_salm_o_nature_s_variety",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Ingredientes: Carne de salmão da Noruega sem espinhas* (30%), ervilhas desidratadas* (13%), proteína de batata, proteína desidratada de atum (11%), grão-de-bico desidratado* (4,5%), proteína desidratada de salmão (4,5%), batata-doce desidratada* (4%), amido de ervilha*, gordura de aves de capoeira* (3,5%), hidrolisado de proteína (3%), fibra de ervilha*, raiz de chicória desidratada*, substâncias minerais, cenoura desidratada* (0,5%, equivalente a 4% de cenoura fresca), brócolos desidratados* (0,5%, equivalente a 4% de brócolos frescos), maçã desidratada* (0,3%, equivalente a 2% de maçã fresca), alga desidratada* (0,01%), alecrim desidratado* (0,01%). *Ingredientes naturais",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 36 %; matéria gorda bruta 15 %; fibra bruta 5 %; cinza bruta 7,5 %; ómega 3 1,1 %; ómega 6 2 %. METABOLIZABLE ENERGY: 3800 Kcal/kg.",
     "nutrition_parsed": {
@@ -5311,7 +5268,22 @@
       ]
     ],
     "fiber": 5.0,
-    "ash": 7.5
+    "ash": 7.5,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.539777+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8291033",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "nature_s_variety_ra_o_para_gato_adulto_esterilizado_sem_cereais_salm_o_nature_s_variety",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "6068498",
@@ -5322,16 +5294,14 @@
     "pack_size": "emb. 1,8 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-wild-prairie-acana-477273",
     "retailer": "ZU",
-    "ingredients": "Composição: Frango fresco (9%), Peru fresco (9%), fígado de frango fresco (9%), frango desidratado (8.5%), Peru desidratado (8%), arenque desidratado (8%), feijão catarino inteiro, ervilhas inteiras, gordura de frango (6%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, ovos de capoeira frescos (4%), pescada de captura selvagem crua (4%), truta arco-íris Arenque desidratado (24%), aveia laminada (23%), arenque do Pacífico inteiro fresco (10%), linguado inteiro fresco (6%), óleo de arenque (6%), óleo de canola extraído a frio, pescada prateada inteira fresca (4%), aveia em grão, alfafa amadurecida ao sol, fibra de lentilha, alga laminária castanha desidratada, abóbora fresca, abóbora-almiscarada fresca, pastinaca fresca, couve verde fresca, espinafres frescos, cenouras frescas, maçãs Red Delicious frescas, pêras Bartlett frescas, arenque liofilizado (0,1%), arandos frescos, mirtilos frescos.",
-    "nutrition_raw": "Constituintes Analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.6 % Fósforo 1.2 % Magnésio 0.1 % Taurina 0.1 % Omega-6 3.5 % Omega-3 0.6 % DHA / EPA 0.2 % / 0.2 %",
+    "ingredients": "Frango fresco (9%), Peru fresco (9%), fígado de frango fresco (9%), frango desidratado (8.5%), Peru desidratado (8%), arenque desidratado (8%), feijão catarino inteiro, ervilhas inteiras, gordura de frango (6%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, ovos de capoeira frescos (4%), pescada de captura selvagem crua (4%), truta arco-íris Arenque desidratado (24%), aveia laminada (23%), arenque do Pacífico inteiro fresco (10%), linguado inteiro fresco (6%), óleo de arenque (6%), óleo de canola extraído a frio, pescada prateada inteira fresca (4%), lentilhas vermelhas inteiras, ervilhas verdes com vagem, lentilhas verdes inteiras, grão de bico, ervilhas amarelas com vagem, aveia em grão, alfafa amadurecida ao sol, fibra de lentilha, alga laminária castanha desidratada, abóbora fresca, abóbora-almiscarada fresca, pastinaca fresca, couve verde fresca, espinafres frescos, cenouras frescas, maçãs Red Delicious frescas, pêras Bartlett frescas, arenque liofilizado (0,1%), arandos frescos, mirtilos frescos, raiz de chicória, açafrão-das-índias, cardo-mariano, raiz de bardana, alfazema, roseira-silvestre",
+    "nutrition_raw": "Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.6 % Fósforo 1.2 % Magnésio 0.1 % Taurina 0.1 % Omega-6 3.5 % Omega-3 0.6 % DHA / EPA 0.2 % / 0.2 %",
     "description": "Caraterísticas\nDescrição:\nOs gatos requerem, biologicamente, uma dieta rica em proteínas de ingredientes de origem animal. Inspirada nas vastas pradarias e lagos cristalinos do Canadá, a receita ACANA Wild Prairie oferece ao seu gato ingredientes animais de qualidade, desde frango e Peru, peixes de água doce e ovos de capoeira. Rica em proteínas e denso em nutrientes, ACANA Wild Prairie inclui proporções WholePreyTM de carne, órgãos, cartilagem e ossos, para que seu gato receba tudo o que precisa para ter uma saúde perfeita e estar sempre feliz, saudável e forte.\nPorte Animal:\nPorte Médio\nSabor:\nAves, Peixe e Ovos",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "acana_ra_o_para_gato_wild_prairie_acana",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Composição: Frango fresco (9%), Peru fresco (9%), fígado de frango fresco (9%), frango desidratado (8.5%), Peru desidratado (8%), arenque desidratado (8%), feijão catarino inteiro, ervilhas inteiras, gordura de frango (6%), lentilhas vermelhas inteiras, grão-de-bico inteiro, lentilhas verdes inteiras, ovos de capoeira frescos (4%), pescada de captura selvagem crua (4%), truta arco-íris Arenque desidratado (24%), aveia laminada (23%), arenque do Pacífico inteiro fresco (10%), linguado inteiro fresco (6%), óleo de arenque (6%), óleo de canola extraído a frio, pescada prateada inteira fresca (4%), aveia em grão, alfafa amadurecida ao sol, fibra de lentilha, alga laminária castanha desidratada, abóbora fresca, abóbora-almiscarada fresca, pastinaca fresca, couve verde fresca, espinafres frescos, cenouras frescas, maçãs Red Delicious frescas, pêras Bartlett frescas, arenque liofilizado (0,1%), arandos frescos, mirtilos frescos.",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 37 % Matéria gorda bruta 18 % Fibra bruta 3 % Cinza bruta 9 % Teor de humidade 10 % Cálcio 1.6 % Fósforo 1.2 % Magnésio 0.1 % Taurina 0.1 % Omega-6 3.5 % Omega-3 0.6 % DHA / EPA 0.2 % / 0.2 %",
     "nutrition_parsed": {
@@ -5403,7 +5373,7 @@
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
-    "composition_ingredient_count": 36,
+    "composition_ingredient_count": 47,
     "animal_species_count": 6,
     "is_extreme_complexity": true,
     "is_simple_formula": false,
@@ -5465,12 +5435,27 @@
         12
       ],
       [
-        "Complexidade (36 ingr., 6 esp.)",
+        "Complexidade (47 ingr., 6 esp.)",
         -48
       ]
     ],
     "fiber": 3.0,
-    "ash": 9.0
+    "ash": 9.0,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.540049+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "6068498",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "acana_ra_o_para_gato_wild_prairie_acana",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "5451652",
@@ -5553,7 +5538,7 @@
     "value_ratio": 5.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.775675+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.540262+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5705,7 +5690,7 @@
     "value_ratio": 5.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.775801+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.540400+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5781,16 +5766,14 @@
     "pack_size": "emb. 7,5 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-urinary-low-calorie-affinity-advance-veterinary-diets-7638033",
     "retailer": "ZU",
-    "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba.",
+    "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba",
     "nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "description": "Caraterísticas\nPorte Animal:\nPorte Pequeno\nSabor:\nFrango, proteína de milho, proteína desidratada de ave, farinha de milho, fibra vegetal, milho, trigo, proteína desidratada de porco, proteína animal hidrolisada, gordura animal.",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "advance_veterinary_diets_ra_o_para_gato_adulto_esterilizado_urinary_low_calorie_affinity_advance_veterinary_diets",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba.",
     "raw_nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "nutrition_parsed": {
@@ -5854,8 +5837,8 @@
     "has_marine_omega": false,
     "value_ratio": 4.44,
     "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": null,
-    "reconciliation_timestamp": "2026-10-27T19:26:00.235937+00:00",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.540570+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5866,7 +5849,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "advance_sterilized_sensitive_salmon_dry",
+      "formulation_id": "advance_veterinary_diets_ra_o_para_gato_adulto_esterilizado_urinary_low_calorie_affinity_advance_veterinary_diets",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -6003,7 +5986,7 @@
     "value_ratio": 4.01,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.776197+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.540706+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6079,16 +6062,14 @@
     "pack_size": "emb. 1,5 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-affinity-advance-5451661",
     "retailer": "ZU",
-    "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba.",
+    "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba",
     "nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "description": "Caraterísticas\nPorte Animal:\nPorte Pequeno\nSabor:\nPeru",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "advance_ra_o_para_gato_adulto_esterilizado_affinity_advance",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba.",
     "raw_nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "nutrition_parsed": {
@@ -6152,8 +6133,8 @@
     "has_marine_omega": false,
     "value_ratio": 3.97,
     "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": null,
-    "reconciliation_timestamp": "2026-10-27T19:26:00.235726+00:00",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.540883+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6164,7 +6145,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "advance_sterilized_sensitive_salmon_dry",
+      "formulation_id": "advance_ra_o_para_gato_adulto_esterilizado_affinity_advance",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -6231,13 +6212,11 @@
     "retailer": "ZU",
     "body_html": "<p>Advance CAT STERILIZED SENSITIVE SALMON 1,5 Kg</p>",
     "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-salmao-affinity-advance-5451670 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "advance_ra_o_para_gato_adulto_esterilizado_salm_o_affinity_advance",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba.",
     "raw_nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "nutrition_parsed": {
@@ -6301,9 +6280,9 @@
     "has_marine_omega": false,
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
-    "raw_classification": null,
-    "reconciliation_timestamp": "2026-10-27T19:26:00.237116+00:00",
-    "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba.",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.541052+00:00",
+    "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba",
     "nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "classification": "complete",
     "has_material_conflict": false,
@@ -6315,7 +6294,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "advance_sterilized_sensitive_salmon_dry",
+      "formulation_id": "advance_ra_o_para_gato_adulto_esterilizado_salm_o_affinity_advance",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -6452,7 +6431,7 @@
     "value_ratio": 3.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.776799+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.541188+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6524,16 +6503,14 @@
     "pack_size": "emb. 3 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-borrego-purina-pro-plan-7723265",
     "retailer": "ZU",
-    "ingredients": "Composição: Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g.",
+    "ingredients": "Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g",
     "nutrition_raw": "Proteína: 55.0%; Gordura: 19.0%; Fibra: 1.0%; Cinza: 8.5%",
     "description": "",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "purina_pro_plan_ra_o_para_gato_adulto_borrego_purina_pro_plan",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Composição: Carne e subprodutos animais (carne de porco e de aves), minerais. Aditivos Aditivos nutricionais: Vitamina E (5,377 IU/kg), vitamina C (1,450 mg/kg), taurina (2,480 mg/kg); Estabilizadores da flora intestinal: Enterococcus faecium SF68 NCIMB 10415 (4b1705): 1x1010 CFU/g.",
     "raw_nutrition_raw": "Proteína: 55.0%; Gordura: 19.0%; Fibra: 1.0%; Cinza: 8.5%",
     "nutrition_parsed": {
@@ -6598,7 +6575,7 @@
     "value_ratio": 4.25,
     "carb_band": "<=15% (Baixo / Ideal) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.382812+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.541364+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6609,7 +6586,7 @@
       "classification": "verified_formulation"
     },
     "shared_assessment": {
-      "formulation_id": "zoo_pro_plan_purina_pro_plan_fortiflora_feline_probiotic_dry",
+      "formulation_id": "purina_pro_plan_ra_o_para_gato_adulto_borrego_purina_pro_plan",
       "source": "verified_shared_formulation",
       "is_ranked": true
     },
@@ -6674,16 +6651,14 @@
     "pack_size": "emb. 1,5 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
     "retailer": "ZU",
-    "ingredients": "Ingredientes: Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose.",
+    "ingredients": "Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose",
     "nutrition_raw": "Constituintes Analíticos: Proteína 38,6%, Teor de gordura 23,5%, DHA 0,15%, Fibra bruta 1,5%, Cinza bruta 7,3%, Cálcio 1,3%, Fósforo 1,0%, Sódio 0,48%, Potássio 0,83%, Magnésio 0,10%; por kg: Vitamina A 9390UI, Vitamina D3 798UI, Vitamina E 600mg, Vitamina C 90mg, Betacaroteno 1,5mg.",
     "description": "Caraterísticas\nDescrição:\nHill's Science Plan alimento para gatinho frango é um alimento completo para gatinhos com 3 semanas até 12 meses de idade e para gatas gestantes e lactantes.",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Ingredientes: Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose.",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína 38,6%, Teor de gordura 23,5%, DHA 0,15%, Fibra bruta 1,5%, Cinza bruta 7,3%, Cálcio 1,3%, Fósforo 1,0%, Sódio 0,48%, Potássio 0,83%, Magnésio 0,10%; por kg: Vitamina A 9390UI, Vitamina D3 798UI, Vitamina E 600mg, Vitamina C 90mg, Betacaroteno 1,5mg.",
     "nutrition_parsed": {
@@ -6810,7 +6785,22 @@
       ]
     ],
     "fiber": 1.5,
-    "ash": 7.3
+    "ash": 7.3,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.541526+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8045059",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "8375243",
@@ -6900,7 +6890,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.777927+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.541781+00:00",
     "ingredients": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%), aveia, amido de batata, salmão fresco (3%), polpa de beterraba, fibra vegetal, linhaça em pó, minerais, vitaminas, algas marinhas, mananoligossacarídeos, frutoligossacarídeos, arando, extrato de Yucca Schidigera.",
     "nutrition_raw": "Constituintes analíticos: Proteína bruta 38%, Matéria Gorda Bruta 20,0%, Cinzas 7%, Fibra bruta 3,5%, Humidade 8%, Cálcio 1,7%, Fósforo 1,1%",
     "classification": "complete",
@@ -6974,16 +6964,14 @@
     "pack_size": "emb. 1,5 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-savoury-duo-pato-e-figado-purina-pro-plan-7075554",
     "retailer": "ZU",
-    "ingredients": "Ingredientes: Pato (14%), arroz, farinha de glúten de milho, proteína de aves desidratada, farinha de glúten de trigo, concentrado proteico de ervilha, semola de trigo, fígado (4%), milho, celulose, minerais, gordura animal, ovo desidratado, óleo de peixe, vísceras organoléticas, leveduras.",
+    "ingredients": "Pato (14%), arroz, farinha de glúten de milho, proteína de aves desidratada, farinha de glúten de trigo, concentrado proteico de ervilha, semola de trigo, fígado (4%), milho, celulose, minerais, gordura animal, ovo desidratado, óleo de peixe, vísceras organoléticas, leveduras",
     "nutrition_raw": "Constituintes Analíticos: Proteína bruta 42,0%; Matéria gorda bruta 13,0%; Cinza bruta 7,5%; Fibra bruta 5,0%.",
     "description": "Caraterísticas\nDescrição:\nPurina PRO PLAN Sterilised com OPTISAVOUR é um alimento seco completo, rico em pato com fígado, para gatos adultos esterilizados ou castrados. Contém combinações específicas de ingredientes, formuladas cientificamente para fazer a diferença na saúde do gato a longo prazo. Inclui OPTISAVOUR, é formulado com dois sabores e rico em proteínas para uma receita muito saborosa e palatável.  A fórmula foi desenvolvida para ajudar os gatos esterilizados a manterem uma condição saudável durante a sua vida adulta. Os níveis de proteína, gordura e carbohidratos foram especialmente adaptados para ajudar a manter um peso corporal ideal nos gatos esterilizados.\nSabor:\nPato",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_savoury_duo_pato_e_f_gado_purina_pro_plan",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Ingredientes: Pato (14%), arroz, farinha de glúten de milho, proteína de aves desidratada, farinha de glúten de trigo, concentrado proteico de ervilha, semola de trigo, fígado (4%), milho, celulose, minerais, gordura animal, ovo desidratado, óleo de peixe, vísceras organoléticas, leveduras.",
     "raw_nutrition_raw": "Constituintes Analíticos: Proteína bruta 42,0%; Matéria gorda bruta 13,0%; Cinza bruta 7,5%; Fibra bruta 5,0%.",
     "nutrition_parsed": {
@@ -7102,7 +7090,22 @@
       ]
     ],
     "fiber": 5.0,
-    "ash": 7.5
+    "ash": 7.5,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.541947+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "7075554",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_savoury_duo_pato_e_f_gado_purina_pro_plan",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "8872239",
@@ -7113,16 +7116,14 @@
     "pack_size": "emb. 10 kg",
     "pdp_url": "https://www.zu.pt/products/racao-para-gato-adulto-pato-purenatural-8872239",
     "retailer": "ZU",
-    "ingredients": "Pato 51,5% (pato fresco 27%, farinha de pato 21%, gordura de pato 3,5%), salmão fresco (17%), arroz, aveia, polpa de beterraba (3,5%), caldo de frango (2,5%), linhaça, minerais, vitaminas, psyllium (0,15%), FOS (1000 mg/kg), MOS (650 mg/kg), glucosamina, condroitina, arando (0,03%), extrato de yucca schidigera.",
+    "ingredients": "Pato 51,5% (pato fresco 27%, farinha de pato 21%, gordura de pato 3,5%), salmão fresco (17%), arroz, aveia, polpa de beterraba (3,5%), caldo de frango (2,5%), linhaça, minerais, vitaminas, psyllium (0,15%), FOS (1000 mg/kg), MOS (650 mg/kg), glucosamina, condroitina, arando (0,03%), extrato de yucca schidigera",
     "nutrition_raw": "Proteína bruta 34%, gordura bruta 17%, fibra bruta 2%, cinza bruta 8,4%, humidade 7%, ENA 31,6%,",
     "description": "Caraterísticas\nDescrição:\nRação seca de elevada qualidade e hipoalergénica, ideal para gatos adultos. A Purenatural Adult Duck é um alimento completo e natural com fontes de proteína de fácil digestão e elevada palatabilidade, sendo por isso muito apreciados até pelos gatos mais exigentes. Através destas fontes de proteína animal, o gato obtém todos os aminoácidos essenciais e o peixe contribui para um equilíbrio adequado de ácidos gordos ómega?3 e ómega?6, benéficos para a saúde da pele e do pelo.\nOs croquetes crocantes ajudam a promover uma boa saúde oral, contribuindo para a redução da placa bacteriana e do tártaro.\nA alimentação Purenatural contém ingredientes naturais e é isenta de conservantes, corantes e aromatizantes artificiais.\nSabor:\nPato",
-    "is_reconciled": false,
-    "formulation_id": null,
+    "is_reconciled": true,
+    "formulation_id": "purenatural_ra_o_para_gato_adulto_pato_purenatural",
     "has_conflicts": false,
     "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
+    "reconciliation_notes": [],
     "raw_ingredients": "Pato 51,5% (pato fresco 27%, farinha de pato 21%, gordura de pato 3,5%), salmão fresco (17%), arroz, aveia, polpa de beterraba (3,5%), caldo de frango (2,5%), linhaça, minerais, vitaminas, psyllium (0,15%), FOS (1000 mg/kg), MOS (650 mg/kg), glucosamina, condroitina, arando (0,03%), extrato de yucca schidigera.",
     "raw_nutrition_raw": "Proteína bruta 34%, gordura bruta 17%, fibra bruta 2%, cinza bruta 8,4%, humidade 7%, ENA 31,6%,",
     "nutrition_parsed": {
@@ -7237,7 +7238,22 @@
       ]
     ],
     "fiber": 2.0,
-    "ash": 8.4
+    "ash": 8.4,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.542153+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8872239",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "purenatural_ra_o_para_gato_adulto_pato_purenatural",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
   },
   {
     "pid": "3690303",
@@ -7320,7 +7336,7 @@
     "value_ratio": 3.38,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.779080+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.542313+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7472,7 +7488,7 @@
     "value_ratio": 2.46,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.779222+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.542454+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7624,7 +7640,7 @@
     "value_ratio": 1.32,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.779346+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.542585+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7776,7 +7792,7 @@
     "value_ratio": 1.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.777128+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.542723+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9207,7 +9223,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.778053+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.546595+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9494,7 +9510,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.778452+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.547262+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -11373,7 +11389,7 @@
     "value_ratio": -1.77,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.779525+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.553324+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -15123,7 +15139,7 @@
     "value_ratio": -16.29,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.787568+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.564790+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -15576,7 +15592,7 @@
     "value_ratio": -10.23,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.793132+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.565920+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -18776,7 +18792,7 @@
     "value_ratio": -15.49,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.800152+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.575493+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19078,7 +19094,7 @@
     "value_ratio": -20.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.800770+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.576172+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21857,7 +21873,7 @@
     "value_ratio": -26.75,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.797486+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.583950+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22155,7 +22171,7 @@
     "value_ratio": -38.18,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.797809+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.584469+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22303,7 +22319,7 @@
     "value_ratio": -38.65,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.797975+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.584669+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22451,7 +22467,7 @@
     "value_ratio": -34.68,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.798534+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.584796+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -23596,7 +23612,7 @@
     "value_ratio": -20.8,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.800335+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.588333+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24206,7 +24222,7 @@
     "value_ratio": -31.89,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.801156+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.589809+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -32503,7 +32519,7 @@
     "carb_band": ">35% (Muito Alto) (Est.)",
     "has_material_conflict": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-14T19:33:02.815982+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.615600+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37055,6 +37071,119 @@
     ],
     "fiber": 2.5,
     "ash": 5.3
+  },
+  {
+    "pid": "6586790",
+    "name": "Ração para Gato Esterilizado Presunto Schesir",
+    "brand": "Schesir",
+    "price": 9.58,
+    "unit_price_kg": 6.39,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-esterilizado-presunto-schesir-6586790",
+    "retailer": "ZU",
+    "ingredients": "Presunto",
+    "nutrition_raw": "Constituintes Analíticos: Proteína 38,2%, Teor de gordura 12,8%, Fibra bruta 9,3%, Cinza bruta 5,9%, Cálcio 0,93%, Fósforo 0,72%, Sódio 0,32%, Potássio 0,71%, Magnésio 0,09%;",
+    "description": "Caraterísticas\nDescrição:\nRação seca com sabor a presunto para gatos adultos esterilizados ou com excesso de peso.\nPorte Animal:\nPorte Médio\nSabor:\nPresunto",
+    "is_reconciled": true,
+    "formulation_id": "schesir_ra_o_para_gato_esterilizado_presunto_schesir",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Ingredientes: Presunto",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 38,2%, Teor de gordura 12,8%, Fibra bruta 9,3%, Cinza bruta 5,9%, Cálcio 0,93%, Fósforo 0,72%, Sódio 0,32%, Potássio 0,71%, Magnésio 0,09%;",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 38.2,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 12.8,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 5.9,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 9.3,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 0.93,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 0.72,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": 0.09,
+        "status": "valid"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.29
+    },
+    "score": null,
+    "tier": "Não classificado (Dados insuficientes)",
+    "is_kitten": false,
+    "is_sterilised": true,
+    "is_ranked": false,
+    "unranked_reasons": [
+      "invalid_composition"
+    ],
+    "first_ingredient": null,
+    "is_grain_free": null,
+    "is_fractionated": null,
+    "has_corn_gluten": null,
+    "has_colorants": null,
+    "has_taurine": false,
+    "has_marine_omega": false,
+    "value_ratio": null,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 38.2,
+    "fat": 12.8,
+    "carbs": 25.8,
+    "meat_pct": null,
+    "has_grains": false,
+    "has_sugar": null,
+    "has_organs": false,
+    "composition_ingredient_count": 0,
+    "animal_species_count": 0,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [],
+    "fiber": 9.3,
+    "ash": 5.9,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-14T19:43:29.629775+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "6586790",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "schesir_ra_o_para_gato_esterilizado_presunto_schesir",
+      "source": "verified_shared_formulation",
+      "is_ranked": false
+    }
   },
   {
     "pid": "6500708",

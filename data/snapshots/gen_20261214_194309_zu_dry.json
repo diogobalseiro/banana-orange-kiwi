@@ -257,180 +257,6 @@
     "conf": false
   },
   {
-    "id": "8872254",
-    "n": "Ração para Gato Adulto Peixe Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 42.49,
-    "pkg": 7.08,
-    "fi": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
-    "fresh": true,
-    "meat_pct": 55,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 132,
-    "vr": 18.64,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 13.0,
-    "fib": 1.0,
-    "ash": 6.5,
-    "carb": 31.5,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 22,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (55%)",
-        18
-      ],
-      [
-        "Cereais integrais de melhor digestibilidade",
-        -24
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (31.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (6.5%)",
-        6
-      ],
-      [
-        "Complexidade (22 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872254",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8872244",
-    "n": "Ração para Gato Adulto Peixe Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 19.71,
-    "pkg": 9.86,
-    "fi": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
-    "fresh": true,
-    "meat_pct": 55,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 132,
-    "vr": 13.39,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 13.0,
-    "fib": 1.0,
-    "ash": 6.5,
-    "carb": 31.5,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 22,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Bom teor de carne (55%)",
-        18
-      ],
-      [
-        "Cereais integrais de melhor digestibilidade",
-        -24
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (31.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (6.5%)",
-        6
-      ],
-      [
-        "Complexidade (22 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872244",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "8872249",
     "n": "Ração para Gato Adulto Mini Carne Vermelha Wilder Purenatural",
     "b": "Purenatural",
@@ -601,6 +427,180 @@
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872248",
     "r": "ZU",
     "fid": "purenatural_wilder_carne_vermelha_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8872254",
+    "n": "Ração para Gato Adulto Peixe Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 42.49,
+    "pkg": 7.08,
+    "fi": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
+    "fresh": true,
+    "meat_pct": 55,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 123,
+    "vr": 17.37,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 40.0,
+    "fat": 13.0,
+    "fib": 1.0,
+    "ash": 6.5,
+    "carb": 31.5,
+    "cb": "25-35% (Elevado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 22,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (55%)",
+        18
+      ],
+      [
+        "Cereais integrais de melhor digestibilidade",
+        -24
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (31.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (6.5%)",
+        6
+      ],
+      [
+        "Complexidade (22 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872254",
+    "r": "ZU",
+    "fid": "purenatural_ra_o_para_gato_adulto_peixe_wilder_purenatural",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8872244",
+    "n": "Ração para Gato Adulto Peixe Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 19.71,
+    "pkg": 9.86,
+    "fi": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
+    "fresh": true,
+    "meat_pct": 55,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 123,
+    "vr": 12.47,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 40.0,
+    "fat": 13.0,
+    "fib": 1.0,
+    "ash": 6.5,
+    "carb": 31.5,
+    "cb": "25-35% (Elevado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 22,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (55%)",
+        18
+      ],
+      [
+        "Cereais integrais de melhor digestibilidade",
+        -24
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (31.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (6.5%)",
+        6
+      ],
+      [
+        "Complexidade (22 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-peixe-wilder-purenatural-8872244",
+    "r": "ZU",
+    "fid": "purenatural_ra_o_para_gato_adulto_peixe_wilder_purenatural",
     "rec": true,
     "conf": false
   },
@@ -869,8 +869,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-author-esterilizado-frango-ownat-8031180",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_author_esterilizado_frango_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1043,8 +1043,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-author-grain-free-frango-ownat-8031179",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_esterilizado_author_grain_free_frango_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -1312,8 +1312,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-pacifica-acana-474365",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_pacifica_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -1415,8 +1415,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-pato-acana-grasslands-7306698",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_pato_acana_grasslands",
+    "rec": true,
     "conf": false
   },
   {
@@ -1601,8 +1601,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-grasslands-acana-6068481",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_grasslands_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -1700,8 +1700,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-indoor-entree-acana-477271",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_indoor_entr_e_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -1787,91 +1787,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-selected-sem-cereais-frango-nature-s-variety-7413214",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "6586790",
-    "n": "Ração para Gato Esterilizado Presunto Schesir",
-    "b": "Schesir",
-    "p": 9.58,
-    "pkg": 6.39,
-    "fi": "Presunto",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 72,
-    "vr": 11.27,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 38.2,
-    "fat": 12.8,
-    "fib": 9.3,
-    "ash": 5.9,
-    "carb": 25.8,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 1,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente não identificado como carne",
-        -30
-      ],
-      [
-        "Fórmula simples e limpa (1 ingr., 0 esp.)",
-        15
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Proteína ideal (38.2%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (12.8%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (25.8%)",
-        12
-      ],
-      [
-        "Fibra excessiva (9.3%)",
-        -12
-      ],
-      [
-        "Magnésio moderado (0.09%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.29)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-presunto-schesir-6586790",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "nature_s_variety_ra_o_para_gato_j_nior_selected_sem_cereais_frango_nature_s_variety",
+    "rec": true,
     "conf": false
   },
   {
@@ -2277,8 +2194,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-sem-cereais-salmao-nature-s-variety-7991786",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "nature_s_variety_ra_o_para_gato_adulto_sem_cereais_salm_o_nature_s_variety",
+    "rec": true,
     "conf": false
   },
   {
@@ -2933,8 +2850,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-sem-cereais-frango-nature-s-variety-458105",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "nature_s_variety_ra_o_para_gato_adulto_esterilizado_sem_cereais_frango_nature_s_variety",
+    "rec": true,
     "conf": false
   },
   {
@@ -3016,8 +2933,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-sem-cereais-salmao-nature-s-variety-458106",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "nature_s_variety_ra_o_para_gato_adulto_esterilizado_sem_cereais_salm_o_nature_s_variety",
+    "rec": true,
     "conf": false
   },
   {
@@ -3053,7 +2970,7 @@
     "cb": "15-25% (Moderado)",
     "simp": false,
     "ext": true,
-    "comp_cnt": 36,
+    "comp_cnt": 47,
     "sp_cnt": 6,
     "sb": [
       [
@@ -3113,14 +3030,14 @@
         12
       ],
       [
-        "Complexidade (36 ingr., 6 esp.)",
+        "Complexidade (47 ingr., 6 esp.)",
         -48
       ]
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-wild-prairie-acana-477273",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_wild_prairie_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -3360,8 +3277,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-urinary-low-calorie-affinity-advance-veterinary-diets-7638033",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_esterilizado_urinary_low_calorie_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -3518,8 +3435,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-affinity-advance-5451661",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_ra_o_para_gato_adulto_esterilizado_affinity_advance",
+    "rec": true,
     "conf": false
   },
   {
@@ -3597,8 +3514,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-salmao-affinity-advance-5451670",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_ra_o_para_gato_adulto_esterilizado_salm_o_affinity_advance",
+    "rec": true,
     "conf": false
   },
   {
@@ -3751,8 +3668,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-borrego-purina-pro-plan-7723265",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_borrego_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -3842,8 +3759,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -4008,8 +3925,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-savoury-duo-pato-e-figado-purina-pro-plan-7075554",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_savoury_duo_pato_e_f_gado_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -4087,8 +4004,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-pato-purenatural-8872239",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purenatural_ra_o_para_gato_adulto_pato_purenatural",
+    "rec": true,
     "conf": false
   },
   {
@@ -21200,6 +21117,50 @@
     "r": "ZU",
     "fid": null,
     "rec": false,
+    "conf": false
+  },
+  {
+    "id": "6586790",
+    "n": "Ração para Gato Esterilizado Presunto Schesir",
+    "b": "Schesir",
+    "p": 9.58,
+    "pkg": 6.39,
+    "fi": null,
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": true,
+    "t": "Não classificado (Dados insuficientes)",
+    "s": null,
+    "vr": null,
+    "ir": false,
+    "ur": [
+      "invalid_composition"
+    ],
+    "gf": null,
+    "grn": false,
+    "sug": null,
+    "fr": null,
+    "cg": null,
+    "col": null,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 38.2,
+    "fat": 12.8,
+    "fib": 9.3,
+    "ash": 5.9,
+    "carb": 25.8,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 0,
+    "sp_cnt": 0,
+    "sb": [],
+    "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-presunto-schesir-6586790",
+    "r": "ZU",
+    "fid": "schesir_ra_o_para_gato_esterilizado_presunto_schesir",
+    "rec": true,
     "conf": false
   },
   {
