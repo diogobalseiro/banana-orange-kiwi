@@ -2152,276 +2152,6 @@
     "conf": false
   },
   {
-    "id": "8843155",
-    "n": "Comida Húmida para Gato Adulto Bisque Frango e Queijo Ciao",
-    "b": "Ciao",
-    "p": 1.34,
-    "pkg": 33.5,
-    "c": "Completo",
-    "fi": "Frango (26,0%)",
-    "k": false,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.18,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": false,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": null,
-    "prot": 8.5,
-    "fat": 3.0,
-    "carb": 21.8,
-    "cb": ">20% DMB (Elevado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (50.0%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (17.6%)",
-        15
-      ],
-      [
-        "Hidratos DMB elevados (21.8%)",
-        -36
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-bisque-frango-e-queijo-ciao-8843155.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8843008",
-    "n": "Comida Húmida para Gato Adulto Stew Frango Ciao",
-    "b": "Ciao",
-    "p": 1.34,
-    "pkg": 33.5,
-    "c": "Completo",
-    "fi": "Frango (30,2%)",
-    "k": false,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.18,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": false,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": null,
-    "prot": 8.5,
-    "fat": 3.0,
-    "carb": 21.8,
-    "cb": ">20% DMB (Elevado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (50.0%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (17.6%)",
-        15
-      ],
-      [
-        "Hidratos DMB elevados (21.8%)",
-        -36
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-stew-frango-ciao-8843008.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8843036",
-    "n": "Comida Húmida para Gato Adulto Stew Frango e Atum Ciao",
-    "b": "Ciao",
-    "p": 1.34,
-    "pkg": 33.5,
-    "c": "Completo",
-    "fi": "frango (26,2%)",
-    "k": false,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.18,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": false,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": null,
-    "prot": 8.5,
-    "fat": 3.0,
-    "carb": 21.8,
-    "cb": ">20% DMB (Elevado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (50.0%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (17.6%)",
-        15
-      ],
-      [
-        "Hidratos DMB elevados (21.8%)",
-        -36
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-stew-frango-e-atum-ciao-8843036.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8843169",
-    "n": "Comida Húmida para Gato Adulto Bisque Frango Ciao",
-    "b": "Ciao",
-    "p": 1.34,
-    "pkg": 33.5,
-    "c": "Completo",
-    "fi": "Frango (30,0%)",
-    "k": false,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.18,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": false,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": null,
-    "prot": 8.5,
-    "fat": 3.0,
-    "carb": 21.8,
-    "cb": ">20% DMB (Elevado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (50.0%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (17.6%)",
-        15
-      ],
-      [
-        "Hidratos DMB elevados (21.8%)",
-        -36
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-bisque-frango-ciao-8843169.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8843153",
-    "n": "Comida Húmida para Gato Adulto Stew Frango e Salmão Ciao",
-    "b": "Ciao",
-    "p": 1.34,
-    "pkg": 33.5,
-    "c": "Completo",
-    "fi": "Frango (26,2%)",
-    "k": false,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.18,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": false,
-    "veg": false,
-    "org": false,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": null,
-    "prot": 8.5,
-    "fat": 3.0,
-    "carb": 21.8,
-    "cb": ">20% DMB (Elevado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB boa (50.0%)",
-        15
-      ],
-      [
-        "Gordura DMB baixa/moderada (17.6%)",
-        15
-      ],
-      [
-        "Hidratos DMB elevados (21.8%)",
-        -36
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-stew-frango-e-salmao-ciao-8843153.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "8843007",
     "n": "Comida Húmida para Gato Adulto Paté Frango e Queijo Ciao",
     "b": "Ciao",
@@ -14351,6 +14081,181 @@
     "r": "Continente",
     "fid": null,
     "rec": false,
+    "conf": false
+  },
+  {
+    "id": "8843155",
+    "n": "Comida Húmida para Gato Adulto Bisque Frango e Queijo Ciao",
+    "b": "Ciao",
+    "p": 1.34,
+    "pkg": 33.5,
+    "c": "Completo",
+    "fi": "Frango (26,0%)",
+    "k": false,
+    "t": "Não classificado (Dados insuficientes)",
+    "s": null,
+    "vr": null,
+    "ir": false,
+    "ur": [
+      "missing_analytical_constituents"
+    ],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": false,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": null,
+    "prot": null,
+    "fat": null,
+    "carb": null,
+    "cb": "N/D",
+    "sb": [],
+    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-bisque-frango-e-queijo-ciao-8843155.html",
+    "r": "Continente",
+    "fid": "ciao_bisque_frango_e_queijo",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8843008",
+    "n": "Comida Húmida para Gato Adulto Stew Frango Ciao",
+    "b": "Ciao",
+    "p": 1.34,
+    "pkg": 33.5,
+    "c": "Completo",
+    "fi": "Frango (30,2%)",
+    "k": false,
+    "t": "Não classificado (Dados insuficientes)",
+    "s": null,
+    "vr": null,
+    "ir": false,
+    "ur": [
+      "missing_analytical_constituents"
+    ],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": false,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": null,
+    "prot": null,
+    "fat": null,
+    "carb": null,
+    "cb": "N/D",
+    "sb": [],
+    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-stew-frango-ciao-8843008.html",
+    "r": "Continente",
+    "fid": "ciao_stew_frango",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8843036",
+    "n": "Comida Húmida para Gato Adulto Stew Frango e Atum Ciao",
+    "b": "Ciao",
+    "p": 1.34,
+    "pkg": 33.5,
+    "c": "Completo",
+    "fi": "frango (26,2%)",
+    "k": false,
+    "t": "Não classificado (Dados insuficientes)",
+    "s": null,
+    "vr": null,
+    "ir": false,
+    "ur": [
+      "missing_analytical_constituents"
+    ],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": false,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": null,
+    "prot": null,
+    "fat": null,
+    "carb": null,
+    "cb": "N/D",
+    "sb": [],
+    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-stew-frango-e-atum-ciao-8843036.html",
+    "r": "Continente",
+    "fid": "ciao_stew_frango_e_atum",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8843169",
+    "n": "Comida Húmida para Gato Adulto Bisque Frango Ciao",
+    "b": "Ciao",
+    "p": 1.34,
+    "pkg": 33.5,
+    "c": "Completo",
+    "fi": "Frango (30,0%)",
+    "k": false,
+    "t": "Não classificado (Dados insuficientes)",
+    "s": null,
+    "vr": null,
+    "ir": false,
+    "ur": [
+      "missing_analytical_constituents"
+    ],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": false,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": null,
+    "prot": null,
+    "fat": null,
+    "carb": null,
+    "cb": "N/D",
+    "sb": [],
+    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-bisque-frango-ciao-8843169.html",
+    "r": "Continente",
+    "fid": "ciao_bisque_frango",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8843153",
+    "n": "Comida Húmida para Gato Adulto Stew Frango e Salmão Ciao",
+    "b": "Ciao",
+    "p": 1.34,
+    "pkg": 33.5,
+    "c": "Completo",
+    "fi": "Frango (26,2%)",
+    "k": false,
+    "t": "Não classificado (Dados insuficientes)",
+    "s": null,
+    "vr": null,
+    "ir": false,
+    "ur": [
+      "missing_analytical_constituents"
+    ],
+    "sug": false,
+    "grn": false,
+    "veg": false,
+    "org": false,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": null,
+    "prot": null,
+    "fat": null,
+    "carb": null,
+    "cb": "N/D",
+    "sb": [],
+    "u": "https://www.continente.pt/produto/comida-humida-para-gato-adulto-stew-frango-e-salmao-ciao-8843153.html",
+    "r": "Continente",
+    "fid": "ciao_stew_frango_e_salmão",
+    "rec": true,
     "conf": false
   },
   {

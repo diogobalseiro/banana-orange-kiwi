@@ -955,14 +955,14 @@
         -36
       ],
       [
-        "Rácio Ca:P ideal (1.0)",
+        "Rácio Ca:P ideal (1.11)",
         12
       ]
     ],
     "u": "https://www.zu.pt/products/comida-humida-para-gato-adulto-esterilizado-sem-cereais-frango-saquetas-smaak-8375249",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "smaak_esterilizado_sem_cereais_frango_saquetas",
+    "rec": true,
     "conf": false
   },
   {

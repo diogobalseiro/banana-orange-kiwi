@@ -28324,5 +28324,113 @@
       ]
     },
     "notes": "Auto-added from unreconciled dry products. Score: -414"
+  },
+  "ciao_bisque_frango_e_queijo": {
+    "category": "wet",
+    "brand": "Ciao",
+    "line": "",
+    "description": "Bisque Frango e Queijo",
+    "life_stage": "adult",
+    "verified": {
+      "ingredients": "Frango (26,0%), queijo (4,0%), gordura de frango, tapioca (seca), extrato de vieira, carbonato de cálcio, inulina (0,2%), sulfato de magnésio hepta-hidratado.",
+      "nutrition_raw": "Aditivos tecnológicos: goma de guar. Aditivos organoléticos: aromatizantes, oleorresina de páprica (cor), óxido de ferro (cor). Aditivos nutricionais:",
+      "classification": "complete"
+    },
+    "retailer_matches": {
+      "continente": [
+        "8843155"
+      ]
+    },
+    "notes": "Added to verify all wet products. Score: 6. Verify against manufacturer."
+  },
+  "ciao_bisque_frango": {
+    "category": "wet",
+    "brand": "Ciao",
+    "line": "",
+    "description": "Bisque Frango",
+    "life_stage": "adult",
+    "verified": {
+      "ingredients": "Frango (30,0%), gordura de frango, tapioca (seca), extrato de vieira, carbonato de cálcio, inulina (0,2%), sulfato de magnésio hepta-hidratado.",
+      "nutrition_raw": "Aditivos tecnológicos: goma de guar. Aditivos organoléticos: aromatizantes, oleorresina de páprica (cor), óxido de ferro (cor). Aditivos nutricionais:",
+      "classification": "complete"
+    },
+    "retailer_matches": {
+      "continente": [
+        "8843169"
+      ]
+    },
+    "notes": "Added to verify all wet products. Score: 6. Verify against manufacturer."
+  },
+  "ciao_stew_frango": {
+    "category": "wet",
+    "brand": "Ciao",
+    "line": "",
+    "description": "Stew Frango",
+    "life_stage": "adult",
+    "verified": {
+      "ingredients": "Frango (30,2%), gordura de frango, tapioca (seca), extrato de vieira, carbonato de cálcio, inulina (0,2%), sulfato de magnésio hepta-hidratado.",
+      "nutrition_raw": "Aditivos tecnológicos: goma de guar, goma xantana. Aditivos organoléticos: aromatizantes, oleorresina de páprica (cor), óxido de ferro (cor).",
+      "classification": "complete"
+    },
+    "retailer_matches": {
+      "continente": [
+        "8843008"
+      ]
+    },
+    "notes": "Added to verify all wet products. Score: 6. Verify against manufacturer."
+  },
+  "ciao_stew_frango_e_atum": {
+    "category": "wet",
+    "brand": "Ciao",
+    "line": "",
+    "description": "Stew Frango e Atum",
+    "life_stage": "adult",
+    "verified": {
+      "ingredients": "frango (26,2%), atum (4,0%), gordura de frango, tapioca (seca), extrato de vieira, carbonato de cálcio, inulina (0,2%), sulfato de magnésio hepta-hidratado.",
+      "nutrition_raw": "Aditivos tecnológicos: goma de guar, goma xantana. Aditivos organoléticos: aromatizantes, oleorresina de páprica (cor), óxido de ferro (cor).",
+      "classification": "complete"
+    },
+    "retailer_matches": {
+      "continente": [
+        "8843036"
+      ]
+    },
+    "notes": "Added to verify all wet products. Score: 6. Verify against manufacturer."
+  },
+  "ciao_stew_frango_e_salmão": {
+    "category": "wet",
+    "brand": "Ciao",
+    "line": "",
+    "description": "Stew Frango e Salmão",
+    "life_stage": "adult",
+    "verified": {
+      "ingredients": "Frango (26,2%), salmão (4,0%), gordura de frango, tapioca (seca), extrato de vieira, carbonato de cálcio, inulina (0,2%), sulfato de magnésio hepta-hidratado.",
+      "nutrition_raw": "Aditivos tecnológicos: goma de guar, goma xantana. Aditivos organoléticos: aromatizantes, oleorresina de páprica (cor), óxido de ferro (cor).",
+      "classification": "complete"
+    },
+    "retailer_matches": {
+      "continente": [
+        "8843153"
+      ]
+    },
+    "notes": "Added to verify all wet products. Score: 6. Verify against manufacturer."
+  },
+  "smaak_esterilizado_sem_cereais_frango_saquetas": {
+    "category": "wet",
+    "brand": "Smaak",
+    "line": "",
+    "description": "Esterilizado Sem Cereais Frango Saquetas",
+    "life_stage": "neutered",
+    "verified": {
+      "ingredients": "Composição: 85% de carne e derivados de origem animal nos filetes (dos quais 75% de frango), 4% de cenoura preta, 3% de farinha de ervilha, 2% de lignocelulose, 1% de minerais.",
+      "nutrition_raw": "Proteína bruta 5.5%, Matéria Gorda Bruta 3.5%, Cinzas brutas 0.8%, Fibras brutas 0.5%, Humidade 84%, NFE 5.7%, Cálcio 0.2%, Fósforo 0.18%.",
+      "classification": "complete"
+    },
+    "retailer_matches": {
+      "zu": [
+        "8375249"
+      ]
+    },
+    "notes": "Added to verify all wet products. Score: 12. Verify against manufacturer."
   }
 }
