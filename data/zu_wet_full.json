@@ -115,7 +115,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.333095+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.532626+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995619",
@@ -240,7 +240,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.333281+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.532800+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995621",
@@ -365,7 +365,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.333428+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.532936+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995618",
@@ -490,7 +490,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.333591+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.533086+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995552",
@@ -615,7 +615,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.333736+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.533218+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995554",
@@ -736,7 +736,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.333896+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.533381+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8375398",
@@ -834,7 +834,7 @@
     "value_ratio": 5.47,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.334398+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.533885+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -958,7 +958,7 @@
     "value_ratio": 5.2,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.334772+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.534260+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1100,7 +1100,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.334938+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.534427+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "6935947",
@@ -1215,7 +1215,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.335122+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.534607+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "6935950",
@@ -1312,7 +1312,7 @@
     "value_ratio": 1.47,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.335292+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.534760+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1443,7 +1443,7 @@
     "value_ratio": 3.11,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.335484+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.534949+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1567,7 +1567,7 @@
     "value_ratio": 2.41,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.335650+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.535111+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1626,7 +1626,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_delicias_peixe_oceano_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T19:43:28.335767+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.535216+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1845,7 +1845,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.335918+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.535368+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8537309",
@@ -1972,7 +1972,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.336109+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.535556+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8509019",
@@ -2354,7 +2354,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_vaca_tomate_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T19:43:28.337652+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.537149+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2482,7 +2482,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_duo_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T19:43:28.337775+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.537258+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2740,7 +2740,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_junior_veal_mousse_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T19:43:28.338354+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.537828+00:00",
     "classification": "Completo",
     "formulation_notes": "Kitten formula with elevated protein and fat for growth. Contains taurine for eye and heart development.",
     "has_material_conflict": false,
@@ -7570,7 +7570,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_delicias_suculentas_frango_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T19:43:28.354708+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.554410+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7702,7 +7702,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_frango_cenouras_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T19:43:28.354829+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.554530+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -8519,7 +8519,7 @@
     "value_ratio": null,
     "carb_band": ">20% DMB (Elevado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.357582+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.557315+00:00",
     "ingredients": "Carnes e subprodutos animais (frango 35%), subprodutos de origem vegetal, substâncias minerais, óleos e gorduras.",
     "nutrition_raw": "Proteína: 8.2%, Matéria gorda: 4.0%, Fibra bruta: 0.3%, Cinza bruta: 1.6%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -16633,7 +16633,7 @@
     "value_ratio": null,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.384354+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.584433+00:00",
     "ingredients": "Carnes e subprodutos animais, extratos de proteínas vegetais, peixes e subprodutos de peixes (dos quais 4% salmão), substâncias minerais, legumes, açúcares, leveduras.",
     "nutrition_raw": "Humidade: 82.0%, Proteína bruta: 11.5%, Matéria gorda bruta: 2.5%, Cinza bruta: 2.5%, Fibra bruta: 0.7%",
     "has_material_conflict": false,
@@ -16769,7 +16769,7 @@
     "value_ratio": null,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.384736+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.584811+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais 4% vaca), extratos de proteínas vegetais, substâncias minerais, legumes, açúcares, leveduras.",
     "nutrition_raw": "Humidade: 82.0%, Proteína bruta: 11.5%, Matéria gorda bruta: 2.5%, Cinza bruta: 2.5%, Fibra bruta: 0.7%",
     "has_material_conflict": false,
@@ -18039,7 +18039,7 @@
     "value_ratio": -22.54,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.388768+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.588949+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18418,7 +18418,7 @@
     "value_ratio": -22.54,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.390011+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.590231+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -25870,7 +25870,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.415886+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.616932+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais 4% carne), subprodutos de origem vegetal, substâncias minerais, legumes (0,9% feijão-verde desidratado), açúcares.",
     "nutrition_raw": "Proteína bruta: 9.0%, Matéria gorda bruta: 3.5%, Cinza bruta: 2.0%, Fibra bruta: 0.7%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26006,7 +26006,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.416040+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.617084+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais 4% carne), subprodutos de origem vegetal, substâncias minerais, legumes (0,9% feijão-verde desidratado), açúcares.",
     "nutrition_raw": "Proteína bruta: 9.0%, Matéria gorda bruta: 3.5%, Cinza bruta: 2.0%, Fibra bruta: 0.7%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26142,7 +26142,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.416415+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.617458+00:00",
     "ingredients": "Carnes e subprodutos animais, peixes e subprodutos de peixes (bacalhau 4%), subprodutos de origem vegetal, substâncias minerais, açúcares.",
     "nutrition_raw": "Proteína: 9.0%, Matéria gorda: 4.0%, Fibra bruta: 0.8%, Cinza bruta: 2.0%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26278,7 +26278,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.416785+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.617823+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais frango 4%), subprodutos de origem vegetal, substâncias minerais, açúcares.",
     "nutrition_raw": "Proteína: 9.0%, Matéria gorda: 4.0%, Fibra bruta: 0.8%, Cinza bruta: 2.0%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26414,7 +26414,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.417144+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.618186+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais frango 4%), subprodutos de origem vegetal, substâncias minerais, açúcares.",
     "nutrition_raw": "Proteína: 9.0%, Matéria gorda: 4.0%, Fibra bruta: 0.8%, Cinza bruta: 2.0%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -27181,7 +27181,7 @@
     "value_ratio": -15.31,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.419702+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.620825+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27438,7 +27438,7 @@
     "value_ratio": -27.71,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.420490+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.621649+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27573,7 +27573,7 @@
     "value_ratio": -27.71,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.420864+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.622028+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27708,7 +27708,7 @@
     "value_ratio": -27.78,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.421241+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.622410+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31108,7 +31108,7 @@
     "value_ratio": -12.01,
     "carb_band": ">20% DMB (Elevado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T19:43:28.433263+00:00",
+    "reconciliation_timestamp": "2026-12-14T19:59:17.634842+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",

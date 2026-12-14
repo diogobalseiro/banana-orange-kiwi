@@ -7413,8 +7413,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-bolas-de-pelo-salmao-continente-pet-care-8607741.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_care_ra_o_para_gato_adulto_bolas_de_pelo_salm_o_continente_pet_care",
+    "rec": true,
     "conf": false
   },
   {
@@ -7520,8 +7520,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-homestead-harvest-acana-7306915.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_homestead_harvest_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -7627,8 +7627,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-homestead-harvest-acana-7306914.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_homestead_harvest_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -7734,8 +7734,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-homestead-harvest-acana-7306912.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_homestead_harvest_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -7821,8 +7821,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-continente-pet-premium-8607727.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_premium_ra_o_para_gato_adulto_esterilizado_salm_o_continente_pet_premium",
+    "rec": true,
     "conf": false
   },
   {
@@ -8130,279 +8130,6 @@
     "conf": false
   },
   {
-    "id": "4027259",
-    "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
-    "b": "Purina One",
-    "p": 13.99,
-    "pkg": 9.33,
-    "fi": "Pulmão de vaca (16%)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 0,
-    "vr": 0.0,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-4027259.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "469966",
-    "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
-    "b": "Purina One",
-    "p": 7.69,
-    "pkg": 9.61,
-    "fi": "Pulmão de vaca (16%)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 0,
-    "vr": 0.0,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-3642975.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "3642975",
-    "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
-    "b": "Purina One",
-    "p": 7.69,
-    "pkg": 9.61,
-    "fi": "Pulmão de vaca (16%)",
-    "fresh": false,
-    "meat_pct": 16,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 0,
-    "vr": 0.0,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-3642975.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "464369",
     "n": "Ração para Gato Adulto Esterilizado Bolas de Pelo Affinity Ultima",
     "b": "Affinity Ultima",
@@ -8553,6 +8280,279 @@
     "conf": false
   },
   {
+    "id": "469966",
+    "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
+    "b": "Purina One",
+    "p": 7.69,
+    "pkg": 9.61,
+    "fi": "Pulmão de vaca (16%)",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -9,
+    "vr": -0.94,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": true,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-3642975.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_vaca_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "3642975",
+    "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
+    "b": "Purina One",
+    "p": 7.69,
+    "pkg": 9.61,
+    "fi": "Pulmão de vaca (16%)",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -9,
+    "vr": -0.94,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": true,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-3642975.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_vaca_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "4027259",
+    "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
+    "b": "Purina One",
+    "p": 13.99,
+    "pkg": 9.33,
+    "fi": "Pulmão de vaca (16%)",
+    "fresh": false,
+    "meat_pct": 16,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -9,
+    "vr": -0.96,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": true,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-4027259.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_vaca_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "7702557",
     "n": "Ração para Gato Adulto Esterilizado Vaca Purina One",
     "b": "Purina One",
@@ -8635,443 +8635,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-7702557.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "469967",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
-    "b": "Purina One",
-    "p": 7.69,
-    "pkg": 9.61,
-    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
-    "fresh": false,
-    "meat_pct": 15,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.25,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-4875139.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "4875139",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
-    "b": "Purina One",
-    "p": 7.69,
-    "pkg": 9.61,
-    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
-    "fresh": false,
-    "meat_pct": 15,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.25,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-4875139.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7719092",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
-    "b": "Purina One",
-    "p": 25.99,
-    "pkg": 9.28,
-    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
-    "fresh": false,
-    "meat_pct": 15,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.29,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-7719092.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "6101510",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
-    "b": "Purina One",
-    "p": 13.99,
-    "pkg": 9.33,
-    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
-    "fresh": false,
-    "meat_pct": 15,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.29,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-6101510.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8297357",
-    "n": "Ração para Gato Adulto Esterilizado Frango Purina One",
-    "b": "Purina One",
-    "p": 58.99,
-    "pkg": 7.87,
-    "fi": "Frango (17%) (incluindo osso, carne, pele)",
-    "fresh": false,
-    "meat_pct": 17,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.52,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 37.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína ideal (37.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-frango-purina-one-8297357.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_vaca_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -9478,6 +9043,180 @@
     "conf": false
   },
   {
+    "id": "469967",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
+    "b": "Purina One",
+    "p": 7.69,
+    "pkg": 9.61,
+    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
+    "fresh": false,
+    "meat_pct": 15,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -2.19,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-4875139.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "4875139",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
+    "b": "Purina One",
+    "p": 7.69,
+    "pkg": 9.61,
+    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
+    "fresh": false,
+    "meat_pct": 15,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -2.19,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-4875139.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "8821602",
     "n": "Ração para Gato Sénior Vital Maturity Salmão Purina One",
     "b": "Purina One",
@@ -9556,8 +9295,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-senior-vital-maturity-salmao-purina-one-8821602.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_s_nior_vital_maturity_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -9639,8 +9378,95 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-senior-vital-maturity-frango-purina-one-8821612.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_s_nior_vital_maturity_frango_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "6101510",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
+    "b": "Purina One",
+    "p": 13.99,
+    "pkg": 9.33,
+    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
+    "fresh": false,
+    "meat_pct": 15,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -2.25,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-6101510.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -9722,8 +9548,95 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-truta-purina-one-7520331.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_truta_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7719092",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina One",
+    "b": "Purina One",
+    "p": 25.99,
+    "pkg": 9.28,
+    "fi": "Salmão (15%) (incluindo cabeça, espinhas, carne)",
+    "fresh": false,
+    "meat_pct": 15,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -2.26,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-7719092.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -9805,8 +9718,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-frango-purina-one-7719089.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -9888,8 +9801,95 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-frango-purina-one-7719089.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_frango_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8297357",
+    "n": "Ração para Gato Adulto Esterilizado Frango Purina One",
+    "b": "Purina One",
+    "p": 58.99,
+    "pkg": 7.87,
+    "fi": "Frango (17%) (incluindo osso, carne, pele)",
+    "fresh": false,
+    "meat_pct": 17,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -2.67,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 37.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína ideal (37.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-frango-purina-one-8297357.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -9967,8 +9967,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-bolas-de-pelo-frango-purina-one-5481686.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_bolas_de_pelo_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -10046,8 +10046,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-bolas-de-pelo-frango-purina-one-5481686.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_bolas_de_pelo_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -10125,8 +10125,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-indoor-peru-purina-one-2759642.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_indoor_peru_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -10204,8 +10204,87 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-indoor-peru-purina-one-2759642.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_indoor_peru_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "2932623",
+    "n": "Ração para Gato Adulto Indoor Peru Purina One",
+    "b": "Purina One",
+    "p": 13.99,
+    "pkg": 9.33,
+    "fi": "Peru (17%) (incluindo osso, carne, pele)",
+    "fresh": false,
+    "meat_pct": 17,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -27,
+    "vr": -2.89,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 36.0,
+    "fat": 13.0,
+    "fib": 5.5,
+    "ash": 8.0,
+    "carb": 29.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (29.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-indoor-peru-purina-one-2932623.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_indoor_peru_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -10283,8 +10362,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-bola-de-pelo-purina-one-7719099.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_bola_de_pelo_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -10362,8 +10441,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-delicate-purina-one-7595709.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_delicate_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -10465,8 +10544,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-bountiful-catch-acana-7306926.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "desconhecida_ra_o_para_gato_adulto_bountiful_catch_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -10568,8 +10647,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-bountiful-catch-acana-7306926.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_bountiful_catch_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -10671,83 +10750,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-bountiful-catch-acana-7306927.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "2932623",
-    "n": "Ração para Gato Adulto Indoor Peru Purina One",
-    "b": "Purina One",
-    "p": 13.99,
-    "pkg": 9.33,
-    "fi": "Peru (17%) (incluindo osso, carne, pele)",
-    "fresh": false,
-    "meat_pct": 17,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -36,
-    "vr": -3.86,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 36.0,
-    "fat": 13.0,
-    "fib": 5.5,
-    "ash": 8.0,
-    "carb": 29.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (29.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-indoor-peru-purina-one-2932623.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_bountiful_catch_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -11078,8 +11082,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-high-protein-frango-purina-one-8821618.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_high_protein_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11157,8 +11161,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-controlo-de-peso-frango-purina-one-6899037.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_esterilizado_controlo_de_peso_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11244,8 +11248,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-continente-pet-8607603.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_j_nior_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -11331,8 +11335,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-continente-pet-8607603.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_j_nior_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -11418,8 +11422,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-continente-pet-8607736.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_j_nior_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -11501,8 +11505,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-senior-frango-purina-one-5304989.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_s_nior_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11584,8 +11588,91 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-senior-frango-purina-one-5304989.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_s_nior_frango_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "6898748",
+    "n": "Ração para Gato Sénior Frango Purina One",
+    "b": "Purina One",
+    "p": 13.99,
+    "pkg": 9.33,
+    "fi": "Frango (17%) (incluindo osso, carne, pele)",
+    "fresh": false,
+    "meat_pct": 17,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -57,
+    "vr": -6.11,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 38.0,
+    "fat": 15.0,
+    "fib": 2.5,
+    "ash": 7.5,
+    "carb": 29.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 13,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        21
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos equilibrados (29.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-senior-frango-purina-one-6898748.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_s_nior_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11667,8 +11754,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-purina-one-2725470.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_j_nior_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11750,8 +11837,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-purina-one-2725470.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_j_nior_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11833,8 +11920,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-purina-one-7714810.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_j_nior_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -11916,87 +12003,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-purina-one-7719097.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "6898748",
-    "n": "Ração para Gato Sénior Frango Purina One",
-    "b": "Purina One",
-    "p": 13.99,
-    "pkg": 9.33,
-    "fi": "Frango (17%) (incluindo osso, carne, pele)",
-    "fresh": false,
-    "meat_pct": 17,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -66,
-    "vr": -7.07,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 38.0,
-    "fat": 15.0,
-    "fib": 2.5,
-    "ash": 7.5,
-    "carb": 29.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 13,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        21
-      ],
-      [
-        "Gordura acima do ideal (>13%: 15.0%)",
-        -18
-      ],
-      [
-        "Hidratos equilibrados (29.0%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-senior-frango-purina-one-6898748.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_j_nior_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -12082,8 +12090,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-vaca-e-legumes-continente-6096605.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_ra_o_para_gato_adulto_croquetes_vaca_e_legumes_continente",
+    "rec": true,
     "conf": false
   },
   {
@@ -12323,8 +12331,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-sensitive-peru-purina-one-5304991.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_sensitive_peru_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -12406,8 +12414,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-sensitive-peru-purina-one-5304991.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_sensitive_peru_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -12489,8 +12497,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-sensitive-peru-purina-one-7719100.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_sensitive_peru_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -13188,8 +13196,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-natural-frango-uppy-natur-7153194.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_natur_ra_o_para_gato_adulto_natural_sem_cereais_frango_uppy_natur",
+    "rec": true,
     "conf": false
   },
   {
@@ -13267,8 +13275,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-natural-frango-uppy-natur-7153194.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_natur_ra_o_para_gato_adulto_natural_frango_uppy_natur",
+    "rec": true,
     "conf": false
   },
   {
@@ -13346,8 +13354,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-natural-frango-uppy-natur-7153198.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "uppy_natur_ra_o_para_gato_adulto_natural_frango_uppy_natur",
+    "rec": true,
     "conf": false
   },
   {
@@ -13516,8 +13524,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-vitalidade-frango-continente-pet-8607601.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_vitalidade_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -13599,8 +13607,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-vitalidade-frango-continente-pet-8607601.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_vitalidade_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -13686,8 +13694,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-continente-pet-premium-8607735.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_premium_ra_o_para_gato_adulto_frango_continente_pet_premium",
+    "rec": true,
     "conf": false
   },
   {
@@ -13769,8 +13777,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-vitalidade-frango-continente-pet-8607734.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_vitalidade_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -13852,8 +13860,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-vitalidade-frango-continente-pet-8607725.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_vitalidade_frango_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -13935,8 +13943,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-vitalidade-frango-pack-poupanca-continente-pet-8607602.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_vitalidade_frango_pack_poupan_a_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -14350,8 +14358,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-especial-pele-e-pelo-frango-purina-one-5052448.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_especial_pele_e_pelo_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -14437,8 +14445,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-salmao-purina-one-8059764.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_j_nior_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -15389,8 +15397,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-dual-7754942.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_dual_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one_dual",
+    "rec": true,
     "conf": false
   },
   {
@@ -15468,8 +15476,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-dual-7754942.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_dual_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one_dual",
+    "rec": true,
     "conf": false
   },
   {
@@ -15547,8 +15555,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-vaca-purina-one-dual-7785006.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_dual_ra_o_para_gato_adulto_esterilizado_vaca_purina_one_dual",
+    "rec": true,
     "conf": false
   },
   {
@@ -15626,8 +15634,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-one-dual-7754946.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_dual_ra_o_para_gato_adulto_esterilizado_salm_o_purina_one_dual",
+    "rec": true,
     "conf": false
   },
   {
@@ -16167,8 +16175,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_j_nior_frango_leite_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -16246,8 +16254,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2230936.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_j_nior_frango_leite_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -16325,8 +16333,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-junior-frango-leite-e-legumes-purina-friskies-2601696.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_j_nior_frango_leite_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -16412,8 +16420,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-urinary-care-frango-purina-one-4651495.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_urinary_care_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -16732,8 +16740,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-2598210.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -16815,8 +16823,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-salmao-purina-one-2597735.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -16898,8 +16906,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-salmao-purina-one-2597735.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -16981,8 +16989,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-2598210.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -17064,8 +17072,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-apetite-dificil-purina-one-7424499.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_apetite_dif_cil_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -17147,8 +17155,91 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-salmao-purina-one-2725449.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_salm_o_purina_one",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "2725406",
+    "n": "Ração para Gato Adulto Frango Purina One",
+    "b": "Purina One",
+    "p": 13.99,
+    "pkg": 9.33,
+    "fi": "Salmão (17%) (incluindo cabeça, espinhas, carne)",
+    "fresh": false,
+    "meat_pct": 17,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -144,
+    "vr": -15.43,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 34.0,
+    "fat": 14.0,
+    "fib": 2.5,
+    "ash": 7.5,
+    "carb": 34.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 34.0%)",
+        -18
+      ],
+      [
+        "Gordura acima do ideal (>13%: 14.0%)",
+        -18
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 34.0%)",
+        -36
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-2725406.html",
+    "r": "Continente",
+    "fid": "purina_one_ra_o_para_gato_adulto_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -17230,8 +17321,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-salmao-purina-one-7719096.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_salm_o_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -17313,8 +17404,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-7719093.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -17323,7 +17414,7 @@
     "b": "Purina One",
     "p": 58.99,
     "pkg": 7.87,
-    "fi": "Frango (17%) (incluindo osso, carne, pele)",
+    "fi": "Salmão (17%) (incluindo cabeça, espinhas, carne)",
     "fresh": false,
     "meat_pct": 17,
     "k": false,
@@ -17350,7 +17441,7 @@
     "cb": "25-35% (Elevado) (Est.)",
     "simp": false,
     "ext": false,
-    "comp_cnt": 13,
+    "comp_cnt": 14,
     "sp_cnt": 1,
     "sb": [
       [
@@ -17396,87 +17487,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-8297358.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "2725406",
-    "n": "Ração para Gato Adulto Frango Purina One",
-    "b": "Purina One",
-    "p": 13.99,
-    "pkg": 9.33,
-    "fi": "Frango (17%) (incluindo osso, carne, pele)",
-    "fresh": false,
-    "meat_pct": 17,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -153,
-    "vr": -16.4,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 34.0,
-    "fat": 14.0,
-    "fib": 2.5,
-    "ash": 7.5,
-    "carb": 34.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 13,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Proteína moderada (<36%: 34.0%)",
-        -18
-      ],
-      [
-        "Gordura acima do ideal (>13%: 14.0%)",
-        -18
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 34.0%)",
-        -36
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-2725406.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_ra_o_para_gato_adulto_frango_purina_one",
+    "rec": true,
     "conf": false
   },
   {
@@ -17641,8 +17653,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-carne-continente-pet-basic-8480276.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_basic_ra_o_para_gato_adulto_croquetes_carne_continente_pet_basic",
+    "rec": true,
     "conf": false
   },
   {
@@ -17720,8 +17732,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-carne-continente-pet-basic-8480276.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_basic_ra_o_para_gato_adulto_croquetes_carne_continente_pet_basic",
+    "rec": true,
     "conf": false
   },
   {
@@ -17799,8 +17811,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-carne-continente-pet-basic-8480158.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_basic_ra_o_para_gato_adulto_croquetes_carne_continente_pet_basic",
+    "rec": true,
     "conf": false
   },
   {
@@ -17878,8 +17890,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-mix-carnes-continente-pet-8971292.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_mix_carnes_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -17957,8 +17969,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-purina-one-dual-7754945.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_one_dual_ra_o_para_gato_adulto_frango_purina_one_dual",
+    "rec": true,
     "conf": false
   },
   {
@@ -18040,8 +18052,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-peixe-e-legumes-purina-friskies-2210638.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_peixe_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18123,8 +18135,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-peixe-e-legumes-purina-friskies-2210638.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_peixe_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18206,8 +18218,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-coelho-frango-e-legumes-purina-friskies-2210637.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_coelho_frango_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18289,8 +18301,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-coelho-frango-e-legumes-purina-friskies-2210637.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_coelho_frango_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18372,8 +18384,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-frango-peru-e-legumes-purina-friskies-2210651.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_frango_peru_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18455,8 +18467,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-coelho-frango-e-legumes-purina-friskies-2210639.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_coelho_frango_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18538,8 +18550,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-peixe-e-legumes-purina-friskies-2210640.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_peixe_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18621,8 +18633,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-salmao-purina-friskies-6462084.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_salm_o_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18704,8 +18716,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-salmao-purina-friskies-6462084.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_salm_o_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -18787,530 +18799,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-coelho-frango-e-legumes-purina-friskies-3868280.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "6101497",
-    "n": "Ração para Gato Adulto Esterilizado Peru e Legumes Purina Friskies",
-    "b": "Friskies",
-    "p": 6.28,
-    "pkg": 4.19,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 12,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -189,
-    "vr": -45.11,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 9.0,
-    "fib": 4.5,
-    "ash": 7.0,
-    "carb": 40.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 40.5%)",
-        -72
-      ],
-      [
-        "Fibra ideal (4.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-peru-e-legumes-purina-friskies-6101497.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "470165",
-    "n": "Ração para Gato Adulto Esterilizado Peru e Legumes Purina Friskies",
-    "b": "Friskies",
-    "p": 6.28,
-    "pkg": 4.19,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 12,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -189,
-    "vr": -45.11,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 9.0,
-    "fib": 4.5,
-    "ash": 7.0,
-    "carb": 40.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 40.5%)",
-        -72
-      ],
-      [
-        "Fibra ideal (4.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-peru-e-legumes-purina-friskies-6101497.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "4749786",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 6.28,
-    "pkg": 4.19,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -189,
-    "vr": -45.11,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 9.0,
-    "fib": 4.5,
-    "ash": 7.0,
-    "carb": 40.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 1 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 40.5%)",
-        -72
-      ],
-      [
-        "Fibra ideal (4.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-friskies-4749786.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "469267",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 6.28,
-    "pkg": 4.19,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -189,
-    "vr": -45.11,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 9.0,
-    "fib": 4.5,
-    "ash": 7.0,
-    "carb": 40.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 1 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 40.5%)",
-        -72
-      ],
-      [
-        "Fibra ideal (4.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-friskies-4749786.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7173400",
-    "n": "Ração para Gato Adulto Esterilizado Salmão Purina Friskies",
-    "b": "Purina Friskies",
-    "p": 9.93,
-    "pkg": 3.31,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 4,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -189,
-    "vr": -57.1,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 9.0,
-    "fib": 3.0,
-    "ash": 7.5,
-    "carb": 41.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 1 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 41.5%)",
-        -72
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-friskies-7173400.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "6101514",
-    "n": "Ração para Gato Adulto Esterilizado Peru e Legumes Purina Friskies",
-    "b": "Friskies",
-    "p": 9.93,
-    "pkg": 3.31,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": 12,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -189,
-    "vr": -57.1,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 9.0,
-    "fib": 4.5,
-    "ash": 7.0,
-    "carb": 40.5,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 9,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (9 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 40.5%)",
-        -72
-      ],
-      [
-        "Fibra ideal (4.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-peru-e-legumes-purina-friskies-6101514.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_friskies_ra_o_para_gato_adulto_coelho_frango_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -19388,8 +18878,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-peixe-continente-pet-basic-8480284.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_basic_ra_o_para_gato_adulto_croquetes_peixe_continente_pet_basic",
+    "rec": true,
     "conf": false
   },
   {
@@ -19467,8 +18957,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-peixe-continente-pet-basic-8480284.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_basic_ra_o_para_gato_adulto_croquetes_peixe_continente_pet_basic",
+    "rec": true,
     "conf": false
   },
   {
@@ -19546,8 +19036,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-croquetes-peixe-continente-pet-basic-8480247.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_basic_ra_o_para_gato_adulto_croquetes_peixe_continente_pet_basic",
+    "rec": true,
     "conf": false
   },
   {
@@ -19789,89 +19279,6 @@
     "r": "Continente",
     "fid": "purina_friskies_adult_vaca_frango_legumes_dry",
     "rec": true,
-    "conf": false
-  },
-  {
-    "id": "4651489",
-    "n": "Ração para Gato Adulto de Interior Frango, Peru e Legumes Purina Friskies",
-    "b": "Friskies",
-    "p": 9.93,
-    "pkg": 3.31,
-    "fi": "Cereais",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -195,
-    "vr": -58.91,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 10.0,
-    "fib": 5.0,
-    "ash": 8.0,
-    "carb": 38.0,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura moderada-baixa (10.0%)",
-        3
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 38.0%)",
-        -72
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-de-interior-frango-peru-e-legumes-purina-friskies-4651489.html",
-    "r": "Continente",
-    "fid": null,
-    "rec": false,
     "conf": false
   },
   {
@@ -20400,6 +19807,528 @@
     "conf": false
   },
   {
+    "id": "6101497",
+    "n": "Ração para Gato Adulto Esterilizado Peru e Legumes Purina Friskies",
+    "b": "Friskies",
+    "p": 6.28,
+    "pkg": 4.19,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 12,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -198,
+    "vr": -47.26,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 9.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 40.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 40.5%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-peru-e-legumes-purina-friskies-6101497.html",
+    "r": "Continente",
+    "fid": "friskies_ra_o_para_gato_adulto_esterilizado_peru_e_legumes_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "470165",
+    "n": "Ração para Gato Adulto Esterilizado Peru e Legumes Purina Friskies",
+    "b": "Friskies",
+    "p": 6.28,
+    "pkg": 4.19,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 12,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -198,
+    "vr": -47.26,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 9.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 40.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 40.5%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-peru-e-legumes-purina-friskies-6101497.html",
+    "r": "Continente",
+    "fid": "friskies_ra_o_para_gato_adulto_esterilizado_peru_e_legumes_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "4749786",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 6.28,
+    "pkg": 4.19,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -198,
+    "vr": -47.26,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 9.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 40.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 1 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 40.5%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-friskies-4749786.html",
+    "r": "Continente",
+    "fid": "purina_friskies_ra_o_para_gato_adulto_esterilizado_salm_o_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "469267",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 6.28,
+    "pkg": 4.19,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -198,
+    "vr": -47.26,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 9.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 40.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 1 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 40.5%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-friskies-4749786.html",
+    "r": "Continente",
+    "fid": "purina_friskies_ra_o_para_gato_adulto_esterilizado_salm_o_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7173400",
+    "n": "Ração para Gato Adulto Esterilizado Salmão Purina Friskies",
+    "b": "Purina Friskies",
+    "p": 9.93,
+    "pkg": 3.31,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 4,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -198,
+    "vr": -59.82,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 9.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 40.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 1 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 40.5%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-purina-friskies-7173400.html",
+    "r": "Continente",
+    "fid": "purina_friskies_ra_o_para_gato_adulto_esterilizado_salm_o_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "6101514",
+    "n": "Ração para Gato Adulto Esterilizado Peru e Legumes Purina Friskies",
+    "b": "Friskies",
+    "p": 9.93,
+    "pkg": 3.31,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": 12,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -198,
+    "vr": -59.82,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 9.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 40.5,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 9,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (9 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 40.5%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-peru-e-legumes-purina-friskies-6101514.html",
+    "r": "Continente",
+    "fid": "friskies_ra_o_para_gato_adulto_esterilizado_peru_e_legumes_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "2632992",
     "n": "Ração para Gato Adulto de Interior Frango, Peru e Legumes Purina Friskies",
     "b": "Friskies",
@@ -20474,8 +20403,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-de-interior-frango-peru-e-legumes-purina-friskies-2632992.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "friskies_ra_o_para_gato_adulto_de_interior_frango_peru_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -20553,8 +20482,91 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-de-interior-frango-peru-e-legumes-purina-friskies-2632992.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "friskies_ra_o_para_gato_adulto_de_interior_frango_peru_e_legumes_purina_friskies",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "4651489",
+    "n": "Ração para Gato Adulto de Interior Frango, Peru e Legumes Purina Friskies",
+    "b": "Friskies",
+    "p": 9.93,
+    "pkg": 3.31,
+    "fi": "Cereais",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -204,
+    "vr": -61.63,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 10.0,
+    "fib": 5.0,
+    "ash": 8.0,
+    "carb": 38.0,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura moderada-baixa (10.0%)",
+        3
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 38.0%)",
+        -72
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-adulto-de-interior-frango-peru-e-legumes-purina-friskies-4651489.html",
+    "r": "Continente",
+    "fid": "friskies_ra_o_para_gato_adulto_de_interior_frango_peru_e_legumes_purina_friskies",
+    "rec": true,
     "conf": false
   },
   {
@@ -20715,8 +20727,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-continente-pet-8607739.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_esterilizado_salm_o_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -20798,8 +20810,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-continente-pet-8607739.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_esterilizado_salm_o_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -20881,8 +20893,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-continente-pet-8607740.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_esterilizado_salm_o_continente_pet",
+    "rec": true,
     "conf": false
   },
   {
@@ -20964,8 +20976,8 @@
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-adulto-esterilizado-salmao-continente-pet-8607726.html",
     "r": "Continente",
-    "fid": null,
-    "rec": false,
+    "fid": "continente_pet_ra_o_para_gato_adulto_esterilizado_salm_o_continente_pet",
+    "rec": true,
     "conf": false
   },
   {

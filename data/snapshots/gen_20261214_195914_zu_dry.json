@@ -4427,8 +4427,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-savoury-duo-bacalhau-e-truta-purina-pro-plan-7075553",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_savoury_duo_bacalhau_e_truta_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -4526,8 +4526,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-regular-37-royal-canin-458100",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_esterilizado_regular_37_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -4633,8 +4633,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-frango-acana-homestead-7306915",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_frango_acana_homestead",
+    "rec": true,
     "conf": false
   },
   {
@@ -4740,8 +4740,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-homestead-harvest-acana-7306914",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_homestead_harvest_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -4823,8 +4823,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-diabetic-s-o-royal-canin-veterinary-diets-5450196",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_adulto_diabetic_s_o_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -4922,8 +4922,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-regular-7-royal-canin-458171",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_esterilizado_regular_7_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -5005,95 +5005,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-diabetic-ds-royal-canin-veterinary-diets-5450195",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "5450960",
-    "n": "Ração para Gato Adulto Esterilizado Renal Plus Peru Purina Pro Plan",
-    "b": "Purina Pro Plan",
-    "p": 4.95,
-    "pkg": 12.38,
-    "fi": "Peru de alta qualidade (20%, incluindo lombo e peito)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 3,
-    "vr": 0.24,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 41.0,
-    "fat": 12.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 29.5,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (41.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (12.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (29.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-renal-plus-peru-purina-pro-plan-458102",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_diabetic_ds_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -5177,85 +5090,6 @@
     "r": "ZU",
     "fid": "advance_adult_frango_arroz_dry",
     "rec": true,
-    "conf": false
-  },
-  {
-    "id": "8872247",
-    "n": "Ração para Gato Adulto Carne Vermelha Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 19.71,
-    "pkg": 9.86,
-    "fi": "Porco 50% (carne fresca e órgãos)",
-    "fresh": true,
-    "meat_pct": 71,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 0,
-    "vr": 0.0,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": false,
-    "prot": 31.0,
-    "fat": 16.0,
-    "fib": 2.0,
-    "ash": 9.0,
-    "carb": 34.0,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 22,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Teor elevado de carne (71%)",
-        36
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura elevada (16.0%)",
-        -42
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 34.0%)",
-        -36
-      ],
-      [
-        "Complexidade (22 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872247",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
     "conf": false
   },
   {
@@ -5354,7 +5188,7 @@
     "st": false,
     "t": "Classificado",
     "s": 0,
-    "vr": 0.0,
+    "vr": null,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -5420,8 +5254,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-metabolic-frango-hill-s-prescription-diet-5928519",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_metabolic_frango_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -5437,7 +5271,7 @@
     "st": false,
     "t": "Classificado",
     "s": 0,
-    "vr": 0.0,
+    "vr": null,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -5503,24 +5337,24 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-stress-metabolic-hill-s-prescription-diet-8044937",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_urinary_stress_metabolic_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
-    "id": "5451031",
-    "n": "Ração para Gato Adulto Esterilizado Renal Plus Coelho Purina Pro Plan",
+    "id": "5450960",
+    "n": "Ração para Gato Adulto Esterilizado Renal Plus Peru Purina Pro Plan",
     "b": "Purina Pro Plan",
-    "p": 18.9,
-    "pkg": 12.6,
-    "fi": "Frango",
+    "p": 4.95,
+    "pkg": 12.38,
+    "fi": "Peru de alta qualidade (20%, incluindo lombo e peito)",
     "fresh": false,
     "meat_pct": null,
     "k": false,
     "st": true,
     "t": "Classificado",
-    "s": 0,
-    "vr": 0.0,
+    "s": -6,
+    "vr": -0.48,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -5534,14 +5368,14 @@
     "org": false,
     "prot": 41.0,
     "fat": 12.0,
-    "fib": 4.5,
-    "ash": 7.0,
-    "carb": 27.5,
-    "cb": "25-35% (Elevado) (Est.)",
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 29.5,
+    "cb": "25-35% (Elevado)",
     "simp": false,
     "ext": false,
-    "comp_cnt": 16,
-    "sp_cnt": 3,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
     "sb": [
       [
         "Base inicial",
@@ -5576,26 +5410,22 @@
         18
       ],
       [
-        "Hidratos equilibrados (27.5%)",
+        "Hidratos equilibrados (29.5%)",
         12
       ],
       [
-        "Fibra ideal (4.5%)",
+        "Fibra ideal (4.0%)",
         6
       ],
       [
-        "Cinza mineral equilibrada (7.0%)",
+        "Cinza mineral equilibrada (7.5%)",
         6
-      ],
-      [
-        "Complexidade (16 ingr., 3 esp.)",
-        -3
       ]
     ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-renal-plus-coelho-purina-pro-plan-458101",
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-renal-plus-peru-purina-pro-plan-458102",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_renal_plus_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -5677,8 +5507,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-renal-plus-salmao-purina-pro-plan-458103",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_renal_plus_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -5760,8 +5590,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-delicate-digestion-frango-purina-pro-plan-458091",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_delicate_digestion_frango_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -5843,8 +5673,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-vital-functions-salmao-purina-pro-plan-6773314",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_vital_functions_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -5926,8 +5756,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-optirenal-peru-purina-pro-plan-5451052",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_optirenal_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -6009,8 +5839,99 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-optirenal-salmao-purina-pro-plan-5451050",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_optirenal_salm_o_purina_pro_plan",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "5451031",
+    "n": "Ração para Gato Adulto Esterilizado Renal Plus Coelho Purina Pro Plan",
+    "b": "Purina Pro Plan",
+    "p": 18.9,
+    "pkg": 12.6,
+    "fi": "Frango",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -9,
+    "vr": -0.71,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 41.0,
+    "fat": 12.0,
+    "fib": 4.5,
+    "ash": 7.0,
+    "carb": 27.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 16,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (41.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (12.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (4.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Complexidade (16 ingr., 3 esp.)",
+        -3
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-renal-plus-coelho-purina-pro-plan-458101",
+    "r": "ZU",
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_renal_plus_coelho_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -6108,8 +6029,87 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-lands-bastet-frango-naturea-473974",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "naturea_ra_o_para_gato_esterilizado_lands_bastet_frango_naturea",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8872247",
+    "n": "Ração para Gato Adulto Carne Vermelha Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 19.71,
+    "pkg": 9.86,
+    "fi": "Porco 50% (carne fresca e órgãos)",
+    "fresh": true,
+    "meat_pct": 71,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -9,
+    "vr": -0.91,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 31.0,
+    "fat": 16.0,
+    "fib": 2.0,
+    "ash": 9.0,
+    "carb": 34.0,
+    "cb": "25-35% (Elevado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 22,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Teor elevado de carne (71%)",
+        36
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura elevada (16.0%)",
+        -42
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 34.0%)",
+        -36
+      ],
+      [
+        "Complexidade (22 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872247",
+    "r": "ZU",
+    "fid": "purenatural_ra_o_para_gato_adulto_carne_vermelha_wilder_purenatural",
+    "rec": true,
     "conf": false
   },
   {
@@ -6199,8 +6199,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -6278,91 +6278,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-longevis-peru-7-purina-pro-plan-458170",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8872245",
-    "n": "Ração para Gato Adulto Aves Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 19.71,
-    "pkg": 9.86,
-    "fi": "Frango e peru frescos 50% (peru fresco, frango fresco, fígado de frango, moela de frango, coração de frango)",
-    "fresh": true,
-    "meat_pct": 22,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.22,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 38.0,
-    "fat": 20.0,
-    "fib": 2.0,
-    "ash": 7.0,
-    "carb": 25.0,
-    "cb": "15-25% (Moderado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 23,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (25.0%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ],
-      [
-        "Complexidade (23 ingr., 3 esp.)",
-        -9
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-aves-wilder-purenatural-8872245",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_s_nior_esterilizado_longevis_peru_7_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -6445,89 +6362,6 @@
     "conf": false
   },
   {
-    "id": "8872246",
-    "n": "Ração para Gato Adulto Aves Wilder Purenatural",
-    "b": "Purenatural",
-    "p": 39.09,
-    "pkg": 6.52,
-    "fi": "Frango e peru frescos 50% (peru fresco, frango fresco, fígado de frango, moela de frango, coração de frango)",
-    "fresh": true,
-    "meat_pct": 22,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -1.84,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 38.0,
-    "fat": 20.0,
-    "fib": 2.0,
-    "ash": 7.0,
-    "carb": 25.0,
-    "cb": "15-25% (Moderado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 23,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (25.0%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ],
-      [
-        "Complexidade (23 ingr., 3 esp.)",
-        -9
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-aves-wilder-purenatural-8872246",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "5757979",
     "n": "Ração para Gato Júnior Frango Libra",
     "b": "Libra",
@@ -6602,8 +6436,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-libra-5757979",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "libra_ra_o_para_gato_j_nior_frango_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -6685,8 +6519,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-weight-loss-hill-s-prescription-diet-8044958",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_weight_loss_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -6772,8 +6606,174 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-perfect-weight-frango-hill-s-science-plan-8045094",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_perfect_weight_frango_hill_s_science_plan",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8872245",
+    "n": "Ração para Gato Adulto Aves Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 19.71,
+    "pkg": 9.86,
+    "fi": "Frango e peru frescos 50% (peru fresco, frango fresco, fígado de frango, moela de frango, coração de frango)",
+    "fresh": true,
+    "meat_pct": 22,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -2.13,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": true,
+    "prot": 38.0,
+    "fat": 20.0,
+    "fib": 2.0,
+    "ash": 7.0,
+    "carb": 25.0,
+    "cb": "15-25% (Moderado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 23,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (25.0%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Complexidade (23 ingr., 3 esp.)",
+        -9
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-aves-wilder-purenatural-8872245",
+    "r": "ZU",
+    "fid": "purenatural_ra_o_para_gato_adulto_aves_wilder_purenatural",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8872246",
+    "n": "Ração para Gato Adulto Aves Wilder Purenatural",
+    "b": "Purenatural",
+    "p": 39.09,
+    "pkg": 6.52,
+    "fi": "Frango e peru frescos 50% (peru fresco, frango fresco, fígado de frango, moela de frango, coração de frango)",
+    "fresh": true,
+    "meat_pct": 22,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -21,
+    "vr": -3.22,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": true,
+    "prot": 38.0,
+    "fat": 20.0,
+    "fib": 2.0,
+    "ash": 7.0,
+    "carb": 25.0,
+    "cb": "15-25% (Moderado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 23,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (25.0%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Complexidade (23 ingr., 3 esp.)",
+        -9
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-aves-wilder-purenatural-8872246",
+    "r": "ZU",
+    "fid": "purenatural_ra_o_para_gato_adulto_aves_wilder_purenatural",
+    "rec": true,
     "conf": false
   },
   {
@@ -6855,8 +6855,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-kitten-pato-purenatural-8872236",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purenatural_ra_o_para_gato_kitten_pato_purenatural",
+    "rec": true,
     "conf": false
   },
   {
@@ -6942,8 +6942,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-frango-ownat-8062103",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_esterilizado_frango_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -7029,8 +7029,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-frango-ownat-8062102",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_esterilizado_frango_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -7112,8 +7112,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-diabetes-management-purina-pro-plan-veterinary-diets-458142",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_diabetes_management_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -7203,8 +7203,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-frango-affinity-advance-458169",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_ra_o_para_gato_s_nior_esterilizado_frango_affinity_advance",
+    "rec": true,
     "conf": false
   },
   {
@@ -7306,87 +7306,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-bountiful-catch-acana-477270",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "8623846",
-    "n": "Ração para Gato Adulto Fussy Exigent Royal Canin",
-    "b": "Royal Canin",
-    "p": 5.98,
-    "pkg": 14.95,
-    "fi": "Carnes e subprodutos animais",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -39,
-    "vr": -2.61,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 40.0,
-    "fat": 17.5,
-    "fib": 1.0,
-    "ash": 7.0,
-    "carb": 26.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 6,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: subprodutos animais vagos",
-        -30
-      ],
-      [
-        "Fórmula simples e limpa (6 ingr., 0 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura elevada (17.5%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (26.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-fussy-exigent-royal-canin-458115",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "acana_ra_o_para_gato_adulto_bountiful_catch_acana",
+    "rec": true,
     "conf": false
   },
   {
@@ -7468,8 +7389,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-live-clear-peru-purina-pro-plan-458096",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_live_clear_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -7551,8 +7472,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-live-clear-salmao-purina-pro-plan-458097",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_esterilizado_live_clear_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -7634,8 +7555,87 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-metabolic-frango-hill-s-prescription-diet-8044885",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_metabolic_frango_hill_s_prescription_diet_2",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8623846",
+    "n": "Ração para Gato Adulto Fussy Exigent Royal Canin",
+    "b": "Royal Canin",
+    "p": 5.98,
+    "pkg": 14.95,
+    "fi": "Carnes e subprodutos animais",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -48,
+    "vr": -3.21,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 40.0,
+    "fat": 17.5,
+    "fib": 1.0,
+    "ash": 7.0,
+    "carb": 26.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 6,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: subprodutos animais vagos",
+        -30
+      ],
+      [
+        "Fórmula simples e limpa (6 ingr., 0 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura elevada (17.5%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (26.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-fussy-exigent-royal-canin-458115",
+    "r": "ZU",
+    "fid": "royal_canin_ra_o_para_gato_adulto_fussy_exigent_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -7721,8 +7721,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-ageing-7-live-clear-peru-purina-pro-plan-7400262",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_s_nior_esterilizado_ageing_7_live_clear_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -7808,8 +7808,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-live-clear-peru-purina-pro-plan-7400266",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_s_nior_esterilizado_live_clear_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -7903,8 +7903,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-calm-feline-royal-canin-veterinary-diets-458139",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_calm_feline_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -7986,8 +7986,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-delicate-digestion-peru-purina-pro-plan-5450954",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_delicate_digestion_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -8069,91 +8069,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-diabetes-care-hill-s-prescription-diet-8044882",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7122440",
-    "n": "Ração para Gato Júnior Esterilizado Healthy Start Salmão Purina Pro Plan",
-    "b": "Purina Pro Plan",
-    "p": 16.54,
-    "pkg": 11.03,
-    "fi": "Salmão (18%)",
-    "fresh": false,
-    "meat_pct": 18,
-    "k": true,
-    "st": true,
-    "t": "Classificado",
-    "s": -63,
-    "vr": -5.71,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 16.0,
-    "fib": 1.0,
-    "ash": 7.5,
-    "carb": 27.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura elevada (16.0%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (27.5%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-healthy-start-salmao-purina-pro-plan-7122440",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_diabetes_care_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -8235,8 +8152,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-original-frango-nature-s-variety-7413205",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "nature_s_variety_ra_o_para_gato_adulto_original_frango_nature_s_variety",
+    "rec": true,
     "conf": false
   },
   {
@@ -8326,8 +8243,91 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-esterilizado-junior-royal-canin-458144",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_esterilizado_j_nior_royal_canin",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7122440",
+    "n": "Ração para Gato Júnior Esterilizado Healthy Start Salmão Purina Pro Plan",
+    "b": "Purina Pro Plan",
+    "p": 16.54,
+    "pkg": 11.03,
+    "fi": "Salmão (18%)",
+    "fresh": false,
+    "meat_pct": 18,
+    "k": true,
+    "st": true,
+    "t": "Classificado",
+    "s": -72,
+    "vr": -6.53,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 40.0,
+    "fat": 16.0,
+    "fib": 1.0,
+    "ash": 7.5,
+    "carb": 27.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura elevada (16.0%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (27.5%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-healthy-start-salmao-purina-pro-plan-7122440",
+    "r": "ZU",
+    "fid": "purina_pro_plan_ra_o_para_gato_j_nior_esterilizado_healthy_start_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -8405,8 +8405,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-salmao-purina-pro-plan-7723271",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_j_nior_esterilizado_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -8484,8 +8484,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-purina-pro-plan-7729744",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_j_nior_frango_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -8567,8 +8567,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-ownat-8062104",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_j_nior_frango_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -8733,8 +8733,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-gastrointestinal-royal-canin-veterinary-diets-458155",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_j_nior_gastrointestinal_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -8824,8 +8824,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-maine-coon-royal-canin-7276059",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_j_nior_maine_coon_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -8998,8 +8998,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-light-weight-care-royal-canin-458119",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_light_weight_care_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -9093,8 +9093,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-light-weight-care-royal-canin-7174876",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_light_weight_care_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -9168,8 +9168,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-fussy-royal-canin-8623848",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_fussy_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -9263,8 +9263,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-hairball-care-royal-canin-7466801",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_hairball_care_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -9346,8 +9346,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-dermacare-salmao-purina-pro-plan-7949536",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_dermacare_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -9429,8 +9429,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-elegant-salmao-purina-pro-plan-7730028",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_elegant_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -9512,103 +9512,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-optisenses-salmao-purina-pro-plan-5451049",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "5449888",
-    "n": "Ração para Gato Adulto Royal Canin Veterinary Diets",
-    "b": "Royal Canin Veterinary Diets",
-    "p": 22.83,
-    "pkg": 11.42,
-    "fi": "proteínas de aves desidratadas",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -84,
-    "vr": -7.36,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 33.0,
-    "fat": 16.0,
-    "fib": 3.7,
-    "ash": 7.5,
-    "carb": 31.8,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína moderada (<36%: 33.0%)",
-        -18
-      ],
-      [
-        "Gordura elevada (16.0%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (31.8%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.7%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ],
-      [
-        "Magnésio baixo (0.08%)",
-        15
-      ],
-      [
-        "Rácio Ca:P ideal (1.17)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-royal-canin-veterinary-diets-458128",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_optisenses_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -9694,8 +9599,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-hypoallergenic-purina-pro-plan-veterinary-diets-458118",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_adulto_hypoallergenic_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -9773,8 +9678,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-renal-plus-frango-purina-pro-plan-458127",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_renal_plus_frango_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -9852,8 +9757,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-vital-functions-salmao-purina-pro-plan-458137",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_vital_functions_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -9931,8 +9836,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-healthy-start-frango-purina-pro-plan-458156",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_j_nior_healthy_start_frango_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -10014,8 +9919,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-hypoallergenic-ovo-e-insetos-hill-s-science-plan-8045096",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_hypoallergenic_ovo_e_insetos_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -10093,8 +9998,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-longevis-salmao-purina-pro-plan-5451037",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_s_nior_longevis_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -10172,8 +10077,103 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-optirenal-frango-purina-pro-plan-5451048",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_optirenal_frango_purina_pro_plan",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "5449888",
+    "n": "Ração para Gato Adulto Royal Canin Veterinary Diets",
+    "b": "Royal Canin Veterinary Diets",
+    "p": 22.83,
+    "pkg": 11.42,
+    "fi": "proteínas de aves desidratadas",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -90,
+    "vr": -7.88,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 33.0,
+    "fat": 16.0,
+    "fib": 3.7,
+    "ash": 7.5,
+    "carb": 31.8,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 17,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 33.0%)",
+        -18
+      ],
+      [
+        "Gordura elevada (16.0%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (31.8%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.7%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ],
+      [
+        "Magnésio baixo (0.08%)",
+        15
+      ],
+      [
+        "Rácio Ca:P ideal (1.17)",
+        12
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-royal-canin-veterinary-diets-458128",
+    "r": "ZU",
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_adulto_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -10255,8 +10255,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-british-shorthair-royal-canin-5454192",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_j_nior_british_shorthair_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -10338,8 +10338,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-royal-canin-458158",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_j_nior_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -10413,8 +10413,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-derma-care-salmao-purina-pro-plan-458087",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_derma_care_salm_o_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -10496,103 +10496,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-persa-royal-canin-458157",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7299952",
-    "n": "Ração para Gato Adulto Controlo de Apetite Royal Canin",
-    "b": "Royal Canin",
-    "p": 7.8,
-    "pkg": 19.5,
-    "fi": "Proteína de carne de aves (desidratada)",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": -102,
-    "vr": -5.23,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 30.0,
-    "fat": 15.0,
-    "fib": 4.1,
-    "ash": 8.1,
-    "carb": 37.3,
-    "cb": ">35% (Muito Alto)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 17,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína baixa (30.0%)",
-        -45
-      ],
-      [
-        "Gordura acima do ideal (>13%: 15.0%)",
-        -18
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 37.3%)",
-        -72
-      ],
-      [
-        "Fibra ideal (4.1%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (8.1%)",
-        6
-      ],
-      [
-        "Magnésio baixo (0.08%)",
-        15
-      ],
-      [
-        "Rácio Ca:P ideal (1.04)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-controlo-de-apetite-royal-canin-458086",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_j_nior_persa_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -10674,8 +10579,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-thyroid-care-hill-s-prescription-diet-8044894",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_thyroid_care_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -10836,8 +10741,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-gastrointestinal-purina-pro-plan-veterinary-diets-458116",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_adulto_gastrointestinal_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -10998,8 +10903,103 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-live-clear-peru-purina-pro-plan-7400259",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_j_nior_live_clear_peru_purina_pro_plan",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "7299952",
+    "n": "Ração para Gato Adulto Controlo de Apetite Royal Canin",
+    "b": "Royal Canin",
+    "p": 7.8,
+    "pkg": 19.5,
+    "fi": "Proteína de carne de aves (desidratada)",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": -117,
+    "vr": -6.0,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 30.0,
+    "fat": 15.0,
+    "fib": 4.1,
+    "ash": 8.1,
+    "carb": 37.3,
+    "cb": ">35% (Muito Alto)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 17,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína baixa (30.0%)",
+        -45
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 37.3%)",
+        -72
+      ],
+      [
+        "Fibra ideal (4.1%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (8.1%)",
+        6
+      ],
+      [
+        "Magnésio baixo (0.08%)",
+        15
+      ],
+      [
+        "Rácio Ca:P ideal (1.04)",
+        12
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-controlo-de-apetite-royal-canin-458086",
+    "r": "ZU",
+    "fid": "royal_canin_ra_o_para_gato_adulto_controlo_de_apetite_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11089,8 +11089,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-analergenic-royal-canin-veterinary-diets-458138",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_analergenic_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -11180,8 +11180,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-pelo-e-pele-royal-canin-458122",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_pelo_e_pele_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11271,8 +11271,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-fibre-response-royal-canin-veterinary-diets-5450209",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_fibre_response_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -11362,8 +11362,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-bolas-de-pelo-royal-canin-458084",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_bolas_de_pelo_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11453,8 +11453,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-oral-royal-canin-5454107",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_oral_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11544,8 +11544,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-home-life-indoor-27-royal-canin-458117",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_home_life_indoor_27_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11635,8 +11635,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-norweigan-forest-cat-royal-canin-458121",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_norweigan_forest_cat_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11726,8 +11726,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-siamese-royal-canin-5454116",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_siamese_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11817,8 +11817,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-gastro-intestinal-mc-royal-canin-veterinary-diets-458146",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_gastro_intestinal_mc_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -11908,8 +11908,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-ageing-7-home-life-indoor-royal-canin-4480145",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_ageing_7_home_life_indoor_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -11999,8 +11999,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-gastro-intestinal-royal-canin-veterinary-diets-458147",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_gastro_intestinal_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -12090,95 +12090,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-ageing-7-home-life-indoor-royal-canin-5454007",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "7416737",
-    "n": "Ração para Gato Adulto Sphynx 33 Royal Canin",
-    "b": "Royal Canin",
-    "p": 30.15,
-    "pkg": 15.08,
-    "fi": "proteínas desidratadas de aves",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -123,
-    "vr": -8.16,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 33.0,
-    "fat": 23.0,
-    "fib": 5.0,
-    "ash": 7.3,
-    "carb": 23.7,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína moderada (<36%: 33.0%)",
-        -18
-      ],
-      [
-        "Gordura fora do limite seguro (23.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (23.7%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.3%)",
-        6
-      ],
-      [
-        "Complexidade (20 ingr., 1 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-sphynx-33-royal-canin-7416737",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_ageing_7_home_life_indoor_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -12256,8 +12169,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-libra-6661172",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "libra_ra_o_para_gato_adulto_esterilizado_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -12335,8 +12248,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-first-age-mother-babycat-royal-canin-458145",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_first_age_mother_babycat_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -12414,8 +12327,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-junior-mother-babydog-royal-canin-7735704",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_j_nior_mother_babydog_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -12572,8 +12485,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-classic-light-ownat-7992057",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_classic_light_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -12814,6 +12727,93 @@
     "conf": false
   },
   {
+    "id": "7416737",
+    "n": "Ração para Gato Adulto Sphynx 33 Royal Canin",
+    "b": "Royal Canin",
+    "p": 30.15,
+    "pkg": 15.08,
+    "fi": "proteínas desidratadas de aves",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -132,
+    "vr": -8.75,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 33.0,
+    "fat": 23.0,
+    "fib": 5.0,
+    "ash": 7.3,
+    "carb": 23.7,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 33.0%)",
+        -18
+      ],
+      [
+        "Gordura fora do limite seguro (23.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (23.7%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        6
+      ],
+      [
+        "Complexidade (20 ingr., 1 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-sphynx-33-royal-canin-7416737",
+    "r": "ZU",
+    "fid": "royal_canin_ra_o_para_gato_adulto_sphynx_33_royal_canin",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "5923233",
     "n": "Ração para Gato Adulto Urinary Affinity Advance Veterinary Diets",
     "b": "Advance Veterinary Diets",
@@ -12900,8 +12900,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-affinity-advance-veterinary-diets-458134",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_urinary_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -12975,8 +12975,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-sensitive-salmao-purina-cat-chow-4304372",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_sensitive_salm_o_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -13066,8 +13066,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-hairball-perfect-coat-frango-hill-s-science-plan-8045097",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -13157,8 +13157,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-low-calories-affinity-advance-veterinary-diets-6901831",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_low_calories_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -13248,8 +13248,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-dieta-urinary-stress-affinity-advance-veterinary-diets-6901829",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_dieta_urinary_stress_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -13339,8 +13339,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-low-calories-affinity-advance-veterinary-diets-6901832",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_low_calories_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -13414,8 +13414,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-frango-libra-458113",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "libra_ra_o_para_gato_adulto_frango_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -13580,8 +13580,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-british-shorthair-royal-canin-5454119",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_british_shorthair_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -13655,8 +13655,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-author-peixe-ownat-8031178",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "ownat_ra_o_para_gato_author_peixe_ownat",
+    "rec": true,
     "conf": false
   },
   {
@@ -13742,8 +13742,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-british-shorthair-royal-canin-7276060",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_british_shorthair_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -13896,8 +13896,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-sensible-regular-royal-canin-458132",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_sensible_regular_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -13975,8 +13975,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-regular-sensible-33-royal-canin-458125",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_regular_sensible_33_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -14066,91 +14066,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-consult-stage-1-royal-canin-veterinary-diets-458168",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "5757976",
-    "n": "Ração para Gato Adulto Salmão Libra",
-    "b": "Libra",
-    "p": 8.03,
-    "pkg": 5.35,
-    "fi": "Cereais (arroz 4%)",
-    "fresh": false,
-    "meat_pct": 14,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -150,
-    "vr": -28.04,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 15.0,
-    "fib": 2.0,
-    "ash": 7.0,
-    "carb": 34.0,
-    "cb": "25-35% (Elevado)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 1 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína moderada (<36%: 34.0%)",
-        -18
-      ],
-      [
-        "Gordura acima do ideal (>13%: 15.0%)",
-        -18
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 34.0%)",
-        -36
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.2)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-salmao-libra-458129",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_s_nior_consult_stage_1_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -14240,8 +14157,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-skin-bolas-de-pelo-royal-canin-veterinary-diets-7141147",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_skin_bolas_de_pelo_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -14331,8 +14248,91 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-skin-coat-royal-canin-veterinary-diets-7300158",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_skin_coat_royal_canin_veterinary_diets",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "5757976",
+    "n": "Ração para Gato Adulto Salmão Libra",
+    "b": "Libra",
+    "p": 8.03,
+    "pkg": 5.35,
+    "fi": "Cereais (arroz 4%)",
+    "fresh": false,
+    "meat_pct": 14,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -159,
+    "vr": -29.72,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 34.0,
+    "fat": 15.0,
+    "fib": 2.0,
+    "ash": 7.0,
+    "carb": 34.0,
+    "cb": "25-35% (Elevado)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 1 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 34.0%)",
+        -18
+      ],
+      [
+        "Gordura acima do ideal (>13%: 15.0%)",
+        -18
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 34.0%)",
+        -36
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        12
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-salmao-libra-458129",
+    "r": "ZU",
+    "fid": "libra_ra_o_para_gato_adulto_salm_o_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -14410,8 +14410,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-libra-7204325",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "libra_ra_o_para_gato_adulto_urinary_frango_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -14489,8 +14489,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-libra-7743102",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "libra_ra_o_para_gato_adulto_urinary_frango_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -14564,8 +14564,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-libra-458092",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "libra_ra_o_para_gato_adulto_esterilizado_frango_libra",
+    "rec": true,
     "conf": false
   },
   {
@@ -14647,8 +14647,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-neutered-satiety-balance-royal-canin-veterinary-diets-458160",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_neutered_satiety_balance_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -14730,95 +14730,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-digestive-care-royal-canin-458088",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "5454117",
-    "n": "Ração para Gato Adulto Maine Coon Royal Canin",
-    "b": "Royal Canin",
-    "p": 30.15,
-    "pkg": 15.08,
-    "fi": "Carne de aves desidratada",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -174,
-    "vr": -11.54,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 31.0,
-    "fat": 20.0,
-    "fib": 5.1,
-    "ash": 7.3,
-    "carb": 28.6,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 0,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos equilibrados (28.6%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (7.3%)",
-        6
-      ],
-      [
-        "Complexidade (20 ingr., 0 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-maine-coon-royal-canin-458120",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_digestive_care_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -14900,8 +14813,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-satiety-feline-royal-canin-veterinary-diets-458165",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_satiety_feline_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -14987,8 +14900,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-digestive-care-hill-s-prescription-diet-8044868",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_digestive_care_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -15090,8 +15003,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-weight-balance-affinity-advance-veterinary-diets-458108",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_weight_balance_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -15173,8 +15086,111 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-satiety-royal-canin-veterinary-diets-5450194",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_satiety_royal_canin_veterinary_diets",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "6808222",
+    "n": "Ração para Gato Adulto Weight Balance Affinity Advance Veterinary Diets",
+    "b": "Advance Veterinary Diets",
+    "p": 30.99,
+    "pkg": 10.33,
+    "fi": "Proteína de milho",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -174,
+    "vr": -16.84,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": true,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 40.0,
+    "fat": 9.0,
+    "fib": 10.0,
+    "ash": 7.0,
+    "carb": 26.0,
+    "cb": "25-35% (Elevado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: origem vegetal/cereal",
+        -75
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura moderada-baixa (9.0%)",
+        3
+      ],
+      [
+        "Hidratos equilibrados (26.0%)",
+        12
+      ],
+      [
+        "Fibra excessiva (10.0%)",
+        -12
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.09%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        12
+      ],
+      [
+        "Complexidade (20 ingr., 1 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-weight-balance-affinity-advance-veterinary-diets-6808222",
+    "r": "ZU",
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_weight_balance_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -15260,8 +15276,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-frango-purina-pro-plan-veterinary-diets-458135",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_adulto_urinary_frango_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -15339,8 +15355,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-purina-cat-chow-458094",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_esterilizado_frango_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -15418,8 +15434,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-peru-purina-cat-chow-458099",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_esterilizado_peru_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -15501,8 +15517,95 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-persian-royal-canin-458123",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_persian_royal_canin",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "5454117",
+    "n": "Ração para Gato Adulto Maine Coon Royal Canin",
+    "b": "Royal Canin",
+    "p": 30.15,
+    "pkg": 15.08,
+    "fi": "Carne de aves desidratada",
+    "fresh": false,
+    "meat_pct": null,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -183,
+    "vr": -12.14,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 31.0,
+    "fat": 20.0,
+    "fib": 5.1,
+    "ash": 7.3,
+    "carb": 28.6,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 0,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos equilibrados (28.6%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        6
+      ],
+      [
+        "Complexidade (20 ingr., 0 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-adulto-maine-coon-royal-canin-458120",
+    "r": "ZU",
+    "fid": "royal_canin_ra_o_para_gato_adulto_maine_coon_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -15580,8 +15683,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-care-hill-s-prescription-diet-8044892",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_urinary_care_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -15663,8 +15766,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-fit-regular-royal-canin-458110",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_fit_regular_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -15746,8 +15849,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-regular-fit-32-royal-canin-458124",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_regular_fit_32_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -15829,8 +15932,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-tract-health-frango-purina-cat-chow-458136",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_urinary_tract_health_frango_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -15920,8 +16023,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-frango-hill-s-science-plan-8045071",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -16003,8 +16106,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-optidigest-peru-purina-pro-plan-4304438",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_optidigest_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -16086,8 +16189,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-sensitive-control-d-r-royal-canin-veterinary-diets-458172",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_sensitive_control_d_r_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -16169,8 +16272,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-gastroenteric-sensitive-affinity-advance-veterinary-diets-6027244",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_gastroenteric_sensitive_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -16256,8 +16359,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-obesity-management-purina-pro-plan-veterinary-diets-5997660",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_obesity_management_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -16335,8 +16438,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-frango-purina-cat-chow-458114",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_frango_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -16414,8 +16517,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-salmao-purina-cat-chow-458130",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_salm_o_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -16493,8 +16596,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-pato-purina-cat-chow-5777356",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_pato_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -16584,8 +16687,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-11-frango-hill-s-science-plan-8045105",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_11_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -16671,8 +16774,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-s-o-royal-canin-veterinary-diets-458174",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_urinary_s_o_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -16762,8 +16865,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-maturo-7-frango-hill-s-science-plan-8045100",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_maturo_7_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -16849,8 +16952,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-s-o-royal-canin-veterinary-diets-5450270",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_adulto_urinary_s_o_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -16944,8 +17047,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-mature-consult-balance-royal-canin-veterinary-diets-7455386",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_mature_consult_balance_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -17023,8 +17126,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-light-peru-purina-pro-plan-4304443",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_ra_o_para_gato_adulto_light_peru_purina_pro_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -17098,8 +17201,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-bolas-de-pelo-frango-purina-cat-chow-3690375",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_bolas_de_pelo_frango_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -17189,8 +17292,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-royal-canin-458183",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_urinary_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -17272,8 +17375,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-obesity-management-purina-pro-plan-veterinary-diets-5997603",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_adulto_obesity_management_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -17355,99 +17458,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-purina-cat-chow-6703335",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
-    "id": "6808222",
-    "n": "Ração para Gato Adulto Weight Balance Affinity Advance Veterinary Diets",
-    "b": "Advance Veterinary Diets",
-    "p": 30.99,
-    "pkg": 10.33,
-    "fi": "Proteína de milho",
-    "fresh": false,
-    "meat_pct": null,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -204,
-    "vr": -19.75,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 40.0,
-    "fat": 9.0,
-    "fib": 10.0,
-    "ash": 7.0,
-    "carb": 26.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: origem vegetal/cereal",
-        -75
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura moderada-baixa (9.0%)",
-        3
-      ],
-      [
-        "Hidratos equilibrados (26.0%)",
-        12
-      ],
-      [
-        "Fibra excessiva (10.0%)",
-        -12
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ],
-      [
-        "Complexidade (20 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-adulto-weight-balance-affinity-advance-veterinary-diets-6808222",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_esterilizado_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -17537,8 +17549,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-stress-frango-hill-s-prescription-diet-5928576",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_urinary_stress_frango_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -17628,8 +17640,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-urinary-peixe-purina-pro-plan-veterinary-diets-5923274",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_adulto_urinary_peixe_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -17707,8 +17719,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-peru-e-galinha-purina-cat-chow-4651502",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_cat_chow_ra_o_para_gato_adulto_peru_e_galinha_purina_cat_chow",
+    "rec": true,
     "conf": false
   },
   {
@@ -17794,8 +17806,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-food-sensitivities-hill-s-prescription-diet-8044895",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_food_sensitivities_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -17881,8 +17893,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-food-sensitivities-hill-s-prescription-diet-8044896",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_food_sensitivities_hill_s_prescription_diet_2",
+    "rec": true,
     "conf": false
   },
   {
@@ -17964,8 +17976,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-active-life-outdoor-royal-canin-5454015",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_adulto_active_life_outdoor_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -18047,8 +18059,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-care-multicare-hill-s-prescription-diet-8044912",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_urinary_care_multicare_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -18126,8 +18138,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-gastrointestinal-biome-hill-s-prescription-diet-8044871",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_gastrointestinal_biome_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -18205,8 +18217,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-gastrointestinal-biome-hill-s-prescription-diet-8044872",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_gastrointestinal_biome_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -18284,8 +18296,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-care-stress-peixe-hill-s-prescription-diet-8044936",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_urinary_care_stress_peixe_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -18371,8 +18383,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-gastroenteric-sensitive-affinity-advance-veterinary-diets-8378417",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_gastroenteric_sensitive_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -18454,8 +18466,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-urinary-s-o-moderate-calorie-royal-canin-veterinary-diets-458173",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_urinary_s_o_moderate_calorie_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -18616,8 +18628,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-maturo-7-frango-hill-s-science-plan-8045101",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_maturo_7_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -18703,8 +18715,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-hill-s-science-plan-5832342",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -18790,8 +18802,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-hill-s-science-plan-8045081",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -18877,8 +18889,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-hill-s-science-plan-8045082",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_adulto_esterilizado_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -18964,8 +18976,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-hill-s-science-plan-8045080",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -19051,8 +19063,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-frango-hill-s-science-plan-8045083",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -19142,8 +19154,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-ageing-11-royal-canin-458166",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_ageing_11_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -19233,8 +19245,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-ageing-15-royal-canin-458167",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_ageing_15_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -19320,8 +19332,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-ageing-7-regular-royal-canin-5454082",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_esterilizado_ageing_7_regular_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -19407,8 +19419,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-ageing-11-royal-canin-8623841",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_esterilizado_ageing_11_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -19494,8 +19506,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-senior-esterilizado-ageing-11-royal-canin-8623842",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_ra_o_para_gato_s_nior_esterilizado_ageing_11_royal_canin",
+    "rec": true,
     "conf": false
   },
   {
@@ -19577,8 +19589,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-hypoallergenic-royal-canin-veterinary-diets-458149",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_hypoallergenic_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -19664,8 +19676,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-gastrointestinal-fibre-response-royal-canin-veterinary-diets-5450210",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_gastrointestinal_fibre_response_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -19751,8 +19763,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-dental-royal-canin-veterinary-diets-5450283",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_dental_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -19838,8 +19850,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-renal-select-royal-canin-veterinary-diets-458163",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_renal_select_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -19921,8 +19933,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-perfect-digestion-frango-hill-s-science-plan-8045090",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_perfect_digestion_frango_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -20012,8 +20024,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-salmao-hill-s-science-plan-8111656",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_salm_o_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -20091,8 +20103,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-mobility-royal-canin-veterinary-diets-5450279",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_mobility_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -20182,8 +20194,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-salmao-hill-s-science-plan-8111646",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_salm_o_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -20273,8 +20285,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-salmao-hill-s-science-plan-8045085",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_science_plan_ra_o_para_gato_adulto_esterilizado_salm_o_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -20364,8 +20376,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-esterilizado-salmao-hill-s-science-plan-8145004",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_adulto_esterilizado_salm_o_hill_s_science_plan",
+    "rec": true,
     "conf": false
   },
   {
@@ -20443,8 +20455,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-renal-royal-canin-veterinary-diets-458162",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_renal_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -20522,8 +20534,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-early-renal-royal-canin-veterinary-diets-458143",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_early_renal_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -20605,8 +20617,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-hepatic-royal-canin-veterinary-diets-458148",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_hepatic_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -20692,8 +20704,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-kidney-care-hill-s-prescription-diet-5923416",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_kidney_care_hill_s_prescription_diet",
+    "rec": true,
     "conf": false
   },
   {
@@ -20779,8 +20791,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-kidney-care-hill-s-prescription-diet-8044876",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_kidney_care_hill_s_prescription_diet_2",
+    "rec": true,
     "conf": false
   },
   {
@@ -20866,8 +20878,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-kidney-care-hill-s-prescription-diet-8044877",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "hill_s_prescription_diet_ra_o_para_gato_kidney_care_hill_s_prescription_diet_2",
+    "rec": true,
     "conf": false
   },
   {
@@ -20949,8 +20961,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-renal-function-purina-pro-plan-veterinary-diets-458126",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "purina_pro_plan_veterinary_diets_ra_o_para_gato_adulto_renal_function_purina_pro_plan_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -21036,8 +21048,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-renal-special-royal-canin-veterinary-diets-458164",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "royal_canin_veterinary_diets_ra_o_para_gato_renal_special_royal_canin_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
@@ -21115,8 +21127,8 @@
     ],
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-renal-affinity-advance-veterinary-diets-5923231",
     "r": "ZU",
-    "fid": null,
-    "rec": false,
+    "fid": "advance_veterinary_diets_ra_o_para_gato_adulto_renal_affinity_advance_veterinary_diets",
+    "rec": true,
     "conf": false
   },
   {
