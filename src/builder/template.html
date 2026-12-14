@@ -102,6 +102,11 @@
           <span>✕</span> <span>Limpar Filtros</span>
           <span id="activeFilterBadge" class="px-1.5 py-0.2 rounded-full bg-rose-800 text-[10px] text-white font-bold">0</span>
         </button>
+        
+        <button onclick="openComparisonModal()" class="px-3 py-2 rounded-xl text-xs font-semibold bg-sky-950/60 text-sky-300 border border-sky-800/80 hover:bg-sky-900 transition flex items-center gap-1.5 shadow">
+          <span>⚖</span> <span>Comparar</span>
+          <span id="comparisonBadge" class="px-1.5 py-0.2 rounded-full bg-sky-800 text-[10px] text-white font-bold">0</span>
+        </button>
 
         <div class="flex items-center gap-2">
           <label for="sortSelect" class="text-xs text-slate-400 whitespace-nowrap font-medium">Ordenar por:</label>
@@ -225,6 +230,7 @@
     let currentRetailerFilter = 'all'; // 'all' | 'Continente' | 'ZU' | 'Zooplus'
     let currentMaterialFilter = 'all';
     let retailerFilters = []; // Cumulative retailer filters
+    let comparisonProducts = []; // Products selected for comparison (max 4)
     let filters = {
       kitten: false,
       grainFree: false,
@@ -286,6 +292,7 @@
       updateKittenAlert();
       renderTableHeader();
       applyFilters();
+      updateComparisonBadge();
     }
 
     function renderTableHeader() {
@@ -494,7 +501,7 @@
       } else {
         content.innerHTML = `
           <p>
-            Para um gatinho em fase de crescimento rápido, a ração seca deve conter <strong>pelo menos 36–40% de proteína bruta</strong> e <strong>gordura equilibrada (11–15% ideal para estômagos sensíveis)</strong>, ajustando a dose diária para suprir as necessidades calóricas. 
+            Para um gatinho em fase de crescimento rápido, a ração seca deve conter <strong>pelo menos 36–40% de proteína bruta</strong> e <strong>gordura equilibrada (11–13% ideal para estômagos sensíveis)</strong>, ajustando a dose diária para suprir as necessidades calóricas. 
             <strong>Evite rações para gatos adultos esterilizados</strong> nesta fase, pois têm restrição de gordura e calorias essenciais para o desenvolvimento esquelético e dos órgãos.
           </p>
         `;
@@ -788,9 +795,10 @@
       }
       if (p.fat != null) {
         let cls = BADGE_INFO, lbl = 'Moderada';
-        if (p.fat >= 11 && p.fat <= 15) { cls = BADGE_POS; lbl = 'Baixa/Ideal'; }
-        else if ((p.fat >= 9 && p.fat < 11) || (p.fat > 15 && p.fat <= 16)) { cls = BADGE_INFO; lbl = 'Moderada'; }
-        else if (p.fat > 16 && p.fat <= 18.5) { cls = BADGE_WARN; lbl = 'Elevada'; }
+        if (p.fat >= 11 && p.fat <= 13) { cls = BADGE_POS; lbl = 'Baixa/Ideal'; }
+        else if (p.fat >= 9 && p.fat < 11) { cls = BADGE_INFO; lbl = 'Baixa'; }
+        else if (p.fat > 13 && p.fat <= 15) { cls = BADGE_INFO; lbl = 'Acima Ideal'; }
+        else if (p.fat > 15 && p.fat <= 18.5) { cls = BADGE_WARN; lbl = 'Elevada'; }
         else { cls = BADGE_NEG; lbl = p.fat < 9 ? 'Muito Baixa' : 'Muito Alta'; }
         pills.push(`<span class="px-1.5 py-0.5 rounded text-[10px] ${cls} font-medium">Gord ${p.fat}% • ${lbl}</span>`);
       }
@@ -866,6 +874,125 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeScoreModal();
+    });
+
+    // Comparison functionality
+    function updateComparisonBadge() {
+      const badge = document.getElementById('comparisonBadge');
+      if (badge) badge.textContent = comparisonProducts.length;
+    }
+
+    function addToComparison(productIndex) {
+      const products = window._renderedProducts || [];
+      const product = products[productIndex];
+      if (!product) return;
+      
+      // Check if already in comparison
+      const exists = comparisonProducts.some(p => p.id === product.id);
+      if (exists) return;
+      
+      // Check if we have space
+      if (comparisonProducts.length >= 4) {
+        // Remove oldest if at capacity
+        comparisonProducts.shift();
+      }
+      
+      comparisonProducts.push(product);
+      updateComparisonBadge();
+      renderComparisonModal();
+    }
+
+    function removeFromComparison(productId) {
+      comparisonProducts = comparisonProducts.filter(p => p.id !== productId);
+      updateComparisonBadge();
+      renderComparisonModal();
+    }
+
+    function clearComparison() {
+      comparisonProducts = [];
+      updateComparisonBadge();
+      renderComparisonModal();
+    }
+
+    function renderComparisonModal() {
+      const container = document.getElementById('comparisonContainer');
+      const countEl = document.getElementById('comparisonCount');
+      
+      if (comparisonProducts.length === 0) {
+        container.innerHTML = '<p class="text-center text-slate-500 py-8">Selecione produtos para comparar</p>';
+        countEl.textContent = '0 produtos selecionados';
+        return;
+      }
+      
+      countEl.textContent = `${comparisonProducts.length} produtos selecionados (max 4)`;
+      
+      let html = '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">';
+      for (const p of comparisonProducts) {
+        const tierClass = getScoreBadgeClass(p.s, p.ir);
+        const scoreDisplay = (p.ir && p.s != null) ? p.s : '—';
+        const vrDisplay = (p.ir && p.vr != null) ? p.vr.toFixed(1) : '—';
+        
+        // Build breakdown items
+        const breakdownItems = p.sb ? p.sb.map(([label, value]) => 
+          `<div class="flex justify-between items-center py-1.5 border-b border-slate-800/40 last:border-0">
+            <span class="text-xs text-slate-300">${label}</span>
+            <span class="text-xs ${value >= 0 ? 'text-emerald-400' : value >= -30 ? 'text-amber-400' : value >= -60 ? 'text-rose-400' : 'text-red-400'} font-semibold">${value >= 0 ? '+' : ''}${value}</span>
+          </div>`
+        ).join('') : '<div class="text-xs text-slate-500 py-2">Sem detalhes</div>';
+        
+        html += `
+        <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-4 space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <div class="flex-1 min-w-0">
+              <h4 class="font-bold text-white truncate">${p.n || 'Produto'}</h4>
+              <p class="text-xs text-slate-400 truncate">${p.b || ''} • ${p.r || ''}</p>
+            </div>
+            <button onclick="removeFromComparison('${p.id}')" class="text-slate-400 hover:text-white text-xs flex items-center gap-1">
+              <span>✕</span>
+              <span>Remover</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xl font-black px-2 py-1 rounded-lg ${tierClass}">${scoreDisplay}</span>
+            <span class="text-xs text-slate-400">VR: ${vrDisplay}</span>
+          </div>
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Detalhe do Cálculo</div>
+          <div class="text-xs">${breakdownItems}</div>
+        </div>
+        `;
+      }
+      html += '</div>';
+      
+      // Add clear button
+      if (comparisonProducts.length > 0) {
+        html += `
+        <div class="flex justify-center pt-4">
+          <button onclick="clearComparison()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-950/80 text-rose-300 border border-rose-800 hover:bg-rose-950/60 transition">
+            Limpar Comparação
+          </button>
+        </div>
+        `;
+      }
+      
+      container.innerHTML = html;
+    }
+
+    function openComparisonModal() {
+      if (comparisonProducts.length === 0) return;
+      renderComparisonModal();
+      const modal = document.getElementById('comparisonModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeComparisonModal() {
+      const modal = document.getElementById('comparisonModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeComparisonModal();
     });
 
     function renderTableBody(products) {
@@ -995,6 +1122,10 @@
               <td class="py-3 px-3 text-right whitespace-nowrap">
                 <div class="flex items-center justify-end gap-2">
                   ${retBadge}
+                  <button onclick="addToComparison(${idx})" title="Adicionar à comparação" class="px-2.5 py-1 rounded-lg bg-sky-950/80 text-sky-300 border border-sky-800 text-xs font-semibold hover:bg-sky-950/60 transition inline-flex items-center gap-1">
+                    <span>⚖</span>
+                    <span>Comparar</span>
+                  </button>
                   <a href="${pdpUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700 text-xs font-semibold hover:bg-slate-700 hover:text-white transition inline-block">
                     Ver ↗
                   </a>
@@ -1090,6 +1221,10 @@
               <td class="py-3 px-3 text-right whitespace-nowrap">
                 <div class="flex items-center justify-end gap-2">
                   ${retBadge}
+                  <button onclick="addToComparison(${idx})" title="Adicionar à comparação" class="px-2.5 py-1 rounded-lg bg-sky-950/80 text-sky-300 border border-sky-800 text-xs font-semibold hover:bg-sky-950/60 transition inline-flex items-center gap-1">
+                    <span>⚖</span>
+                    <span>Comparar</span>
+                  </button>
                   <a href="${pdpUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700 text-xs font-semibold hover:bg-slate-700 hover:text-white transition inline-block">
                     Ver ↗
                   </a>
@@ -1175,6 +1310,10 @@
               <td class="py-3 px-3 text-right whitespace-nowrap">
                 <div class="flex items-center justify-end gap-2">
                   ${retBadge}
+                  <button onclick="addToComparison(${idx})" title="Adicionar à comparação" class="px-2.5 py-1 rounded-lg bg-sky-950/80 text-sky-300 border border-sky-800 text-xs font-semibold hover:bg-sky-950/60 transition inline-flex items-center gap-1">
+                    <span>⚖</span>
+                    <span>Comparar</span>
+                  </button>
                   <a href="${pdpUrl}" target="_blank" class="px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700 text-xs font-semibold hover:bg-slate-700 hover:text-white transition inline-block">
                     Ver ↗
                   </a>
@@ -1236,6 +1375,21 @@
       <div>
         <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Detalhe do Cálculo</div>
         <div id="modalBreakdownList" class="divide-y divide-slate-800/40"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comparison Modal -->
+  <div id="comparisonModal" onclick="if (event.target === this) closeComparisonModal()" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-6xl w-full p-5 md:p-6 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-800 pb-3">
+        <div>
+          <h3 class="text-lg font-bold text-white leading-snug">Comparação de Produtos</h3>
+          <p id="comparisonCount" class="text-xs text-sky-400 mt-0.5">0 produtos selecionados</p>
+        </div>
+        <button onclick="closeComparisonModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2">✕</button>
+      </div>
+      <div id="comparisonContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
       </div>
     </div>
   </div>
