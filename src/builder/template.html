@@ -106,8 +106,8 @@
         <div class="flex items-center gap-2">
           <label for="sortSelect" class="text-xs text-slate-400 whitespace-nowrap font-medium">Ordenar por:</label>
           <select id="sortSelect" class="px-3.5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-sky-500">
-            <option value="vr">Melhor Relação Qualidade / Preço</option>
             <option value="score_desc">Maior Pontuação de Qualidade</option>
+            <option value="vr">Melhor Relação Qualidade / Preço</option>
             <option value="price_asc">Menor Preço (€/kg ou €/L)</option>
             <option value="price_desc">Maior Preço (€/kg ou €/L)</option>
             <option value="prot_desc" class="food-only">Maior Proteína %</option>
@@ -221,9 +221,10 @@
     const LITTER_DATA = /*__LITTER_DATA__*/ [];
     const MANIFEST_DATA = /*__MANIFEST_DATA__*/ {};
 
-    let currentCategory = 'wet'; // 'wet' | 'dry' | 'litter'
+    let currentCategory = 'dry'; // 'wet' | 'dry' | 'litter'
     let currentRetailerFilter = 'all'; // 'all' | 'Continente' | 'ZU' | 'Zooplus'
     let currentMaterialFilter = 'all';
+    let retailerFilters = []; // Cumulative retailer filters
     let filters = {
       kitten: false,
       grainFree: false,
@@ -243,8 +244,8 @@
     function getInitialCategory() {
       const hash = (window.location.hash || '').toLowerCase();
       if (hash === '#litter') return 'litter';
-      if (hash === '#dry') return 'dry';
-      return 'wet';
+      if (hash === '#wet') return 'wet';
+      return 'dry';
     }
 
     function switchCategory(cat) {
@@ -342,11 +343,11 @@
     function renderKPIs() {
       const container = document.getElementById('kpiContainer');
       const baseData = currentCategory === 'wet' ? WET_DATA : (currentCategory === 'dry' ? DRY_DATA : LITTER_DATA);
-      const data = currentRetailerFilter === 'all' 
+      const data = retailerFilters.length === 0 
         ? baseData 
-        : baseData.filter(p => (p.r || 'Continente').toLowerCase() === currentRetailerFilter.toLowerCase());
+        : baseData.filter(p => retailerFilters.includes((p.r || 'Continente')));
       const count = data.length;
-      const storeLabel = currentRetailerFilter === 'all' ? 'Continente, ZU & Zooplus' : currentRetailerFilter;
+      const storeLabel = retailerFilters.length === 0 ? 'Continente, ZU & Zooplus' : retailerFilters.join(', ');
 
       if (currentCategory === 'wet') {
         const kittens = data.filter(p => p.k).length;
@@ -501,17 +502,45 @@
     }
 
     function setRetailerFilter(ret) {
-      currentRetailerFilter = ret;
+      if (ret === 'all') {
+        // Clear all retailer filters
+        retailerFilters = [];
+      } else {
+        // Toggle retailer filter
+        const index = retailerFilters.indexOf(ret);
+        if (index === -1) {
+          retailerFilters.push(ret);
+        } else {
+          retailerFilters.splice(index, 1);
+        }
+      }
+      
+      // Update button states
       document.querySelectorAll('.ret-btn').forEach(btn => {
         const bRet = btn.getAttribute('data-ret');
-        if (bRet === ret) {
-          btn.className = 'ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-500 shadow';
+        if (retailerFilters.length === 0) {
+          // All filters cleared, show 'all' as active
+          if (bRet === 'all') {
+            btn.className = 'ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-500 shadow';
+          } else {
+            let colorClass = 'text-slate-300';
+            if (bRet === 'Continente') colorClass = 'text-sky-400';
+            else if (bRet === 'ZU') colorClass = 'text-amber-400';
+            else if (bRet === 'Zooplus') colorClass = 'text-emerald-400';
+            btn.className = `ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 ${colorClass} border border-slate-700 hover:border-slate-500`;
+          }
         } else {
-          let colorClass = 'text-slate-300';
-          if (bRet === 'Continente') colorClass = 'text-sky-400';
-          else if (bRet === 'ZU') colorClass = 'text-amber-400';
-          else if (bRet === 'Zooplus') colorClass = 'text-emerald-400';
-          btn.className = `ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 ${colorClass} border border-slate-700 hover:border-slate-500`;
+          // Show active retailers
+          const isActive = retailerFilters.includes(bRet);
+          if (isActive) {
+            btn.className = 'ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-600 text-white border border-sky-500 shadow';
+          } else {
+            let colorClass = 'text-slate-300';
+            if (bRet === 'Continente') colorClass = 'text-sky-400';
+            else if (bRet === 'ZU') colorClass = 'text-amber-400';
+            else if (bRet === 'Zooplus') colorClass = 'text-emerald-400';
+            btn.className = `ret-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 ${colorClass} border border-slate-700 hover:border-slate-500`;
+          }
         }
       });
       renderKPIs();
@@ -573,7 +602,7 @@
 
     function resetFilters() {
       document.getElementById('searchInput').value = '';
-      currentRetailerFilter = 'all';
+      retailerFilters = [];
       currentMaterialFilter = 'all';
       for (let k in filters) filters[k] = false;
       document.querySelectorAll('.filter-toggle').forEach(btn => {
@@ -618,7 +647,7 @@
       // Active filter count and Clear Button visibility
       let activeFilterCount = 0;
       if (query) activeFilterCount++;
-      if (currentRetailerFilter !== 'all') activeFilterCount++;
+      if (retailerFilters.length > 0) activeFilterCount++;
       if (currentCategory === 'litter' && currentMaterialFilter !== 'all') activeFilterCount++;
       for (let k in filters) {
         if (filters[k]) {
@@ -639,9 +668,9 @@
       }
 
       let filtered = data.filter(p => {
-        // Store filter
-        if (currentRetailerFilter !== 'all') {
-          if ((p.r || 'Continente').toLowerCase() !== currentRetailerFilter.toLowerCase()) {
+        // Store filter (cumulative)
+        if (retailerFilters.length > 0) {
+          if (!retailerFilters.includes((p.r || 'Continente'))) {
             return false;
           }
         }
@@ -729,9 +758,9 @@
         return 0;
       });
 
-      document.getElementById('totalCategoryCount').innerText = (currentRetailerFilter === 'all' 
+      document.getElementById('totalCategoryCount').innerText = (retailerFilters.length === 0 
         ? data.length 
-        : data.filter(p => (p.r || 'Continente').toLowerCase() === currentRetailerFilter.toLowerCase()).length);
+        : data.filter(p => retailerFilters.includes((p.r || 'Continente'))).length);
       document.getElementById('visibleCount').innerText = filtered.length;
       renderTableBody(filtered);
     }

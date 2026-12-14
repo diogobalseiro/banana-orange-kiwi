@@ -184,86 +184,86 @@ def score_wet_product(p):
 
         # 1. Meat content & quality
         if high_meat_pct and high_meat_pct >= 70:
-            add_pts(f'Teor muito alto de carne ({high_meat_pct}%)', 22)
+            add_pts(f'Teor muito alto de carne ({high_meat_pct}%)', 66)
         elif high_meat_pct and high_meat_pct >= 50:
-            add_pts(f'Teor elevado de carne ({high_meat_pct}%)', 15)
+            add_pts(f'Teor elevado de carne ({high_meat_pct}%)', 45)
         elif high_meat_pct and high_meat_pct >= 30:
-            add_pts(f'Bom teor de carne ({high_meat_pct}%)', 8)
+            add_pts(f'Bom teor de carne ({high_meat_pct}%)', 24)
 
         if has_organs:
-            add_pts('Contém miudezas nobres', 5)
+            add_pts('Contém miudezas nobres', 15)
         if is_monoproteic:
-            add_pts('Fórmula monoproteica', 3)
+            add_pts('Fórmula monoproteica', 9)
 
         # Penalties for low-grade slaughter derivatives and plant fillers (replaces former gates)
         if first_is_plant:
-            add_pts('1º ingrediente: origem vegetal', -25)
+            add_pts('1º ingrediente: origem vegetal', -75)
         if first_is_vague_animal:
-            add_pts('1º ingrediente: subprodutos vagos', -20)
+            add_pts('1º ingrediente: subprodutos vagos', -60)
         if is_token_4pct:
-            add_pts('Truque de rotulagem 4%', -28)
+            add_pts('Truque de rotulagem 4%', -84)
         elif has_vague_byproducts:
-            add_pts('Subprodutos animais vagos', -15)
+            add_pts('Subprodutos animais vagos', -45)
 
         # 2. Fillers & Additives
         if has_sugar:
-            add_pts('Açúcares adicionados', -25)
+            add_pts('Açúcares adicionados', -75)
         if has_grains:
             if high_meat_pct and high_meat_pct >= 60:
-                add_pts('Contém cereais (com carne ≥60%)', -12)
+                add_pts('Contém cereais (com carne ≥60%)', -36)
             else:
-                add_pts('Contém cereais', -20)
+                add_pts('Contém cereais', -60)
         if has_veg_protein:
-            add_pts('Extratos de proteína vegetal', -15)
+            add_pts('Extratos de proteína vegetal', -45)
         if has_carrageenan:
-            add_pts('Contém carragenina', -6)
+            add_pts('Contém carragenina', -18)
         if has_gums:
-            add_pts('Espessantes (gomas)', -3)
+            add_pts('Espessantes (gomas)', -9)
 
         # 3. Beneficial Additives
         if has_taurine:
-            add_pts('Taurina declarada', 4)
+            add_pts('Taurina declarada', 12)
         if has_marine_omega:
-            add_pts('Ómega-3 marinho', 3)
+            add_pts('Ómega-3 marinho', 9)
 
         # 4. Analytical Macronutrients
         prot_dmb = nutri.get('protein_dmb')
         if prot_dmb is not None:
             target_high_prot = 50.0 if is_kitten else 55.0
             if prot_dmb >= target_high_prot:
-                add_pts(f'Proteína DMB excelente ({prot_dmb}%)', 12)
+                add_pts(f'Proteína DMB excelente ({prot_dmb}%)', 36)
             elif prot_dmb >= 45.0:
-                add_pts(f'Proteína DMB boa ({prot_dmb}%)', 5)
+                add_pts(f'Proteína DMB boa ({prot_dmb}%)', 15)
             elif prot_dmb < 35.0:
-                add_pts(f'Proteína DMB baixa ({prot_dmb}%)', -15)
+                add_pts(f'Proteína DMB baixa ({prot_dmb}%)', -45)
 
         fat_dmb = nutri.get('fat_dmb')
         if fat_dmb is not None:
             if fat_dmb <= 28.0:
-                add_pts(f'Gordura DMB baixa/moderada ({fat_dmb}%)', 5)
+                add_pts(f'Gordura DMB baixa/moderada ({fat_dmb}%)', 15)
             elif fat_dmb > 38.0 and not is_kitten:
-                add_pts(f'Gordura DMB elevada ({fat_dmb}%)', -5)
+                add_pts(f'Gordura DMB elevada ({fat_dmb}%)', -15)
 
         carbs_dmb = nutri.get('carbs_dmb')
         if carbs_dmb is not None:
             if carbs_dmb <= 10.0:
-                add_pts(f'Hidratos DMB ideais ({carbs_dmb}%)', 10)
+                add_pts(f'Hidratos DMB ideais ({carbs_dmb}%)', 30)
             elif carbs_dmb <= 20.0:
-                add_pts(f'Hidratos DMB moderados ({carbs_dmb}%)', 3)
+                add_pts(f'Hidratos DMB moderados ({carbs_dmb}%)', 9)
             else:
-                add_pts(f'Hidratos DMB elevados ({carbs_dmb}%)', -12)
+                add_pts(f'Hidratos DMB elevados ({carbs_dmb}%)', -36)
 
         # 5. Mineral balance (if declared)
         phos_dmb = nutri.get('phosphorus_dmb')
         if phos_dmb is not None and phos_dmb > 1.3 and not is_kitten:
-            add_pts(f'Fósforo DMB elevado ({phos_dmb}%)', -8)
+            add_pts(f'Fósforo DMB elevado ({phos_dmb}%)', -24)
 
         ca_p = nutri.get('ca_p_ratio')
         if ca_p is not None:
             if 1.0 <= ca_p <= 1.5:
-                add_pts(f'Rácio Ca:P ideal ({ca_p})', 4)
+                add_pts(f'Rácio Ca:P ideal ({ca_p})', 12)
             elif ca_p > 1.8 or ca_p < 0.9:
-                add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -6)
+                add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -18)
 
         tier = 'Classificado'
 

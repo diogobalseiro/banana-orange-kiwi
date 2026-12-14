@@ -45,18 +45,18 @@ def assess_formula_complexity(ingr_clean_text):
     is_extreme = (species_count >= 5) or (comp_count >= 35)
     penalty = 0
     if species_count >= 5:
-        penalty += 9
+        penalty += 27
     elif species_count == 4:
-        penalty += 3
+        penalty += 9
     elif species_count == 3:
-        penalty += 1
+        penalty += 3
 
     if comp_count >= 35:
-        penalty += 7
+        penalty += 21
     elif comp_count >= 25:
-        penalty += 4
+        penalty += 12
     elif comp_count >= 18:
-        penalty += 2
+        penalty += 6
 
     return comp_count, species_count, penalty, is_extreme, is_simple
 
@@ -271,140 +271,140 @@ def score_dry_product(p):
 
         # 1. First ingredient scoring
         if first_is_fresh_animal:
-            add_pts('1º ingrediente: carne/peixe fresco', 18)
+            add_pts('1º ingrediente: carne/peixe fresco', 54)
         elif first_is_dehydrated_animal:
-            add_pts('1º ingrediente: carne/peixe desidratado', 14)
+            add_pts('1º ingrediente: carne/peixe desidratado', 42)
         elif first_is_vague_animal:
-            add_pts('1º ingrediente: subprodutos animais vagos', -10)
+            add_pts('1º ingrediente: subprodutos animais vagos', -30)
         elif first_is_plant:
-            add_pts('1º ingrediente: origem vegetal/cereal', -25)
+            add_pts('1º ingrediente: origem vegetal/cereal', -75)
         else:
-            add_pts('1º ingrediente não identificado como carne', -10)
+            add_pts('1º ingrediente não identificado como carne', -30)
 
         # Total meat percentage
         if meat_pct and meat_pct >= 65:
-            add_pts(f'Teor elevado de carne ({meat_pct}%)', 12)
+            add_pts(f'Teor elevado de carne ({meat_pct}%)', 36)
         elif meat_pct and meat_pct >= 40:
-            add_pts(f'Bom teor de carne ({meat_pct}%)', 6)
+            add_pts(f'Bom teor de carne ({meat_pct}%)', 18)
 
         # Organ meats & formula simplicity bonus
         if has_organs:
-            add_pts('Contém miudezas nobres', 4)
+            add_pts('Contém miudezas nobres', 12)
         if is_simple_formula:
-            add_pts(f'Fórmula simples e limpa ({comp_count} ingr., {species_count} esp.)', 5)
+            add_pts(f'Fórmula simples e limpa ({comp_count} ingr., {species_count} esp.)', 15)
 
         # 2. Grain, Starch & Fractionation scoring
         if is_grain_free:
-            add_pts('Sem cereais (Grain-Free)', 10)
+            add_pts('Sem cereais (Grain-Free)', 30)
             if is_fractionated:
-                add_pts('Amidos/proteínas vegetais fracionadas', -14)
+                add_pts('Amidos/proteínas vegetais fracionadas', -42)
             elif fractionation_count == 1:
-                add_pts('1 amido/leguminosa fracionada', -2)
+                add_pts('1 amido/leguminosa fracionada', -6)
         else:
             if has_cheap_grains:
-                add_pts('Contém cereais baratos (trigo/milho)', -25)
+                add_pts('Contém cereais baratos (trigo/milho)', -75)
             elif has_quality_grains and not has_cheap_grains:
-                add_pts('Cereais integrais de melhor digestibilidade', -8)
+                add_pts('Cereais integrais de melhor digestibilidade', -24)
             else:
-                add_pts('Contém cereais', -15)
+                add_pts('Contém cereais', -45)
             if is_fractionated:
-                add_pts('Amidos/proteínas vegetais fracionadas', -14)
+                add_pts('Amidos/proteínas vegetais fracionadas', -42)
 
         # Detrimental additives
         if has_corn_gluten:
-            add_pts('Glúten/proteína de milho', -20)
+            add_pts('Glúten/proteína de milho', -60)
         if has_colorants:
-            add_pts('Corantes artificiais', -25)
+            add_pts('Corantes artificiais', -75)
         if has_sugar:
-            add_pts('Açúcares adicionados', -25)
+            add_pts('Açúcares adicionados', -75)
         if has_artificial_preservatives:
-            add_pts('Conservantes artificiais (BHA/BHT)', -15)
+            add_pts('Conservantes artificiais (BHA/BHT)', -45)
 
         # Functional Additives
         if has_taurine:
-            add_pts('Taurina declarada', 3)
+            add_pts('Taurina declarada', 9)
         if has_marine_omega:
-            add_pts('Ómega-3 marinho (EPA/DHA/óleo peixe)', 3)
+            add_pts('Ómega-3 marinho (EPA/DHA/óleo peixe)', 9)
         if is_sterilised and has_urinary_support:
-            add_pts('Suporte urinário (esterilizados)', 3)
+            add_pts('Suporte urinário (esterilizados)', 9)
 
         # 3. Macronutrients scoring (calibrated to Yuki's low-fat / balanced target profile)
         prot = nutri.get('protein', {}).get('value')
         if prot is not None:
             if prot >= 40.0:
-                add_pts(f'Proteína excelente ({prot}%)', 12)
+                add_pts(f'Proteína excelente ({prot}%)', 36)
             elif prot >= 36.0:
-                add_pts(f'Proteína ideal ({prot}%)', 7)
+                add_pts(f'Proteína ideal ({prot}%)', 21)
             elif prot >= 33.0:
-                add_pts(f'Proteína moderada (<36%: {prot}%)', -6)
+                add_pts(f'Proteína moderada (<36%: {prot}%)', -18)
             elif prot >= 28.0:
-                add_pts(f'Proteína baixa ({prot}%)', -15)
+                add_pts(f'Proteína baixa ({prot}%)', -45)
             else:
-                add_pts(f'Proteína muito baixa ({prot}%)', -25)
+                add_pts(f'Proteína muito baixa ({prot}%)', -75)
 
         fat = nutri.get('fat', {}).get('value')
         if fat is not None:
-            if 11.0 <= fat <= 15.0:
-                add_pts(f'Gordura baixa/ideal ({fat}%)', 6)
+            if 11.0 <= fat <= 13.0:
+                add_pts(f'Gordura baixa/ideal ({fat}%)', 18)
             elif 9.0 <= fat < 11.0:
-                add_pts(f'Gordura moderada-baixa ({fat}%)', 1)
-            elif 15.0 < fat <= 16.0:
-                add_pts(f'Gordura acima do ideal (>15%: {fat}%)', -6)
-            elif 16.0 < fat <= 18.5:
-                add_pts(f'Gordura elevada ({fat}%)', -14)
+                add_pts(f'Gordura moderada-baixa ({fat}%)', 3)
+            elif 13.0 < fat <= 15.0:
+                add_pts(f'Gordura acima do ideal (>13%: {fat}%)', -18)
+            elif 15.0 < fat <= 18.5:
+                add_pts(f'Gordura elevada ({fat}%)', -42)
             else:
-                add_pts(f'Gordura fora do limite seguro ({fat}%)', -22)
+                add_pts(f'Gordura fora do limite seguro ({fat}%)', -66)
 
         if carbs is not None:
             if carbs <= 25.0:
-                add_pts(f'Hidratos baixos ({carbs}%)', 12)
+                add_pts(f'Hidratos baixos ({carbs}%)', 36)
             elif carbs <= 32.0:
-                add_pts(f'Hidratos equilibrados ({carbs}%)', 4)
+                add_pts(f'Hidratos equilibrados ({carbs}%)', 12)
             elif carbs <= 35.0:
-                add_pts(f'Hidratos moderados-altos (>32%: {carbs}%)', -12)
+                add_pts(f'Hidratos moderados-altos (>32%: {carbs}%)', -36)
             else:
-                add_pts(f'Excesso de amido/hidratos (>35%: {carbs}%)', -24)
+                add_pts(f'Excesso de amido/hidratos (>35%: {carbs}%)', -72)
 
         fib = nutri.get('fiber', {}).get('value')
         if fib is not None:
             if 2.5 <= fib <= 4.5:
-                add_pts(f'Fibra ideal ({fib}%)', 2)
+                add_pts(f'Fibra ideal ({fib}%)', 6)
             elif fib > 6.0:
-                add_pts(f'Fibra excessiva ({fib}%)', -4)
+                add_pts(f'Fibra excessiva ({fib}%)', -12)
 
         ash = nutri.get('ash', {}).get('value')
         if ash is not None:
             if 6.5 <= ash <= 8.5:
-                add_pts(f'Cinza mineral equilibrada ({ash}%)', 2)
+                add_pts(f'Cinza mineral equilibrada ({ash}%)', 6)
             elif ash > 9.5:
-                add_pts(f'Cinza mineral elevada ({ash}%)', -4)
+                add_pts(f'Cinza mineral elevada ({ash}%)', -12)
 
         # 4. Mineral balance
         mg = nutri.get('magnesium', {}).get('value')
         if mg is not None:
             if is_sterilised:
                 if mg <= 0.08:
-                    add_pts(f'Magnésio baixo ({mg}%)', 5)
+                    add_pts(f'Magnésio baixo ({mg}%)', 15)
                 elif mg <= 0.10:
-                    add_pts(f'Magnésio moderado ({mg}%)', 2)
+                    add_pts(f'Magnésio moderado ({mg}%)', 6)
                 else:
-                    add_pts(f'Magnésio alto ({mg}%)', -8)
+                    add_pts(f'Magnésio alto ({mg}%)', -24)
             else:
                 if mg <= 0.10:
-                    add_pts(f'Magnésio controlado ({mg}%)', 3)
+                    add_pts(f'Magnésio controlado ({mg}%)', 9)
                 elif mg > 0.12:
-                    add_pts(f'Magnésio alto ({mg}%)', -5)
+                    add_pts(f'Magnésio alto ({mg}%)', -15)
 
         ca_p = nutri.get('ca_p_ratio')
         if ca_p is not None:
             if 1.0 <= ca_p <= 1.5:
-                add_pts(f'Rácio Ca:P ideal ({ca_p})', 4)
+                add_pts(f'Rácio Ca:P ideal ({ca_p})', 12)
             elif ca_p > 1.8 or ca_p < 0.9:
-                add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -6)
+                add_pts(f'Rácio Ca:P desequilibrado ({ca_p})', -18)
 
         phos = nutri.get('phosphorus', {}).get('value')
         if phos is not None and phos > 1.3 and not is_kitten:
-            add_pts(f'Fósforo elevado ({phos}%)', -8)
+            add_pts(f'Fósforo elevado ({phos}%)', -24)
 
         # 5. Formula complexity deduction (uncapped, zero-based)
         if complexity_penalty > 0:
