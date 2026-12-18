@@ -115,7 +115,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.067569+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.321539+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995619",
@@ -240,7 +240,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.067746+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.321723+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995621",
@@ -365,7 +365,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.067894+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.321873+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995618",
@@ -490,7 +490,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.068050+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.322016+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995552",
@@ -615,7 +615,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.068181+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.322154+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "7995554",
@@ -736,7 +736,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.068346+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.322320+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8375398",
@@ -834,7 +834,7 @@
     "value_ratio": 5.47,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.068853+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.322833+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -958,7 +958,7 @@
     "value_ratio": 5.2,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.069226+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.323201+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1100,7 +1100,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.069392+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.323376+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "6935947",
@@ -1215,7 +1215,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.069572+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.323550+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "6935950",
@@ -1312,7 +1312,7 @@
     "value_ratio": 1.47,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.069731+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.323728+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1443,7 +1443,7 @@
     "value_ratio": 3.11,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.069919+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.323924+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1567,7 +1567,7 @@
     "value_ratio": 2.41,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.070077+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.324081+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1626,7 +1626,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_delicias_peixe_oceano_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:12:48.070184+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.324194+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -1845,7 +1845,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.070342+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.324355+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8537309",
@@ -1972,7 +1972,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.070528+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.324534+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8509019",
@@ -2099,7 +2099,7 @@
       ]
     ],
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.070722+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.324740+00:00",
     "reconciliation_sources": {
       "retailer": "zu",
       "pid": "8375249",
@@ -2368,7 +2368,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_vaca_tomate_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:12:48.071814+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.325821+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2496,7 +2496,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_duo_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:12:48.071939+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.325942+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -2754,7 +2754,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_junior_veal_mousse_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:12:48.072508+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.326517+00:00",
     "classification": "Completo",
     "formulation_notes": "Kitten formula with elevated protein and fat for growth. Contains taurine for eye and heart development.",
     "has_material_conflict": false,
@@ -7321,139 +7321,6 @@
     ]
   },
   {
-    "pid": "6100902",
-    "name": "Comida Húmida para Gato Seleção Duplo Prazer Multipack Purina Gourmet Gold",
-    "brand": "Purina Gourmet Gold",
-    "price": 9.69,
-    "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/comida-humida-para-gato-selecao-duplo-prazer-multipack-purina-gourmet-gold-6100902",
-    "retailer": "ZU",
-    "body_html": "<p>Não quer que as refeições do seu gato se tornem monótonas, por isso procura sempre diferentes alternativas que ele irá adorar. É por isso que GOURMET Gold criou Duplo Prazer, deliciosas receitas para mimar o seu sofisticado paladar com uma experiência de sabor diferente todos os dias.</p>",
-    "fetch_error": "Fetch failed for https://www.zu.pt/products/comida-humida-para-gato-selecao-duplo-prazer-multipack-purina-gourmet-gold-6100902 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Carne e subprodutos de origem animal (40% Frango), Cereais, Extratos de origem vegetal, Minerais",
-    "raw_nutrition_raw": "Proteína 10.5%, Gordura bruta 6%, Cinza bruta 2%, Humidade 80%, Fibra bruta 0.5%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 10.5,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 6.0,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 80.0,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 2.0,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 0.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": 20.0,
-      "protein_dmb": 52.5,
-      "fat_dmb": 30.0,
-      "carbs_nfe": 1.0,
-      "carbs_dmb": 5.0,
-      "ca_p_ratio": null
-    },
-    "score": -96,
-    "tier": "Classificado",
-    "classification": "Completo",
-    "is_kitten": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "has_sugar": false,
-    "has_grains": true,
-    "has_veg_protein": false,
-    "has_organs": false,
-    "has_carrageenan": false,
-    "has_taurine": false,
-    "has_marine_omega": false,
-    "high_meat_pct": 40,
-    "value_ratio": null,
-    "carb_band": "<=10% DMB (Ideal)",
-    "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.235466+00:00",
-    "ingredients": "Carne e subprodutos de origem animal (40% Frango), Cereais, Extratos de origem vegetal, Minerais",
-    "nutrition_raw": "Proteína 10.5%, Gordura bruta 6%, Cinza bruta 2%, Humidade 80%, Fibra bruta 0.5%",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "6100902",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "gourmet_gold_delicias_suculentas_frango_wet",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "first_ingredient": "Carne e subprodutos de origem animal (40% Frango)",
-    "protein": 10.5,
-    "fat": 6.0,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Bom teor de carne (40%)",
-        24
-      ],
-      [
-        "1º ingrediente: subprodutos vagos",
-        -60
-      ],
-      [
-        "Subprodutos animais vagos",
-        -45
-      ],
-      [
-        "Contém cereais",
-        -60
-      ],
-      [
-        "Proteína DMB boa (52.5%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (5.0%)",
-        30
-      ]
-    ]
-  },
-  {
     "pid": "8537300",
     "name": "Comida Húmida para Gato Adulto Natural Bacalhau Nature'S Variety",
     "brand": "Nature's Variety",
@@ -7584,7 +7451,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_delicias_suculentas_frango_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:12:48.089383+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.343505+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -7700,6 +7567,138 @@
     ]
   },
   {
+    "pid": "6100902",
+    "name": "Comida Húmida para Gato Seleção Duplo Prazer Multipack Purina Gourmet Gold",
+    "brand": "Purina Gourmet Gold",
+    "price": 9.69,
+    "unit_price_kg": 9.5,
+    "pack_size": "emb. 12 x 85 g",
+    "pdp_url": "https://www.zu.pt/products/comida-humida-para-gato-selecao-duplo-prazer-multipack-purina-gourmet-gold-6100902",
+    "retailer": "ZU",
+    "body_html": "<p>Não quer que as refeições do seu gato se tornem monótonas, por isso procura sempre diferentes alternativas que ele irá adorar. É por isso que GOURMET Gold criou Duplo Prazer, deliciosas receitas para mimar o seu sofisticado paladar com uma experiência de sabor diferente todos os dias.</p>",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Carne e subprodutos de origem animal (40% Frango), Cereais, Extratos de origem vegetal, Minerais",
+    "raw_nutrition_raw": "Proteína 10.5%, Gordura bruta 6%, Cinza bruta 2%, Humidade 80%, Fibra bruta 0.5%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 10.5,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 6.0,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 80.0,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 2.0,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 0.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": 20.0,
+      "protein_dmb": 52.5,
+      "fat_dmb": 30.0,
+      "carbs_nfe": 1.0,
+      "carbs_dmb": 5.0,
+      "ca_p_ratio": null
+    },
+    "score": -96,
+    "tier": "Classificado",
+    "classification": "Completo",
+    "is_kitten": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "has_sugar": false,
+    "has_grains": true,
+    "has_veg_protein": false,
+    "has_organs": false,
+    "has_carrageenan": false,
+    "has_taurine": false,
+    "has_marine_omega": false,
+    "high_meat_pct": 40,
+    "value_ratio": -10.11,
+    "carb_band": "<=10% DMB (Ideal)",
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.235466+00:00",
+    "ingredients": "Carne e subprodutos de origem animal (40% Frango), Cereais, Extratos de origem vegetal, Minerais",
+    "nutrition_raw": "Proteína 10.5%, Gordura bruta 6%, Cinza bruta 2%, Humidade 80%, Fibra bruta 0.5%",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "6100902",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "gourmet_gold_delicias_suculentas_frango_wet",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "first_ingredient": "Carne e subprodutos de origem animal (40% Frango)",
+    "protein": 10.5,
+    "fat": 6.0,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Bom teor de carne (40%)",
+        24
+      ],
+      [
+        "1º ingrediente: subprodutos vagos",
+        -60
+      ],
+      [
+        "Subprodutos animais vagos",
+        -45
+      ],
+      [
+        "Contém cereais",
+        -60
+      ],
+      [
+        "Proteína DMB boa (52.5%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (5.0%)",
+        30
+      ]
+    ]
+  },
+  {
     "pid": "5739886",
     "name": "Comida Húmida para Gato Adulto Tartelette Frango Cenouras Purina Gourmet Gold",
     "brand": "Purina Gourmet Gold",
@@ -7716,7 +7715,7 @@
     "raw_classification": "Completo",
     "formulation_id": "gourmet_gold_tartelette_frango_cenouras_wet",
     "is_reconciled": true,
-    "reconciliation_timestamp": "2026-12-14T21:12:48.089504+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.343624+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "has_conflicts": false,
@@ -8533,7 +8532,7 @@
     "value_ratio": null,
     "carb_band": ">20% DMB (Elevado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.092349+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.346485+00:00",
     "ingredients": "Carnes e subprodutos animais (frango 35%), subprodutos de origem vegetal, substâncias minerais, óleos e gorduras.",
     "nutrition_raw": "Proteína: 8.2%, Matéria gorda: 4.0%, Fibra bruta: 0.3%, Cinza bruta: 1.6%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -16647,7 +16646,7 @@
     "value_ratio": null,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.119850+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.374521+00:00",
     "ingredients": "Carnes e subprodutos animais, extratos de proteínas vegetais, peixes e subprodutos de peixes (dos quais 4% salmão), substâncias minerais, legumes, açúcares, leveduras.",
     "nutrition_raw": "Humidade: 82.0%, Proteína bruta: 11.5%, Matéria gorda bruta: 2.5%, Cinza bruta: 2.5%, Fibra bruta: 0.7%",
     "has_material_conflict": false,
@@ -16783,7 +16782,7 @@
     "value_ratio": null,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.120228+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.374923+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais 4% vaca), extratos de proteínas vegetais, substâncias minerais, legumes, açúcares, leveduras.",
     "nutrition_raw": "Humidade: 82.0%, Proteína bruta: 11.5%, Matéria gorda bruta: 2.5%, Cinza bruta: 2.5%, Fibra bruta: 0.7%",
     "has_material_conflict": false,
@@ -18053,7 +18052,7 @@
     "value_ratio": -22.54,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.124362+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.379168+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18432,7 +18431,7 @@
     "value_ratio": -22.54,
     "carb_band": "<=10% DMB (Ideal)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.125629+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.380466+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18993,147 +18992,6 @@
     ]
   },
   {
-    "pid": "4440839",
-    "name": "Comida Húmida para Gato Adulto Saquetas Purina Gourmet A La Carte",
-    "brand": "Purina Gourmet A La Carte",
-    "price": 3.49,
-    "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/comida-humida-para-gato-adulto-saquetas-purina-gourmet-a-la-carte-4440839",
-    "retailer": "ZU",
-    "body_html": "<p>Gourmet a la Carte Receitas do Chef com frango guarnecido com massa, com truta e legumes à Juliana, com carne de vaca à Primavera e com bacalhau à Florentina.&lt;br&gt;Gourmet a la Carte proporciona ao seu gato</p>",
-    "fetch_error": "Fetch failed for https://www.zu.pt/products/comida-humida-para-gato-adulto-saquetas-purina-gourmet-a-la-carte-4440839 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
-    "is_reconciled": false,
-    "formulation_id": null,
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [
-      "No formulation match found"
-    ],
-    "raw_ingredients": "Composição Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango), extratos de proteínas vegetais, peixe e subprodutos de peixe, minerais, produtos de panificação (0,4% de massa), vegetais (espinafre seco 0,3%, equivalente a 2,7% de espinafre), açúcar. Vaca com seleção de legumes delicados: Carne e subprodutos animais (14%, dos quais 4% de carne de vaca), extratos de proteínas vegetais, peixe e subprodutos de peixe, vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate, curgete seca 0,5%, equivalente a 4,5% de curgete), minerais, açúcar. Truta com seleção requintada de legumes: carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de truta), vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate), minerais, açúcar. Escamudo com uma criação de espinafres: Carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de escamudo), vegetais (espinafre seco 0,3%, equivalente a 4% de espinafre no molho, cenoura seca 0,5%, equivalente a 4% de cenoura no molho), molho de assado, minerais, açúcar. Aditivos Aditivos nutritivos: Vitamina A (630 UI/kg), vitamina D3 (96 UI/kg) [exceto receita com truta: 0], ferro [sulfato de ferro (II) mono-hidratado] (7,2 mg/kg), iodo [iodato de cálcio, anidro] (0,27 mg/kg), cobre [sulfato de cobre (II) penta-hidratado] (0,63 mg/kg), manganês [sulfato de manganês (II) mono-hidratado] (1,4 mg/kg), zinco [sulfato de zinco mono-hidratado] (12,8 mg/kg), taurina (390 mg/kg). Aromatizantes.",
-    "raw_nutrition_raw": "Proteína: 11.5%; Gordura: 2.5%; Fibra: 0.1%; Cinza: 2.5%; Humidade: 80.5%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 11.5,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": 80.5,
-        "status": "valid"
-      },
-      "ash": {
-        "value": 2.5,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 0.1,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": null,
-        "status": "missing"
-      },
-      "phosphorus": {
-        "value": null,
-        "status": "missing"
-      },
-      "magnesium": {
-        "value": null,
-        "status": "missing"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": 19.5,
-      "protein_dmb": 59.0,
-      "fat_dmb": 12.8,
-      "carbs_nfe": 2.9,
-      "carbs_dmb": 14.9,
-      "ca_p_ratio": null
-    },
-    "score": -192,
-    "tier": "Classificado",
-    "classification": "Completo",
-    "is_kitten": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "has_sugar": true,
-    "has_grains": false,
-    "has_veg_protein": true,
-    "has_organs": false,
-    "has_carrageenan": false,
-    "has_taurine": true,
-    "has_marine_omega": false,
-    "high_meat_pct": null,
-    "value_ratio": null,
-    "carb_band": "10-20% DMB (Moderado)",
-    "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-10-27T19:24:58.241661+00:00",
-    "ingredients": "Composição Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango), extratos de proteínas vegetais, peixe e subprodutos de peixe, minerais, produtos de panificação (0,4% de massa), vegetais (espinafre seco 0,3%, equivalente a 2,7% de espinafre), açúcar. Vaca com seleção de legumes delicados: Carne e subprodutos animais (14%, dos quais 4% de carne de vaca), extratos de proteínas vegetais, peixe e subprodutos de peixe, vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate, curgete seca 0,5%, equivalente a 4,5% de curgete), minerais, açúcar. Truta com seleção requintada de legumes: carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de truta), vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate), minerais, açúcar. Escamudo com uma criação de espinafres: Carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de escamudo), vegetais (espinafre seco 0,3%, equivalente a 4% de espinafre no molho, cenoura seca 0,5%, equivalente a 4% de cenoura no molho), molho de assado, minerais, açúcar. Aditivos Aditivos nutritivos: Vitamina A (630 UI/kg), vitamina D3 (96 UI/kg) [exceto receita com truta: 0], ferro [sulfato de ferro (II) mono-hidratado] (7,2 mg/kg), iodo [iodato de cálcio, anidro] (0,27 mg/kg), cobre [sulfato de cobre (II) penta-hidratado] (0,63 mg/kg), manganês [sulfato de manganês (II) mono-hidratado] (1,4 mg/kg), zinco [sulfato de zinco mono-hidratado] (12,8 mg/kg), taurina (390 mg/kg). Aromatizantes.",
-    "nutrition_raw": "Proteína: 11.5%; Gordura: 2.5%; Fibra: 0.1%; Cinza: 2.5%; Humidade: 80.5%",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "4440839",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "zoo_gourmet_purina_gourmet_a_la_carte_60_x_85_g_megapack_econ_mico_wet",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "first_ingredient": "Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango)",
-    "protein": 11.5,
-    "fat": 2.5,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: subprodutos vagos",
-        -60
-      ],
-      [
-        "Truque de rotulagem 4%",
-        -84
-      ],
-      [
-        "Açúcares adicionados",
-        -75
-      ],
-      [
-        "Extratos de proteína vegetal",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB excelente (59.0%)",
-        36
-      ],
-      [
-        "Gordura DMB baixa/moderada (12.8%)",
-        15
-      ],
-      [
-        "Hidratos DMB moderados (14.9%)",
-        9
-      ]
-    ]
-  },
-  {
     "pid": "7944744",
     "name": "Pack Comida Húmida para Gato Júnior Frango Saquetas Affinity Advance",
     "brand": "Advance",
@@ -19409,6 +19267,146 @@
       ],
       [
         "Hidratos DMB moderados (11.0%)",
+        9
+      ]
+    ]
+  },
+  {
+    "pid": "4440839",
+    "name": "Comida Húmida para Gato Adulto Saquetas Purina Gourmet A La Carte",
+    "brand": "Purina Gourmet A La Carte",
+    "price": 3.49,
+    "unit_price_kg": 10.27,
+    "pack_size": "emb. 4 x 85 g",
+    "pdp_url": "https://www.zu.pt/products/comida-humida-para-gato-adulto-saquetas-purina-gourmet-a-la-carte-4440839",
+    "retailer": "ZU",
+    "body_html": "<p>Gourmet a la Carte Receitas do Chef com frango guarnecido com massa, com truta e legumes à Juliana, com carne de vaca à Primavera e com bacalhau à Florentina.&lt;br&gt;Gourmet a la Carte proporciona ao seu gato</p>",
+    "is_reconciled": false,
+    "formulation_id": null,
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [
+      "No formulation match found"
+    ],
+    "raw_ingredients": "Composição Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango), extratos de proteínas vegetais, peixe e subprodutos de peixe, minerais, produtos de panificação (0,4% de massa), vegetais (espinafre seco 0,3%, equivalente a 2,7% de espinafre), açúcar. Vaca com seleção de legumes delicados: Carne e subprodutos animais (14%, dos quais 4% de carne de vaca), extratos de proteínas vegetais, peixe e subprodutos de peixe, vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate, curgete seca 0,5%, equivalente a 4,5% de curgete), minerais, açúcar. Truta com seleção requintada de legumes: carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de truta), vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate), minerais, açúcar. Escamudo com uma criação de espinafres: Carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de escamudo), vegetais (espinafre seco 0,3%, equivalente a 4% de espinafre no molho, cenoura seca 0,5%, equivalente a 4% de cenoura no molho), molho de assado, minerais, açúcar. Aditivos Aditivos nutritivos: Vitamina A (630 UI/kg), vitamina D3 (96 UI/kg) [exceto receita com truta: 0], ferro [sulfato de ferro (II) mono-hidratado] (7,2 mg/kg), iodo [iodato de cálcio, anidro] (0,27 mg/kg), cobre [sulfato de cobre (II) penta-hidratado] (0,63 mg/kg), manganês [sulfato de manganês (II) mono-hidratado] (1,4 mg/kg), zinco [sulfato de zinco mono-hidratado] (12,8 mg/kg), taurina (390 mg/kg). Aromatizantes.",
+    "raw_nutrition_raw": "Proteína: 11.5%; Gordura: 2.5%; Fibra: 0.1%; Cinza: 2.5%; Humidade: 80.5%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 11.5,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": 80.5,
+        "status": "valid"
+      },
+      "ash": {
+        "value": 2.5,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 0.1,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": null,
+        "status": "missing"
+      },
+      "phosphorus": {
+        "value": null,
+        "status": "missing"
+      },
+      "magnesium": {
+        "value": null,
+        "status": "missing"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": 19.5,
+      "protein_dmb": 59.0,
+      "fat_dmb": 12.8,
+      "carbs_nfe": 2.9,
+      "carbs_dmb": 14.9,
+      "ca_p_ratio": null
+    },
+    "score": -192,
+    "tier": "Classificado",
+    "classification": "Completo",
+    "is_kitten": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "has_sugar": true,
+    "has_grains": false,
+    "has_veg_protein": true,
+    "has_organs": false,
+    "has_carrageenan": false,
+    "has_taurine": true,
+    "has_marine_omega": false,
+    "high_meat_pct": null,
+    "value_ratio": -18.7,
+    "carb_band": "10-20% DMB (Moderado)",
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-10-27T19:24:58.241661+00:00",
+    "ingredients": "Composição Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango), extratos de proteínas vegetais, peixe e subprodutos de peixe, minerais, produtos de panificação (0,4% de massa), vegetais (espinafre seco 0,3%, equivalente a 2,7% de espinafre), açúcar. Vaca com seleção de legumes delicados: Carne e subprodutos animais (14%, dos quais 4% de carne de vaca), extratos de proteínas vegetais, peixe e subprodutos de peixe, vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate, curgete seca 0,5%, equivalente a 4,5% de curgete), minerais, açúcar. Truta com seleção requintada de legumes: carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de truta), vegetais (cenoura seca 0,5%, equivalente a 4,5% de cenoura, tomate seco 0,7%, equivalente a 6,3% de tomate), minerais, açúcar. Escamudo com uma criação de espinafres: Carne e subprodutos animais, extratos de proteínas vegetais, peixe e subprodutos de peixe (4% de escamudo), vegetais (espinafre seco 0,3%, equivalente a 4% de espinafre no molho, cenoura seca 0,5%, equivalente a 4% de cenoura no molho), molho de assado, minerais, açúcar. Aditivos Aditivos nutritivos: Vitamina A (630 UI/kg), vitamina D3 (96 UI/kg) [exceto receita com truta: 0], ferro [sulfato de ferro (II) mono-hidratado] (7,2 mg/kg), iodo [iodato de cálcio, anidro] (0,27 mg/kg), cobre [sulfato de cobre (II) penta-hidratado] (0,63 mg/kg), manganês [sulfato de manganês (II) mono-hidratado] (1,4 mg/kg), zinco [sulfato de zinco mono-hidratado] (12,8 mg/kg), taurina (390 mg/kg). Aromatizantes.",
+    "nutrition_raw": "Proteína: 11.5%; Gordura: 2.5%; Fibra: 0.1%; Cinza: 2.5%; Humidade: 80.5%",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "4440839",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "zoo_gourmet_purina_gourmet_a_la_carte_60_x_85_g_megapack_econ_mico_wet",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "first_ingredient": "Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango)",
+    "protein": 11.5,
+    "fat": 2.5,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: subprodutos vagos",
+        -60
+      ],
+      [
+        "Truque de rotulagem 4%",
+        -84
+      ],
+      [
+        "Açúcares adicionados",
+        -75
+      ],
+      [
+        "Extratos de proteína vegetal",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB excelente (59.0%)",
+        36
+      ],
+      [
+        "Gordura DMB baixa/moderada (12.8%)",
+        15
+      ],
+      [
+        "Hidratos DMB moderados (14.9%)",
         9
       ]
     ]
@@ -25884,7 +25882,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.152295+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.407631+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais 4% carne), subprodutos de origem vegetal, substâncias minerais, legumes (0,9% feijão-verde desidratado), açúcares.",
     "nutrition_raw": "Proteína bruta: 9.0%, Matéria gorda bruta: 3.5%, Cinza bruta: 2.0%, Fibra bruta: 0.7%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26020,7 +26018,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.152446+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.407789+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais 4% carne), subprodutos de origem vegetal, substâncias minerais, legumes (0,9% feijão-verde desidratado), açúcares.",
     "nutrition_raw": "Proteína bruta: 9.0%, Matéria gorda bruta: 3.5%, Cinza bruta: 2.0%, Fibra bruta: 0.7%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26156,7 +26154,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.152813+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.408164+00:00",
     "ingredients": "Carnes e subprodutos animais, peixes e subprodutos de peixes (bacalhau 4%), subprodutos de origem vegetal, substâncias minerais, açúcares.",
     "nutrition_raw": "Proteína: 9.0%, Matéria gorda: 4.0%, Fibra bruta: 0.8%, Cinza bruta: 2.0%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26292,7 +26290,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.153178+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.408543+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais frango 4%), subprodutos de origem vegetal, substâncias minerais, açúcares.",
     "nutrition_raw": "Proteína: 9.0%, Matéria gorda: 4.0%, Fibra bruta: 0.8%, Cinza bruta: 2.0%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -26428,7 +26426,7 @@
     "value_ratio": null,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.153540+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.408915+00:00",
     "ingredients": "Carnes e subprodutos animais (dos quais frango 4%), subprodutos de origem vegetal, substâncias minerais, açúcares.",
     "nutrition_raw": "Proteína: 9.0%, Matéria gorda: 4.0%, Fibra bruta: 0.8%, Cinza bruta: 2.0%, Humidade: 82.0%",
     "has_material_conflict": false,
@@ -27195,7 +27193,7 @@
     "value_ratio": -15.31,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.156149+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.411576+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27452,7 +27450,7 @@
     "value_ratio": -27.71,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.156957+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.412390+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27587,7 +27585,7 @@
     "value_ratio": -27.71,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.157324+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.412771+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27722,7 +27720,7 @@
     "value_ratio": -27.78,
     "carb_band": "10-20% DMB (Moderado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.157706+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.413153+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31122,7 +31120,7 @@
     "value_ratio": -12.01,
     "carb_band": ">20% DMB (Elevado)",
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-14T21:12:48.170053+00:00",
+    "reconciliation_timestamp": "2026-12-18T20:13:08.425648+00:00",
     "has_material_conflict": false,
     "reconciliation_sources": {
       "retailer": "zu",

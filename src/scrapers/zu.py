@@ -297,7 +297,7 @@ class ZUScraper(BaseScraper):
         p['description'] = description_text
         return p
 
-    def _enrich_with_details(self, products, max_workers=5):
+    def _enrich_with_details(self, products, max_workers=2):
         print(f"[ZU] Fetching details for {len(products)} products (concurrency: {max_workers})...")
         enriched = []
         done = 0
@@ -310,15 +310,15 @@ class ZUScraper(BaseScraper):
                     print(f"[ZU] Fetched details: {done}/{len(products)}")
         return enriched
 
-    def scrape_wet(self, max_pages=None, max_workers=5):
+    def scrape_wet(self, max_pages=None, max_workers=2):
         catalog = self._get_catalog(self.WET_HANDLE, max_pages=max_pages)
         return self._enrich_with_details(catalog, max_workers=max_workers)
 
-    def scrape_dry(self, max_pages=None, max_workers=5):
+    def scrape_dry(self, max_pages=None, max_workers=2):
         catalog = self._get_catalog(self.DRY_HANDLE, max_pages=max_pages)
         return self._enrich_with_details(catalog, max_workers=max_workers)
 
-    def scrape_litter(self, max_pages=None, max_workers=3):
+    def scrape_litter(self, max_pages=None, max_workers=2):
         catalog = self._get_catalog(self.LITTER_HANDLE, max_pages=max_pages)
         # Try loading continente_litter_full.json to cross-reference shared Sonae SKUs for exact measurements
         sku_lookup = {}

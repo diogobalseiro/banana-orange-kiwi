@@ -11,6 +11,30 @@ class ContinenteScraper(BaseScraper):
     DRY_CGID = 'animais-gato-racao-seca'
     LITTER_CGID = 'animais-gato-absorventes'
 
+    def _parse_weight_from_text(self, text):
+        """Attempts to parse total weight in kg from text (e.g. '85g', '12 x 85 g', '2kg', '400 g')."""
+        if not text:
+            return None
+        clean = text.replace('\xa0', ' ').lower()
+
+        # Check multipack: 12 x 85 g or 12x85g
+        m_multi = re.search(r'(\d+)\s*(?:x|un(?:idader?s?)?)\s*(\d+(?:[.,]\d+)?)\s*(k?g)', clean)
+        if m_multi:
+            qty = float(m_multi.group(1))
+            single = float(m_multi.group(2).replace(',', '.'))
+            unit = m_multi.group(3)
+            weight_g = qty * (single * 1000 if unit == 'kg' else single)
+            return weight_g / 1000.0
+
+        # Check single weight: 85 g, 1.5 kg
+        m_single = re.search(r'(\d+(?:[.,]\d+)?)\s*(k?g)', clean)
+        if m_single:
+            val = float(m_single.group(1).replace(',', '.'))
+            unit = m_single.group(2)
+            return val if unit == 'kg' else (val / 1000.0)
+
+        return None
+
     def _get_catalog(self, cgid, max_pages=None):
         print(f"[Continente] Cataloging {cgid}...")
         products = []
@@ -99,6 +123,13 @@ class ContinenteScraper(BaseScraper):
 
                 pack_elem = t.find('p', class_='pwc-tile--quantity') or t.find('span', class_='pwc-tile--quantity')
                 pack_size = pack_elem.get_text(strip=True) if pack_elem else ''
+
+                # Fallback: some tiles (e.g. Naturo single pouches) show no €/kg
+                # string even though the pack weight is known; derive it instead
+                if unit_price_val is None and price:
+                    weight_kg = self._parse_weight_from_text(pack_size) or self._parse_weight_from_text(name)
+                    if weight_kg and weight_kg > 0:
+                        unit_price_val = round(price / weight_kg, 2)
 
                 products.append({
                     'pid': pid,

@@ -2437,7 +2437,7 @@
     "n": "Ração para Gato Gastrointestinal Natural Greatness",
     "b": "Natural Greatness",
     "p": 47.9,
-    "pkg": null,
+    "pkg": 9.58,
     "fi": "Carne fresca de peru (40%)",
     "fresh": true,
     "meat_pct": 65,
@@ -2445,7 +2445,7 @@
     "st": false,
     "t": "Classificado",
     "s": 102,
-    "vr": null,
+    "vr": 10.65,
     "ir": true,
     "ur": [],
     "gf": true,
@@ -2520,7 +2520,7 @@
     "n": "Ração para Gato Gastrointestinal Natural Greatness",
     "b": "Natural Greatness",
     "p": 20.9,
-    "pkg": null,
+    "pkg": 13.93,
     "fi": "Carne fresca de peru (40%)",
     "fresh": true,
     "meat_pct": 65,
@@ -2528,7 +2528,7 @@
     "st": false,
     "t": "Classificado",
     "s": 102,
-    "vr": null,
+    "vr": 7.32,
     "ir": true,
     "ur": [],
     "gf": true,
@@ -15639,90 +15639,11 @@
     "conf": false
   },
   {
-    "id": "8060932",
-    "n": "Ração para Gato Renal-Oxalate Natural Greatness",
-    "b": "Natural Greatness",
-    "p": 47.9,
-    "pkg": null,
-    "fi": "Carne fresca de frango (25%)",
-    "fresh": true,
-    "meat_pct": 25,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -120,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 28.0,
-    "fat": 17.0,
-    "fib": 3.5,
-    "ash": 5.5,
-    "carb": 38.0,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 8,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Fórmula simples e limpa (8 ingr., 1 esp.)",
-        15
-      ],
-      [
-        "Contém cereais",
-        -45
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (28.0%)",
-        -45
-      ],
-      [
-        "Gordura elevada (17.0%)",
-        -42
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 38.0%)",
-        -72
-      ],
-      [
-        "Fibra ideal (3.5%)",
-        6
-      ]
-    ],
-    "u": "https://www.continente.pt/produto/racao-para-gato-renal-oxalate-natural-greatness-8060932.html",
-    "r": "Continente",
-    "fid": "natural_greatness_renal_oxalate_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "8060931",
     "n": "Ração para Gato Renal-Oxalate Natural Greatness",
     "b": "Natural Greatness",
     "p": 20.9,
-    "pkg": null,
+    "pkg": 13.93,
     "fi": "Carne fresca de frango (25%)",
     "fresh": true,
     "meat_pct": 25,
@@ -15730,7 +15651,7 @@
     "st": false,
     "t": "Classificado",
     "s": -120,
-    "vr": null,
+    "vr": -8.61,
     "ir": true,
     "ur": [],
     "gf": false,
@@ -15791,6 +15712,85 @@
       ]
     ],
     "u": "https://www.continente.pt/produto/racao-para-gato-renal-oxalate-natural-greatness-8060931.html",
+    "r": "Continente",
+    "fid": "natural_greatness_renal_oxalate_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8060932",
+    "n": "Ração para Gato Renal-Oxalate Natural Greatness",
+    "b": "Natural Greatness",
+    "p": 47.9,
+    "pkg": 9.58,
+    "fi": "Carne fresca de frango (25%)",
+    "fresh": true,
+    "meat_pct": 25,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -120,
+    "vr": -12.53,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 28.0,
+    "fat": 17.0,
+    "fib": 3.5,
+    "ash": 5.5,
+    "carb": 38.0,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 8,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Fórmula simples e limpa (8 ingr., 1 esp.)",
+        15
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (28.0%)",
+        -45
+      ],
+      [
+        "Gordura elevada (17.0%)",
+        -42
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 38.0%)",
+        -72
+      ],
+      [
+        "Fibra ideal (3.5%)",
+        6
+      ]
+    ],
+    "u": "https://www.continente.pt/produto/racao-para-gato-renal-oxalate-natural-greatness-8060932.html",
     "r": "Continente",
     "fid": "natural_greatness_renal_oxalate_dry",
     "rec": true,
@@ -21188,7 +21188,7 @@
     "n": "Ração para Gato Urinary-Struvite Natural Greatness",
     "b": "Natural Greatness",
     "p": 47.9,
-    "pkg": null,
+    "pkg": 9.58,
     "fi": "Carne fresca de frango 30%",
     "fresh": true,
     "meat_pct": 54,
@@ -21452,7 +21452,7 @@
     "n": "Ração para Gato Urinary-Struvite Natural Greatness",
     "b": "Natural Greatness",
     "p": 20.9,
-    "pkg": null,
+    "pkg": 13.93,
     "fi": "Carne fresca de frango 30%",
     "fresh": true,
     "meat_pct": 54,

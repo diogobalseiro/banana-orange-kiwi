@@ -3438,68 +3438,6 @@
     "conf": false
   },
   {
-    "id": "6100902",
-    "n": "Comida Húmida para Gato Seleção Duplo Prazer Multipack Purina Gourmet Gold",
-    "b": "Purina Gourmet Gold",
-    "p": 9.69,
-    "pkg": null,
-    "c": "Completo",
-    "fi": "Carne e subprodutos de origem animal (40% Frango)",
-    "k": false,
-    "t": "Classificado",
-    "s": -96,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "sug": false,
-    "grn": true,
-    "veg": false,
-    "org": false,
-    "carr": false,
-    "tau": false,
-    "omg": false,
-    "meat_pct": 40,
-    "prot": 10.5,
-    "fat": 6.0,
-    "carb": 5.0,
-    "cb": "<=10% DMB (Ideal)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "Bom teor de carne (40%)",
-        24
-      ],
-      [
-        "1º ingrediente: subprodutos vagos",
-        -60
-      ],
-      [
-        "Subprodutos animais vagos",
-        -45
-      ],
-      [
-        "Contém cereais",
-        -60
-      ],
-      [
-        "Proteína DMB boa (52.5%)",
-        15
-      ],
-      [
-        "Hidratos DMB ideais (5.0%)",
-        30
-      ]
-    ],
-    "u": "https://www.zu.pt/products/comida-humida-para-gato-selecao-duplo-prazer-multipack-purina-gourmet-gold-6100902",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "8537300",
     "n": "Comida Húmida para Gato Adulto Natural Bacalhau Nature'S Variety",
     "b": "Nature's Variety",
@@ -3617,6 +3555,68 @@
     "r": "ZU",
     "fid": "gourmet_gold_delicias_suculentas_frango_wet",
     "rec": true,
+    "conf": false
+  },
+  {
+    "id": "6100902",
+    "n": "Comida Húmida para Gato Seleção Duplo Prazer Multipack Purina Gourmet Gold",
+    "b": "Purina Gourmet Gold",
+    "p": 9.69,
+    "pkg": 9.5,
+    "c": "Completo",
+    "fi": "Carne e subprodutos de origem animal (40% Frango)",
+    "k": false,
+    "t": "Classificado",
+    "s": -96,
+    "vr": -10.11,
+    "ir": true,
+    "ur": [],
+    "sug": false,
+    "grn": true,
+    "veg": false,
+    "org": false,
+    "carr": false,
+    "tau": false,
+    "omg": false,
+    "meat_pct": 40,
+    "prot": 10.5,
+    "fat": 6.0,
+    "carb": 5.0,
+    "cb": "<=10% DMB (Ideal)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "Bom teor de carne (40%)",
+        24
+      ],
+      [
+        "1º ingrediente: subprodutos vagos",
+        -60
+      ],
+      [
+        "Subprodutos animais vagos",
+        -45
+      ],
+      [
+        "Contém cereais",
+        -60
+      ],
+      [
+        "Proteína DMB boa (52.5%)",
+        15
+      ],
+      [
+        "Hidratos DMB ideais (5.0%)",
+        30
+      ]
+    ],
+    "u": "https://www.zu.pt/products/comida-humida-para-gato-selecao-duplo-prazer-multipack-purina-gourmet-gold-6100902",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
     "conf": false
   },
   {
@@ -9346,76 +9346,6 @@
     "conf": false
   },
   {
-    "id": "4440839",
-    "n": "Comida Húmida para Gato Adulto Saquetas Purina Gourmet A La Carte",
-    "b": "Purina Gourmet A La Carte",
-    "p": 3.49,
-    "pkg": null,
-    "c": "Completo",
-    "fi": "Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango)",
-    "k": false,
-    "t": "Classificado",
-    "s": -192,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "sug": true,
-    "grn": false,
-    "veg": true,
-    "org": false,
-    "carr": false,
-    "tau": true,
-    "omg": false,
-    "meat_pct": null,
-    "prot": 11.5,
-    "fat": 2.5,
-    "carb": 14.9,
-    "cb": "10-20% DMB (Moderado)",
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: subprodutos vagos",
-        -60
-      ],
-      [
-        "Truque de rotulagem 4%",
-        -84
-      ],
-      [
-        "Açúcares adicionados",
-        -75
-      ],
-      [
-        "Extratos de proteína vegetal",
-        -45
-      ],
-      [
-        "Taurina declarada",
-        12
-      ],
-      [
-        "Proteína DMB excelente (59.0%)",
-        36
-      ],
-      [
-        "Gordura DMB baixa/moderada (12.8%)",
-        15
-      ],
-      [
-        "Hidratos DMB moderados (14.9%)",
-        9
-      ]
-    ],
-    "u": "https://www.zu.pt/products/comida-humida-para-gato-adulto-saquetas-purina-gourmet-a-la-carte-4440839",
-    "r": "ZU",
-    "fid": null,
-    "rec": false,
-    "conf": false
-  },
-  {
     "id": "7944744",
     "n": "Pack Comida Húmida para Gato Júnior Frango Saquetas Affinity Advance",
     "b": "Advance",
@@ -9550,6 +9480,76 @@
       ]
     ],
     "u": "https://www.zu.pt/products/comida-humida-para-gato-junior-frango-multipack-affinity-advance-7944666",
+    "r": "ZU",
+    "fid": null,
+    "rec": false,
+    "conf": false
+  },
+  {
+    "id": "4440839",
+    "n": "Comida Húmida para Gato Adulto Saquetas Purina Gourmet A La Carte",
+    "b": "Purina Gourmet A La Carte",
+    "p": 3.49,
+    "pkg": 10.27,
+    "c": "Completo",
+    "fi": "Frango com espinafres e massa: Carne e subprodutos animais (17%, dos quais 4% de frango)",
+    "k": false,
+    "t": "Classificado",
+    "s": -192,
+    "vr": -18.7,
+    "ir": true,
+    "ur": [],
+    "sug": true,
+    "grn": false,
+    "veg": true,
+    "org": false,
+    "carr": false,
+    "tau": true,
+    "omg": false,
+    "meat_pct": null,
+    "prot": 11.5,
+    "fat": 2.5,
+    "carb": 14.9,
+    "cb": "10-20% DMB (Moderado)",
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: subprodutos vagos",
+        -60
+      ],
+      [
+        "Truque de rotulagem 4%",
+        -84
+      ],
+      [
+        "Açúcares adicionados",
+        -75
+      ],
+      [
+        "Extratos de proteína vegetal",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        12
+      ],
+      [
+        "Proteína DMB excelente (59.0%)",
+        36
+      ],
+      [
+        "Gordura DMB baixa/moderada (12.8%)",
+        15
+      ],
+      [
+        "Hidratos DMB moderados (14.9%)",
+        9
+      ]
+    ],
+    "u": "https://www.zu.pt/products/comida-humida-para-gato-adulto-saquetas-purina-gourmet-a-la-carte-4440839",
     "r": "ZU",
     "fid": null,
     "rec": false,

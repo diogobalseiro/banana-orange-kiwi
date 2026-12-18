@@ -3673,6 +3673,89 @@
     "conf": false
   },
   {
+    "id": "8375243",
+    "n": "Ração para Gato Júnior Frango Smaak",
+    "b": "Smaak",
+    "p": 11.99,
+    "pkg": 7.99,
+    "fi": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%)",
+    "fresh": true,
+    "meat_pct": 100,
+    "k": true,
+    "st": false,
+    "t": "Classificado",
+    "s": 27,
+    "vr": 3.38,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 38.0,
+    "fat": 20.0,
+    "fib": 3.5,
+    "ash": 7.0,
+    "carb": 23.5,
+    "cb": "15-25% (Moderado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Teor elevado de carne (100%)",
+        36
+      ],
+      [
+        "Cereais integrais de melhor digestibilidade",
+        -24
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (23.5%)",
+        36
+      ],
+      [
+        "Fibra ideal (3.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-smaak-8375243",
+    "r": "ZU",
+    "fid": "smaak_junior_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "8045059",
     "n": "Ração para Gato Júnior Frango Hill's Science Plan",
     "b": "Hill's Science Plan",
@@ -3760,89 +3843,6 @@
     "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
     "r": "ZU",
     "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "8375243",
-    "n": "Ração para Gato Júnior Frango Smaak",
-    "b": "Smaak",
-    "p": 11.99,
-    "pkg": null,
-    "fi": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%)",
-    "fresh": true,
-    "meat_pct": 100,
-    "k": true,
-    "st": false,
-    "t": "Classificado",
-    "s": 27,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 38.0,
-    "fat": 20.0,
-    "fib": 3.5,
-    "ash": 7.0,
-    "carb": 23.5,
-    "cb": "15-25% (Moderado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Teor elevado de carne (100%)",
-        36
-      ],
-      [
-        "Cereais integrais de melhor digestibilidade",
-        -24
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (23.5%)",
-        36
-      ],
-      [
-        "Fibra ideal (3.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-smaak-8375243",
-    "r": "ZU",
-    "fid": "smaak_junior_frango_dry",
     "rec": true,
     "conf": false
   },
