@@ -216,25 +216,54 @@ def extract_total_meat_percentage(text):
     lower = text.lower()
     
     # 1. Check 4% EU marketing token trick first: 'carnes e subprodutos animais (dos quais 4% vitela)'
-    is_token_4pct = bool(
+    # Guard against genuine high-meat recipes that also contain a minor 4% secondary flavour
+    # e.g. '85% de carne e derivados (dos quais 71% de frango, 4% de peru)' -> NOT a token 4% trick!
+    raw_token_4pct = bool(
         re.search(r'(?:carnes?|peixes?)\s+e\s+(?:subprodutos|derivados)[^)]*?\b4\s*%', lower) or
         re.search(r'(?:dos\s+quais|das\s+quais|m[íi]n(?:imo)?\.?)\s*\b4\s*%', lower)
     )
-    if is_token_4pct:
+    has_substantial_named_in_paren = bool(
+        re.search(
+            r'\b(?:dos\s+quais|das\s+quais)\b[^)]*?\b(?:[2-9]\d|100)(?:[.,]\d+)?\s*%\s*(?:de\s*)?'
+            r'(?:frango|peru|vaca|bovino|vitela|borrego|cordeiro|pato|coelho|javali|veado|salm[ãa]o|atum|truta|peixe|porco|su[íi]no|cavala|sardinha|bacalhau|galinha)\b',
+            lower
+        )
+    )
+    if raw_token_4pct and not has_substantial_named_in_paren:
         return 4
 
     # 2. Check explicit overall declaration (true umbrella meat/poultry/fish declarations only):
     # Prefix: '70% aves', '70% de carne', '65% ingredientes de origem animal'
     # Suffix: 'aves 70%', 'carne (70%)'
-    meat_overall = r'carne(?:s)?|aves|peixe(?:s)?|ingredientes\s+(?:de\s+origem\s+)?animais|conteúdo\s+de\s+carne|total\s+de\s+carne'
+    # Guard against '35% de carne de vaca' being treated as a 35% umbrella total when followed by another meat.
+    meat_overall = (
+        r'(?:carnes?|peixes?)\s+e\s+(?:subprodutos|derivados)(?:\s+(?:de\s+origem\s+animal|animais|de\s+carne|de\s+peixe))?|'
+        r'carne(?:s)?(?!\s+de\s+(?!origem\b)[a-zá-ú]+)|aves|peixe(?:s)?(?!\s+de\s+[a-zá-ú]+)|'
+        r'ingredientes\s+(?:de\s+origem\s+)?animais|conteúdo\s+de\s+carne|total\s+de\s+carne'
+    )
     
-    m_overall_pre = re.search(rf'(\d+)\s*%\s*(?:de\s*)?(?:{meat_overall})', lower)
+    # Only accept prefix/suffix umbrella if there isn't another top-level meat % declaration elsewhere in the recipe
+    _other_meat_pre = r'\d+(?:[.,]\d+)?\s*%\s*(?:de\s*)?(?:carne|frango|peru|vaca|vitela|bovino|borrego|cordeiro|pato|coelho|javali|veado|aves|peixe|salmão|salmao|atum|truta|porco|suíno|coraç|fígad)'
+    _other_meat_suf = r'(?:carne|frango|peru|vaca|vitela|bovino|borrego|cordeiro|pato|coelho|javali|veado|aves|peixe|salmão|salmao|atum|truta|porco|suíno|coraç|fígad)(?:\s+de\s+[a-zá-ú]+)?\s*\(?\s*\d+(?:[.,]\d+)?\s*%'
+    # Remove broth/oil lines before checking for other meats
+    _no_broth = re.sub(r'\b\d+(?:[.,]\d+)?\s*%\s*(?:de\s*)?(?:caldo|gordura|molho|óleo|oleo)\b[^,;.)]*', '', lower, flags=re.I)
+    _no_broth = re.sub(r'\b(?:caldo|gordura|molho|óleo|oleo)(?:\s+de\s+[a-zá-ú\s]+)?\s*\(?\s*\d+(?:[.,]\d+)?\s*%\s*\)?', '', _no_broth, flags=re.I)
+
+    m_overall_pre = re.search(rf'(\d+)\s*%\s*(?:de\s*)?(?:{meat_overall})', _no_broth)
     if m_overall_pre and int(m_overall_pre.group(1)) >= 20:
-        return int(m_overall_pre.group(1))
+        before_match = _no_broth[:m_overall_pre.start()]
+        after_stripped = re.sub(r'^\s*\([^)]*\)', '', _no_broth[m_overall_pre.end():])
+        surrounding = f"{before_match} {after_stripped}"
+        if not re.search(_other_meat_pre, surrounding) and not re.search(_other_meat_suf, surrounding):
+            return int(m_overall_pre.group(1))
         
-    m_overall_suf = re.search(rf'(?:{meat_overall})\s*(?:\([^)]*?\)\s*)?\(?(\d+)\s*%\)?', lower)
+    m_overall_suf = re.search(rf'(?:{meat_overall})\s*(?:\([^)]*?\)\s*)?\(?(\d+)\s*%\)?', _no_broth)
     if m_overall_suf and int(m_overall_suf.group(1)) >= 20:
-        return int(m_overall_suf.group(1))
+        before_match = _no_broth[:m_overall_suf.start()]
+        after_stripped = re.sub(r'^\s*\([^)]*\)', '', _no_broth[m_overall_suf.end():])
+        surrounding = f"{before_match} {after_stripped}"
+        if not re.search(_other_meat_pre, surrounding) and not re.search(_other_meat_suf, surrounding):
+            return int(m_overall_suf.group(1))
 
     # 3. Check if this is a multipack with multiple recipes ('com frango:', 'com vaca:')
     # If multipack, take the percentage of the first recipe to prevent pouch summation
@@ -251,20 +280,30 @@ def extract_total_meat_percentage(text):
     # B. Strip parenthetical breakdown immediately following a percentage: '(54%) (frango fresco 26%, ...)'
     text_to_eval = re.sub(r'(\(\d+%\))\s*\([^)]*?\d+%\s*[^)]*?\)', r'\1', text_to_eval)
 
-    # C. Strip cooking broth and oils/fats before evaluating declared meats
-    text_to_eval = re.sub(r'\b(?:caldo|gordura|molho|óleo|oleo)\s+(?:de\s+)?[a-zá-ú\s]+?\d+(?:[.,]\d+)?\s*%', '', text_to_eval, flags=re.I)
+    # C. Strip cooking broth and oils/fats (both prefix and suffix %, optional parens) before evaluating declared meats
+    text_to_eval = re.sub(r'\b\d+(?:[.,]\d+)?\s*%\s*(?:de\s*)?(?:caldo|gordura|molho|óleo|oleo)\b[^,;.)]*', '', text_to_eval, flags=re.I)
+    text_to_eval = re.sub(r'\b(?:caldo|gordura|molho|óleo|oleo)(?:\s+de\s+[a-zá-ú\s]+)?\s*\(?\s*\d+(?:[.,]\d+)?\s*%\s*\)?', '', text_to_eval, flags=re.I)
 
     # D. Strip hydrolysates / digests and their sub-percentages (e.g. 'proteínas animais hidrolisadas (aves min. 20%)')
     text_to_eval = re.sub(r'\b(?:proteínas?\s+(?:animais\s+)?hidrolisadas?|hidrolisad[oa]\s+de\s+[a-zá-ú\s]+)\s*\([^)]*?\d+(?:[.,]\d+)?\s*%\)', '', text_to_eval, flags=re.I)
     text_to_eval = re.sub(r'\b(?:proteínas?\s+(?:animais\s+)?hidrolisadas?|hidrolisad[oa]\s+de\s+[a-zá-ú\s]+)\s*(?:m[íi]n\.?\s*)?\d+(?:[.,]\d+)?\s*%', '', text_to_eval, flags=re.I)
 
+    # E. Normalize parenthetical percentage-with-breakdown e.g. 'Frango (68%, coração, fígado)' -> 'Frango (68%)'
+    #    Only when there are no nested % inside the parens (if there are nested %, keep parent % and drop inner names)
+    def _collapse_parent_pct(m):
+        return f"({m.group(1)}%)"
+    text_to_eval = re.sub(r'\(\s*(\d+(?:[.,]\d+)?)\s*%\s*,\s*[^()%]*\)', _collapse_parent_pct, text_to_eval)
+    # Also 'Carne de vaca' -> avoid double counting with 'carne' by normalizing 'carne de <species>'
+    text_to_eval = re.sub(r'\bcarne\s+de\s+(vaca|frango|peru|pato|borrego|cordeiro|vitela|bovino|porco|coelho|javali|veado|aves|galinha|peixe|salmão|salmao|atum|truta)\b', r'\1', text_to_eval, flags=re.I)
+
     # 4. Extract and sum individual declared named meats
     meat_names = (
         'carne|frango|peru|salmão|salmao|atum|vaca|peixe|pato|borrego|cordeiro|'
         'javali|coelho|aves|sardinha|arenque|truta|codorniz|veado|miudezas|'
-        'bovino|vitela|porco|suíno|bacalhau|galinha|cavala|pescada|lula|polvo|camarão|mexilhão'
+        'bovino|vitela|porco|suíno|bacalhau|galinha|cavala|pescada|lula|polvo|camarão|mexilhão|'
+        'fígado|figado|coração|corações|moela|moelas|estômago|estômagos|pulmão|pulmões'
     )
-    adjectives = r'(?:\s+(?:fresco|fresca|desidratado|desidratada|cru|crua|inteiro|inteira|desossado|desossada|seco|seca|limpo|limpa|hidrolisado|hidrolisada|sem\s+espinhas|de\s+capoeira)){0,2}'
+    adjectives = r'(?:\s+(?:fresco|fresca|desidratado|desidratada|cru|crua|inteiro|inteira|desossado|desossada|seco|seca|limpo|limpa|hidrolisado|hidrolisada|sem\s+espinhas|de\s+capoeira|de\s+[a-zá-ú]+)){0,2}'
 
     pat_before = rf'(\d+)\s*%\s*(?:de\s*)?(?:{meat_names})'
     pat_after = rf'(?:{meat_names}){adjectives}\s*(?:\([^)]*?\))?\s*(?:m[íi]n\.?\s*)?\(?(\d+)\s*%\)?'
@@ -316,6 +355,9 @@ def normalize_nutrients(raw_text, category='wet'):
         'dm_pct': None,
         'protein_dmb': None,
         'fat_dmb': None,
+        'calcium_dmb': None,
+        'phosphorus_dmb': None,
+        'magnesium_dmb': None,
         'carbs_nfe': None,
         'carbs_dmb': None,
         'ca_p_ratio': None
@@ -364,6 +406,12 @@ def normalize_nutrients(raw_text, category='wet'):
             result['protein_dmb'] = round((result['protein']['value'] / dm) * 100.0, 1)
         if result['fat']['value'] is not None:
             result['fat_dmb'] = round((result['fat']['value'] / dm) * 100.0, 1)
+        if result['calcium']['value'] is not None:
+            result['calcium_dmb'] = round((result['calcium']['value'] / dm) * 100.0, 2)
+        if result['phosphorus']['value'] is not None:
+            result['phosphorus_dmb'] = round((result['phosphorus']['value'] / dm) * 100.0, 2)
+        if result['magnesium']['value'] is not None:
+            result['magnesium_dmb'] = round((result['magnesium']['value'] / dm) * 100.0, 3)
 
     # Carbohydrates by Difference (NFE):
     all_5_present = all(result[k]['value'] is not None for k in ['protein', 'fat', 'moisture', 'ash', 'fiber'])
@@ -440,3 +488,146 @@ def check_scoring_readiness(product, category='wet'):
 
     is_ready = len(reasons) == 0
     return is_ready, reasons
+
+
+_ADDITIVES_SPLIT_RE = re.compile(
+    r'\b(?:Aditivos(?:\s+nutricionais|\s+tecnol[óo]gicos|\s+organol[ée]pticos|\s+zoot[ée]cnicos|\s+fisiol[óo]gicos|\s+por\s+kg|\s+alimentares)?|'
+    r'Componentes\s+anal[íi]ticos|Constituintes\s+anal[íi]ticos)\b',
+    re.I
+)
+
+_NON_RECIPE_HEADERS = {
+    'composição', 'composicao', 'ingredientes', 'ingredients', 'composition',
+    'energia', 'energia por 100 g', 'energia por 100g', 'energia por kg',
+    'energy', 'nota', 'notas', 'aditivos', 'aditivos nutricionais',
+    'aditivos tecnológicos', 'aditivos tecnologicos', 'aditivos zootécnicos',
+    'aditivos zootecnicos', 'aditivos organoléticos', 'aditivos organoleticos',
+    'componentes analíticos', 'constituintes analíticos', 'dosagem', 'dose',
+    'recomendação', 'recomendacao', 'modo de emprego', 'conservação',
+    'conservacao', 'em', 'me', 'caldo', 'molho', 'gelatina', 'filetes',
+    'pedaços', 'pedacos', 'carne', 'vitaminas', 'minerais', 'oligoelementos',
+    'constituído por', 'constituido por', 'composto por', 'composição analítica',
+    'descrição', 'descricao', 'características', 'caracteristicas', 'caraterísticas',
+    'benefícios', 'beneficios', 'análise', 'analise', 'aviso', 'atenção', 'atencao'
+}
+
+
+def split_composition_and_additives(text):
+    """
+    Splits a raw composition string into (composition_block, additives_block).
+    """
+    if not text or not isinstance(text, str):
+        return '', ''
+    m = _ADDITIVES_SPLIT_RE.search(text)
+    if m:
+        return text[:m.start()].strip(), text[m.start():].strip()
+    return text.strip(), ''
+
+
+def split_multipack_recipes(ingr_text):
+    """
+    Splits a multipack composition string into independent per-recipe blocks.
+    Returns (recipes, additives_text) where recipes is a list of (recipe_name, recipe_composition)
+    tuples. Never concatenates ingredient strings across varieties.
+    """
+    if not ingr_text or not isinstance(ingr_text, str):
+        return [], ''
+
+    comp_head, additives_text = split_composition_and_additives(ingr_text)
+
+    # Strip trailing standalone pack-level energy block if present before additives
+    comp_clean = comp_head.strip()
+    # Normalize leading composition header
+    comp_clean = re.sub(
+        r'^\s*(?:composição|composicao|ingredientes|ingredients|composition)\s*[:\-]?\s*',
+        '',
+        comp_clean,
+        flags=re.I
+    ).strip()
+
+    # Candidate recipe boundary: start-of-string, or after sentence-ending '.', ';', newline, or 'kcal'
+    # Followed by a short title phrase (not a sentence with %), ending with ':'
+    header_re = re.compile(
+        r'(?:^|(?<=[.;\n\r])|(?<=\bkcal))\s*'
+        r'([A-ZÀ-Úa-zà-ú][A-ZÀ-Úa-zà-ú0-9\s,&+\-\'/()]{1,65}?)\s*:\s*',
+        re.M
+    )
+
+    candidates = []
+    for m in header_re.finditer(comp_clean):
+        label = m.group(1).strip()
+        label_l = label.lower()
+        # Reject headers that look like ingredient quantities, energy labels, or generic section headers
+        if '%' in label or re.search(r'\b(?:mg|g/kg|kj|kcal|fediaf|ui/kg)\b', label_l):
+            continue
+        if label_l in _NON_RECIPE_HEADERS:
+            continue
+        if re.match(r'^(?:energia|em|me|aditivos|componentes|constituintes|nota|dica|dose|para\s+gatos)\b', label_l):
+            continue
+        # Reject if label ends with a comma (part of previous list) or starts with a conjunction
+        if label.endswith(',') or re.match(r'^(?:e|ou|de|do|da|dos|das|constituíd|compost|incluindo)\b', label_l):
+            continue
+        candidates.append((m.start(), m.end(), label))
+
+    if len(candidates) >= 2:
+        recipes = []
+        for idx, (_, content_start, label) in enumerate(candidates):
+            content_end = candidates[idx + 1][0] if idx + 1 < len(candidates) else len(comp_clean)
+            body = comp_clean[content_start:content_end].strip()
+            # Drop inline trailing 'Energia por 100 g: ...' note from the recipe composition block
+            # (caller still checks original text for energy declaration)
+            body = re.sub(r'\s*Energia\s+por\s+\d+\s*g\s*:.*$', '', body, flags=re.I).strip()
+            # Strip trailing punctuation
+            body = body.strip(' .;,\t\r\n')
+            if body and validate_composition(body)['status'] == FieldStatus.VALID:
+                recipes.append((label, body))
+        if len(recipes) >= 2:
+            return recipes, additives_text
+
+    return [(None, comp_clean)], additives_text
+
+
+def extract_energy_kcal(text):
+    """
+    Detects declared metabolizable energy (kcal/100g, kcal/kg, or FEDIAF-style EM/ME kcal).
+    Returns float kcal/100g if parseable, else None.
+    """
+    if not text or not isinstance(text, str):
+        return None
+    # Match kcal/100g or kcal/100 g
+    m100 = re.search(r'(\d+(?:[.,]\d+)?)\s*kcal\s*/\s*100\s*g\b', text, re.I)
+    if m100:
+        try:
+            val = float(m100.group(1).replace(',', '.'))
+            if 20.0 <= val <= 300.0:
+                return round(val, 1)
+        except ValueError:
+            pass
+    # Match FEDIAF-style: "ME (FEDIAF, 2020) 416 kJ / 99 kcal" or "EM (FEDIAF, 2021) 415 kJ / 108 kcal"
+    m_fediaf = re.search(r'(?:EM|ME)\s*\([^)]*FEDIAF[^)]*\)\s*(?:\d+(?:[.,]\d+)?\s*kJ\s*/\s*)?(\d+(?:[.,]\d+)?)\s*kcal', text, re.I)
+    if m_fediaf:
+        try:
+            val = float(m_fediaf.group(1).replace(',', '.'))
+            if 20.0 <= val <= 300.0:
+                return round(val, 1)
+        except ValueError:
+            pass
+    # Match "kJ / 99 kcal" (common EU wet food format)
+    m_kj = re.search(r'\d+(?:[.,]\d+)?\s*kJ\s*/\s*(\d+(?:[.,]\d+)?)\s*kcal\b', text, re.I)
+    if m_kj:
+        try:
+            val = float(m_kj.group(1).replace(',', '.'))
+            if 20.0 <= val <= 300.0:
+                return round(val, 1)
+        except ValueError:
+            pass
+    # Match kcal/kg (convert to kcal/100g)
+    m_kg = re.search(r'(\d+(?:[.,]\d+)?)\s*kcal\s*/\s*kg\b', text, re.I)
+    if m_kg:
+        try:
+            val = float(m_kg.group(1).replace(',', '.')) / 10.0
+            if 20.0 <= val <= 300.0:
+                return round(val, 1)
+        except ValueError:
+            pass
+    return None

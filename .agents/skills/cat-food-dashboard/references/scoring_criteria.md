@@ -4,23 +4,41 @@ Cats are obligate carnivores with specific nutritional requirements: high animal
 
 ---
 
-## 1. Wet Food Scoring Criteria (0 - 100 Base)
+## 1. Wet Food Scoring Criteria (Rule Set v3 — Zero-Based, DMB)
 
-| Factor | Condition | Impact |
+Calibrated for a 6–7 month neutered male British Shorthair with GI sensitivity and low-fat tolerance. Multipacks are evaluated independently per recipe (score range displayed; ranked by minimum score).
+
+| Section | Condition | Impact |
 | :--- | :--- | :--- |
-| **Named Meat Content** | ≥ 50% named meat (frango, peru, etc.) | **+25 pts** |
-| | ≥ 30% named meat | **+15 pts** |
-| **Brand Baseline Prior** | Ultra-premium (Lily's Kitchen, Natural Greatness) | **+25 pts** |
-| | Good Quality (Smaak, Gourmet Nature) | **+15 pts** |
-| | Discount Basic (Continente Basic, Brekkies) | **-15 pts** |
-| **Added Sugars** | Açúcar, xarope, caramelo | **-25 pts** (Severe penalty) |
-| **Cereals / Grains** | Cereais, trigo, milho, arroz | **-15 pts** |
-| **Vegetable Proteins** | Subprodutos vegetais, extratos de proteína vegetal | **-15 pts** |
-| **Vague Byproducts** | Carnes e subprodutos animais (sem % de carne nobre) | **-15 pts** |
-| **Protein DMB** | ≥ 55% Dry Matter Basis | **+15 pts** |
-| | < 35% Dry Matter Basis | **-15 pts** |
-| **Carbohydrates DMB** | ≤ 10% Dry Matter Basis | **+10 pts** |
-| | > 25% Dry Matter Basis | **-15 pts** |
+| **1. Meat content** | ≥ 70% / 50–70% / 30–50% / < 30% | **+60 / +40 / +20 / 0** |
+| | Token 4% labeling trick | **-84** |
+| | Vague `"carne e subprodutos"` when meat < 50% (suppressed at ≥ 50%) | **-45** |
+| | Genuine organ meats (liver, heart, gizzard, lung, kidney) | **+15** |
+| **2. Species transparency** | Named species first ingredient | **+15** |
+| | Monoproteic (computed ≤ 1 species per recipe, not from claims) | **+18** |
+| | Species count per recipe: ≥ 3 / ≥ 4 (never pack-level) | **-9 / -18** |
+| **3. Moisture & format** | Moisture ≥ 80% / 75–80% | **+12 / +6** |
+| | Sugared gravy/jelly (added sugars) | **-75** |
+| | Starch thickeners | **-6 each** |
+| **4. Thickeners** | Carrageenan / cassia gum / extra gums / gum-free | **-24 / -12 / -6 each / +9** |
+| **5. Plant protein & grains** | Vegetable protein extracts | **-45** |
+| | Grains (-12 if meat ≥ 60%) | **-24** |
+| **6. Macronutrients (DMB)** | Protein: ≥ 50% (kitten ≥ 45%) / 45–50% / < 35% | **+36 / +15 / -45** |
+| | Fat: 15–25% / < 12% / > 30% / > 35% (kitten exempt from top band) | **+15 / -12 / -12 / -24** |
+| | Carbs: ≤ 10% / 10–15% / > 15% | **+30 / +9 / -24** |
+| **7. Digestive support** | Taurine (incl. additives block) / marine omega-3 | **+12 / +12** |
+| | Prebiotics (`inulina`, `chicória`, `FOS`, `MOS`) / probiotics declared | **+9 / +6** |
+| **8. Minerals** | Phosphorus DMB: ≤ 1.2% / > 1.3% (non-kitten) | **+6 / -24** |
+| | Ca:P ratio: 1.0–1.5 / < 0.9 or > 1.8 | **+12 / -18** |
+| | Magnesium DMB: ≤ 0.1% / > 0.12% | **+6 / -15** |
+| | Calcium DMB (kitten only): < 0.8% / 0.8–1.8% | **-9 / +3** |
+| **9. Life-stage & energy** | Complete for growth/all life stages / adult-only marketed at kitten age | **+6 / -9** |
+| | Declared energy (`kcal/100g`, FEDIAF-style) | **+3** |
+| **10. Safety** | Allium veto (`alho`, `cebola`, `cebolinha`, `alho-porro` in ingredients) | **Excluded** |
+| | Raw claim (`cru`/`raw`) without pasteurization or HPP | **-12** |
+| | Urinary support (`DL-methionine`, cranberry, pH control) | **+9** |
+
+**Explicitly excluded from scoring**: liver-share cap, fish-first penalty (UI rotation note displayed instead), sodium / vitamin A / D3 range checks.
 
 ### Complete vs. Complementary
 - **Alimento Completo**: Meets all FEDIAF dietary needs (vitamins, minerals, taurine).

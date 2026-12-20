@@ -58,7 +58,7 @@ class TestFactualGrainFreeScoring(unittest.TestCase):
         self.assertEqual(mini['t'], 'Classificado')
 
     def test_acana_first_feast_composition_capped_at_tier_a(self):
-        """Acana First Feast contains whole oats (aveia integral) and must cap at 79 Tier A."""
+        """Acana First Feast contains whole oats (aveia integral) and receives whole-grain deduction; fat excluded from meat %."""
         p = {
             'pid': 'acana_first_feast',
             'name': 'Ração para Gato Júnior First Feast Acana',
@@ -70,11 +70,13 @@ class TestFactualGrainFreeScoring(unittest.TestCase):
             'nutrition_raw': 'Proteína: 37.0% Gordura: 18.0% Humidade: 10.0% Fibra: 4.0% Cinza: 10.0% Cálcio: 1.7% Fósforo: 1.1% Taurina: 0.1% EPA: 0.2% DHA: 0.2%'
         }
         full, mini = score_dry_product(p)
+        bd = {label: pts for label, pts in full['score_breakdown']}
         self.assertFalse(full['is_grain_free'])
         self.assertFalse(mini['gf'])
-        self.assertLess(full['score'], 45)
+        self.assertEqual(bd.get('Cereais integrais de melhor digestibilidade'), -24)
         self.assertEqual(mini['t'], 'Classificado')
-        self.assertEqual(mini['meat_pct'], 57)
+        # 19% + 13% + 13% + 5% = 50% (7% gordura de frango excluded)
+        self.assertEqual(mini['meat_pct'], 50)
         self.assertTrue(mini['fresh'])
 
 
@@ -104,8 +106,8 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'nutrition_raw': 'Proteína: 34.0% Gordura: 16.0% Humidade: 8.0% Fibra: 2.0% Cinza: 7.0% Fósforo: 1.5% Cálcio: 1.6%'
         }
         full_high, _ = score_dry_product(p_high)
-        # Difference between normal and high phosphorus should be 8 points
-        self.assertEqual(full_normal['score'] - full_high['score'], 8)
+        # Difference between normal and high phosphorus should be 24 points (zero-based scale)
+        self.assertEqual(full_normal['score'] - full_high['score'], 24)
 
     def test_sterilised_magnesium_scoring(self):
         """Sterilised foods with low magnesium (<=0.08%) get bonus; >0.10% get penalty."""
@@ -130,8 +132,8 @@ class TestRenalCeilingAndMineralBalance(unittest.TestCase):
             'nutrition_raw': 'Proteína: 34.0% Gordura: 16.0% Humidade: 8.0% Fibra: 3.0% Cinza: 7.0% Magnésio: 0.12%'
         }
         full_high, _ = score_dry_product(p_high_mg)
-        # Difference should be +5 (ideal) vs -8 (penalty) = 13 points
-        self.assertEqual(full_ideal['score'] - full_high['score'], 13)
+        # Difference should be +15 (ideal) vs -24 (penalty) = 39 points (zero-based scale)
+        self.assertEqual(full_ideal['score'] - full_high['score'], 39)
 
 
 class TestAdditivesAndMarineOmegaWordBoundaries(unittest.TestCase):
@@ -193,7 +195,7 @@ class TestAdditivesAndMarineOmegaWordBoundaries(unittest.TestCase):
         }
         full_no_sugar, _ = score_dry_product(p_no_sugar)
         self.assertFalse(full_no_sugar['has_sugar'])
-        self.assertEqual(full_no_sugar['score'] - full_sugar['score'], 25)
+        self.assertEqual(full_no_sugar['score'] - full_sugar['score'], 75)
 
 
 class TestWetFoodBiologicalRules(unittest.TestCase):
@@ -249,8 +251,9 @@ class TestWetFoodBiologicalRules(unittest.TestCase):
         }
         full, mini = score_wet_product(p_8pct)
         self.assertTrue(full['is_ranked'])
-        # Since meat is only 8%, has_vague_byproducts must remain True and score should be negative
-        self.assertLess(full['score'], 0)
+        # Since meat is only 8%, vague byproducts (-45) must NOT be suppressed under v3
+        breakdown_labels = {label: pts for label, pts in full['score_breakdown']}
+        self.assertEqual(breakdown_labels.get('Subprodutos animais vagos (<50% carne)'), -45)
         self.assertEqual(mini['t'], 'Classificado')
 
     def test_vegetable_protein_penalty_and_badge_export(self):
@@ -492,9 +495,10 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
             'nutrition_raw': 'Proteína: 40.0% Gordura: 20.0% Humidade: 8.0% Fibra: 3.0% Cinza: 8.0% Taurina: 0.2%'
         }
         full_orijen, _ = score_dry_product(orijen_p)
+        orijen_bd = {label: pts for label, pts in full_orijen['score_breakdown']}
         self.assertTrue(full_orijen['is_extreme_complexity'])
         self.assertGreaterEqual(full_orijen['animal_species_count'], 5)
-        self.assertLess(full_orijen['score'], 45)
+        self.assertTrue(any(k.startswith('Complexidade') and v == -27 for k, v in orijen_bd.items()))
 
         # 4-species high-complexity formula gets minor deduction
         four_sp_p = {
@@ -537,10 +541,10 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
         self.assertLess(full_hf['score'], full_lf['score'])
 
     def test_updated_tier_gates(self):
-        """Verify aligned Tier B (<=64) and Tier C (<=49) ceilings for dry and wet scorers."""
+        """Verify zero-based severe deductions for dry sugar and wet vague byproducts suppression at >=50%."""
         from src.scoring.wet_scorer import score_wet_product
 
-        # Dry cheap grains / sugar must cap at 49 (Tier C)
+        # Dry added sugar applies -75 deduction
         dry_sugar = {
             'pid': 'dry_sug',
             'name': 'Ração Teste Açúcar',
@@ -551,9 +555,11 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
             'nutrition_raw': 'Proteína: 38.0% Gordura: 16.0% Humidade: 8.0% Fibra: 2.5% Cinza: 7.5%'
         }
         full_ds, _ = score_dry_product(dry_sugar)
-        self.assertLessEqual(full_ds['score'], 49)
+        ds_bd = {label: pts for label, pts in full_ds['score_breakdown']}
+        self.assertEqual(ds_bd.get('Açúcares adicionados'), -75)
 
-        # Wet vague animal first ingredient must cap at 64 (Tier B)
+        # Wet vague animal with 55% meat suppresses the <50% vague byproducts penalty under v3
+        # and does not receive the named-species first-ingredient bonus
         wet_vague = {
             'pid': 'wet_vague',
             'name': 'Comida Húmida Teste',
@@ -564,7 +570,10 @@ class TestEvidenceParsingRobustness(unittest.TestCase):
             'nutrition_raw': 'Proteína bruta: 11.0%, Matéria gorda bruta: 5.0%, Humidade: 80.0%, Cinza bruta: 2.0%, Fibra bruta: 0.5%'
         }
         full_wv, _ = score_wet_product(wet_vague)
-        self.assertLessEqual(full_wv['score'], 64)
+        wv_bd = {label: pts for label, pts in full_wv['score_breakdown']}
+        self.assertNotIn('Subprodutos animais vagos (<50% carne)', wv_bd)
+        self.assertNotIn('1º ingrediente: espécie nomeada', wv_bd)
+        self.assertEqual(wv_bd.get('Teor de carne 50-70% (55%)'), 40)
 
     def test_hydrolysate_sub_percentages_and_palatant_digests_never_treated_as_meat_or_organs(self):
         """Enzymatic palatant digests and hydrolysate fractions must not trigger meat % or organs."""

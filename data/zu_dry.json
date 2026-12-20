@@ -438,7 +438,7 @@
     "pkg": 7.08,
     "fi": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
     "fresh": true,
-    "meat_pct": 55,
+    "meat_pct": 50,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -475,16 +475,12 @@
         54
       ],
       [
-        "Bom teor de carne (55%)",
+        "Bom teor de carne (50%)",
         18
       ],
       [
         "Cereais integrais de melhor digestibilidade",
         -24
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
@@ -525,7 +521,7 @@
     "pkg": 9.86,
     "fi": "Peixe fresco 50% (peixe branco como arenque, dourada, espadilha, escalo e perca)",
     "fresh": true,
-    "meat_pct": 55,
+    "meat_pct": 50,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -562,16 +558,12 @@
         54
       ],
       [
-        "Bom teor de carne (55%)",
+        "Bom teor de carne (50%)",
         18
       ],
       [
         "Cereais integrais de melhor digestibilidade",
         -24
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
@@ -1183,10 +1175,6 @@
         -42
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Suporte urinário (esterilizados)",
         9
       ],
@@ -1324,7 +1312,7 @@
     "pkg": 12.64,
     "fi": "pato fresco(11%)",
     "fresh": true,
-    "meat_pct": 47,
+    "meat_pct": 42,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -1361,7 +1349,7 @@
         54
       ],
       [
-        "Bom teor de carne (47%)",
+        "Bom teor de carne (42%)",
         18
       ],
       [
@@ -1510,7 +1498,7 @@
     "pkg": 19.56,
     "fi": "Pato fresco (11%)",
     "fresh": true,
-    "meat_pct": 47,
+    "meat_pct": 42,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -1547,7 +1535,7 @@
         54
       ],
       [
-        "Bom teor de carne (47%)",
+        "Bom teor de carne (42%)",
         18
       ],
       [
@@ -1613,7 +1601,7 @@
     "pkg": 12.81,
     "fi": "Frango fresco (16%)",
     "fresh": true,
-    "meat_pct": 53,
+    "meat_pct": 48,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -1650,7 +1638,7 @@
         54
       ],
       [
-        "Bom teor de carne (53%)",
+        "Bom teor de carne (48%)",
         18
       ],
       [
@@ -2749,6 +2737,10 @@
         -24
       ],
       [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
         "Proteína moderada (<36%: 35.0%)",
         -18
       ],
@@ -2945,7 +2937,7 @@
     "pkg": 17.08,
     "fi": "Frango fresco (9%)",
     "fresh": true,
-    "meat_pct": 79,
+    "meat_pct": 67,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -2982,7 +2974,7 @@
         54
       ],
       [
-        "Teor elevado de carne (79%)",
+        "Teor elevado de carne (67%)",
         36
       ],
       [
@@ -3091,10 +3083,6 @@
       [
         "Contém cereais baratos (trigo/milho)",
         -75
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Proteína ideal (37.0%)",
@@ -3440,6 +3428,97 @@
     "conf": false
   },
   {
+    "id": "8045059",
+    "n": "Ração para Gato Júnior Frango Hill's Science Plan",
+    "b": "Hill's Science Plan",
+    "p": 23.12,
+    "pkg": 15.41,
+    "fi": "Proteína de frango e peru desidratada (frango 29%; total aves 45%)",
+    "fresh": false,
+    "meat_pct": 74,
+    "k": true,
+    "st": false,
+    "t": "Classificado",
+    "s": 45,
+    "vr": 2.92,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 38.6,
+    "fat": 23.5,
+    "fib": 1.5,
+    "ash": 7.3,
+    "carb": 21.1,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (74%)",
+        36
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.6%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (23.5%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (21.1%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.3)",
+        12
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
+    "r": "ZU",
+    "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "5451670",
     "n": "Ração Para Gato Adulto Esterilizado Salmão Affinity Advance",
     "b": "Advance",
@@ -3756,97 +3835,6 @@
     "conf": false
   },
   {
-    "id": "8045059",
-    "n": "Ração para Gato Júnior Frango Hill's Science Plan",
-    "b": "Hill's Science Plan",
-    "p": 23.12,
-    "pkg": 15.41,
-    "fi": "Proteína de frango e peru desidratada (frango 29%; total aves 45%)",
-    "fresh": false,
-    "meat_pct": 45,
-    "k": true,
-    "st": false,
-    "t": "Classificado",
-    "s": 27,
-    "vr": 1.75,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 38.6,
-    "fat": 23.5,
-    "fib": 1.5,
-    "ash": 7.3,
-    "carb": 21.1,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.6%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (23.5%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (21.1%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.3%)",
-        6
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.3)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
-    "r": "ZU",
-    "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "7075554",
     "n": "Ração para Gato Adulto Esterilizado Savoury Duo Pato e Fígado Purina Pro Plan",
     "b": "Purina Pro Plan",
@@ -4059,10 +4047,6 @@
       [
         "Contém cereais",
         -45
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
       ],
       [
         "Proteína excelente (40.0%)",
@@ -4538,7 +4522,7 @@
     "pkg": 11.04,
     "fi": "frango fresco(17%)",
     "fresh": true,
-    "meat_pct": 52,
+    "meat_pct": 45,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -4575,7 +4559,7 @@
         54
       ],
       [
-        "Bom teor de carne (52%)",
+        "Bom teor de carne (45%)",
         18
       ],
       [
@@ -4645,7 +4629,7 @@
     "pkg": 12.81,
     "fi": "Frango fresco (17%)",
     "fresh": true,
-    "meat_pct": 52,
+    "meat_pct": 45,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -4682,7 +4666,7 @@
         54
       ],
       [
-        "Bom teor de carne (52%)",
+        "Bom teor de carne (45%)",
         18
       ],
       [
@@ -5006,6 +4990,97 @@
     "u": "https://www.zu.pt/products/racao-para-gato-diabetic-ds-royal-canin-veterinary-diets-5450195",
     "r": "ZU",
     "fid": "royal_canin_veterinary_diets_ra_o_para_gato_diabetic_ds_royal_canin_veterinary_diets",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8045065",
+    "n": "Ração para Gato Júnior Esterilizado Frango Hill's Science Plan",
+    "b": "Hill's Science Plan",
+    "p": 27.36,
+    "pkg": null,
+    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
+    "fresh": false,
+    "meat_pct": 74,
+    "k": true,
+    "st": true,
+    "t": "Classificado",
+    "s": 6,
+    "vr": null,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 38.5,
+    "fat": 21.7,
+    "fib": 1.8,
+    "ash": 7.6,
+    "carb": 22.4,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (74%)",
+        36
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.5%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (21.7%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (22.4%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.6%)",
+        6
+      ],
+      [
+        "Magnésio alto (0.11%)",
+        -24
+      ],
+      [
+        "Rácio Ca:P ideal (1.18)",
+        12
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065",
+    "r": "ZU",
+    "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
     "rec": true,
     "conf": false
   },
@@ -5395,10 +5470,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -5900,10 +5971,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína excelente (41.0%)",
         36
       ],
@@ -6041,7 +6108,7 @@
     "pkg": 9.86,
     "fi": "Porco 50% (carne fresca e órgãos)",
     "fresh": true,
-    "meat_pct": 71,
+    "meat_pct": 66,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -6078,16 +6145,12 @@
         54
       ],
       [
-        "Teor elevado de carne (71%)",
+        "Teor elevado de carne (66%)",
         36
       ],
       [
         "Sem cereais (Grain-Free)",
         30
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Proteína baixa (31.0%)",
@@ -6109,97 +6172,6 @@
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-carne-vermelha-wilder-purenatural-8872247",
     "r": "ZU",
     "fid": "purenatural_ra_o_para_gato_adulto_carne_vermelha_wilder_purenatural",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "8045065",
-    "n": "Ração para Gato Júnior Esterilizado Frango Hill's Science Plan",
-    "b": "Hill's Science Plan",
-    "p": 27.36,
-    "pkg": null,
-    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
-    "fresh": false,
-    "meat_pct": 45,
-    "k": true,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": null,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 38.5,
-    "fat": 21.7,
-    "fib": 1.8,
-    "ash": 7.6,
-    "carb": 22.4,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.5%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (21.7%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (22.4%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.6%)",
-        6
-      ],
-      [
-        "Magnésio alto (0.11%)",
-        -24
-      ],
-      [
-        "Rácio Ca:P ideal (1.18)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065",
-    "r": "ZU",
-    "fid": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
     "rec": true,
     "conf": false
   },
@@ -6618,7 +6590,7 @@
     "pkg": 9.86,
     "fi": "Frango e peru frescos 50% (peru fresco, frango fresco, fígado de frango, moela de frango, coração de frango)",
     "fresh": true,
-    "meat_pct": 22,
+    "meat_pct": 17,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -6663,10 +6635,6 @@
         -75
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Proteína ideal (38.0%)",
         21
       ],
@@ -6701,7 +6669,7 @@
     "pkg": 6.52,
     "fi": "Frango e peru frescos 50% (peru fresco, frango fresco, fígado de frango, moela de frango, coração de frango)",
     "fresh": true,
-    "meat_pct": 22,
+    "meat_pct": 17,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -6744,10 +6712,6 @@
       [
         "Contém cereais baratos (trigo/milho)",
         -75
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Proteína ideal (38.0%)",
@@ -6867,7 +6831,7 @@
     "pkg": 4.97,
     "fi": "Carnes 36% (carnes desidratadas 26%, frango fresco* 10% antes da extrusão)",
     "fresh": true,
-    "meat_pct": 36,
+    "meat_pct": null,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -6954,7 +6918,7 @@
     "pkg": 4.09,
     "fi": "Carnes 36% (carnes desidratadas 26%, frango fresco* 10% antes da extrusão)",
     "fresh": true,
-    "meat_pct": 36,
+    "meat_pct": null,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -7610,10 +7574,6 @@
       [
         "Contém cereais",
         -45
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
       ],
       [
         "Proteína excelente (40.0%)",
@@ -8301,10 +8261,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -10162,8 +10118,8 @@
         6
       ],
       [
-        "Magnésio baixo (0.08%)",
-        15
+        "Magnésio controlado (0.08%)",
+        9
       ],
       [
         "Rácio Ca:P ideal (1.17)",
@@ -10964,10 +10920,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (30.0%)",
         -45
       ],
@@ -10988,8 +10940,8 @@
         6
       ],
       [
-        "Magnésio baixo (0.08%)",
-        15
+        "Magnésio controlado (0.08%)",
+        9
       ],
       [
         "Rácio Ca:P ideal (1.04)",
@@ -11090,6 +11042,101 @@
     "u": "https://www.zu.pt/products/racao-para-gato-analergenic-royal-canin-veterinary-diets-458138",
     "r": "ZU",
     "fid": "royal_canin_veterinary_diets_ra_o_para_gato_analergenic_royal_canin_veterinary_diets",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "8045097",
+    "n": "Ração para Gato Hairball&Perfect Coat Frango Hill's Science Plan",
+    "b": "Hill's Science Plan",
+    "p": 26.55,
+    "pkg": 17.7,
+    "fi": "Proteína de frango e peru desidratada (frango 17%; total aves 26%)",
+    "fresh": false,
+    "meat_pct": 43,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -117,
+    "vr": -6.61,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 30.8,
+    "fat": 18.5,
+    "fib": 7.7,
+    "ash": 4.9,
+    "carb": 30.1,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 11,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (43%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (11 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (30.8%)",
+        -45
+      ],
+      [
+        "Gordura elevada (18.5%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (30.1%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.7%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.06%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.18)",
+        12
+      ]
+    ],
+    "u": "https://www.zu.pt/products/racao-para-gato-hairball-perfect-coat-frango-hill-s-science-plan-8045097",
+    "r": "ZU",
+    "fid": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
     "rec": true,
     "conf": false
   },
@@ -12779,10 +12826,6 @@
         -60
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
@@ -12976,97 +13019,6 @@
     "u": "https://www.zu.pt/products/racao-para-gato-adulto-sensitive-salmao-purina-cat-chow-4304372",
     "r": "ZU",
     "fid": "purina_cat_chow_ra_o_para_gato_adulto_sensitive_salm_o_purina_cat_chow",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "8045097",
-    "n": "Ração para Gato Hairball&Perfect Coat Frango Hill's Science Plan",
-    "b": "Hill's Science Plan",
-    "p": 26.55,
-    "pkg": 17.7,
-    "fi": "Proteína de frango e peru desidratada (frango 17%; total aves 26%)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -135,
-    "vr": -7.63,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 30.8,
-    "fat": 18.5,
-    "fib": 7.7,
-    "ash": 4.9,
-    "carb": 30.1,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 11,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (11 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (30.8%)",
-        -45
-      ],
-      [
-        "Gordura elevada (18.5%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (30.1%)",
-        12
-      ],
-      [
-        "Fibra excessiva (7.7%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.06%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.18)",
-        12
-      ]
-    ],
-    "u": "https://www.zu.pt/products/racao-para-gato-hairball-perfect-coat-frango-hill-s-science-plan-8045097",
-    "r": "ZU",
-    "fid": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
     "rec": true,
     "conf": false
   },
@@ -14305,10 +14257,6 @@
         -45
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Proteína moderada (<36%: 34.0%)",
         -18
       ],
@@ -15288,7 +15236,7 @@
     "pkg": 5.33,
     "fi": "Cereais (39% cereais integrais)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 20,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -15574,10 +15522,6 @@
         -60
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
@@ -15861,7 +15805,7 @@
     "pkg": 5.33,
     "fi": "Cereais (42% cereais integrais)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 20,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -16529,7 +16473,7 @@
     "pkg": 5.0,
     "fi": "Cereais (44% cereais integrais)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 20,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -17138,7 +17082,7 @@
     "pkg": 5.33,
     "fi": "Cereais (38% cereais integrais)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 20,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -17387,7 +17331,7 @@
     "pkg": 4.66,
     "fi": "cereais* (42% milho integral*)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 25,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -18640,7 +18584,7 @@
     "pkg": 16.11,
     "fi": "Milho",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -18727,7 +18671,7 @@
     "pkg": 11.25,
     "fi": "Milho",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -18814,7 +18758,7 @@
     "pkg": 9.28,
     "fi": "Milho",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -18901,7 +18845,7 @@
     "pkg": 8.73,
     "fi": "Milho",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -18988,7 +18932,7 @@
     "pkg": 7.68,
     "fi": "Milho",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "k": false,
     "st": true,
     "t": "Classificado",

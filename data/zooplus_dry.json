@@ -309,402 +309,6 @@
     "conf": false
   },
   {
-    "id": "666946_2347675",
-    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
-    "b": "Purizon",
-    "p": 57.99,
-    "pkg": 8.92,
-    "fi": "30% frango",
-    "fresh": false,
-    "meat_pct": 100,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 228,
-    "vr": 25.56,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 46.0,
-    "fat": 11.0,
-    "fib": 5.1,
-    "ash": 8.9,
-    "carb": 21.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 34,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (100%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (46.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (11.0%)",
-        18
-      ],
-      [
-        "Hidratos baixos (21.0%)",
-        36
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        12
-      ],
-      [
-        "Complexidade (34 ingr., 3 esp.)",
-        -15
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.2",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "666946_2347674",
-    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
-    "b": "Purizon",
-    "p": 29.99,
-    "pkg": 12.0,
-    "fi": "30% frango",
-    "fresh": false,
-    "meat_pct": 100,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 228,
-    "vr": 19.0,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 46.0,
-    "fat": 11.0,
-    "fib": 5.1,
-    "ash": 8.9,
-    "carb": 21.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 34,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (100%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (46.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (11.0%)",
-        18
-      ],
-      [
-        "Hidratos baixos (21.0%)",
-        36
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        12
-      ],
-      [
-        "Complexidade (34 ingr., 3 esp.)",
-        -15
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.1",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "666946_2347673",
-    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
-    "b": "Purizon",
-    "p": 5.99,
-    "pkg": 14.98,
-    "fi": "30% frango",
-    "fresh": false,
-    "meat_pct": 100,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 228,
-    "vr": 15.22,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 46.0,
-    "fat": 11.0,
-    "fib": 5.1,
-    "ash": 8.9,
-    "carb": 21.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 34,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (100%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (46.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (11.0%)",
-        18
-      ],
-      [
-        "Hidratos baixos (21.0%)",
-        36
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        12
-      ],
-      [
-        "Complexidade (34 ingr., 3 esp.)",
-        -15
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.0",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "666946_2347672",
-    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
-    "b": "Purizon",
-    "p": 112.99,
-    "pkg": 691.54,
-    "fi": "30% frango",
-    "fresh": false,
-    "meat_pct": 100,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 228,
-    "vr": 0.33,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 46.0,
-    "fat": 11.0,
-    "fib": 5.1,
-    "ash": 8.9,
-    "carb": 21.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 34,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (100%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (46.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (11.0%)",
-        18
-      ],
-      [
-        "Hidratos baixos (21.0%)",
-        36
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        12
-      ],
-      [
-        "Complexidade (34 ingr., 3 esp.)",
-        -15
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.3",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "1668511_4645536",
     "n": "Wild Freedom Adult Cold River Sterilised com salmão",
     "b": "Wild Freedom",
@@ -712,12 +316,12 @@
     "pkg": 8.46,
     "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30 % carne fresca de frango",
     "fresh": true,
-    "meat_pct": 30,
+    "meat_pct": 62,
     "k": false,
     "st": true,
     "t": "Classificado",
-    "s": 186,
-    "vr": 21.99,
+    "s": 204,
+    "vr": 24.11,
     "ir": true,
     "ur": [],
     "gf": true,
@@ -747,6 +351,10 @@
       [
         "1º ingrediente: carne/peixe fresco",
         54
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
       ],
       [
         "Contém miudezas nobres",
@@ -807,12 +415,12 @@
     "pkg": 10.0,
     "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30 % carne fresca de frango",
     "fresh": true,
-    "meat_pct": 30,
+    "meat_pct": 62,
     "k": false,
     "st": true,
     "t": "Classificado",
-    "s": 186,
-    "vr": 18.6,
+    "s": 204,
+    "vr": 20.4,
     "ir": true,
     "ur": [],
     "gf": true,
@@ -842,6 +450,10 @@
       [
         "1º ingrediente: carne/peixe fresco",
         54
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
       ],
       [
         "Contém miudezas nobres",
@@ -902,12 +514,12 @@
     "pkg": 11.98,
     "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30 % carne fresca de frango",
     "fresh": true,
-    "meat_pct": 30,
+    "meat_pct": 62,
     "k": false,
     "st": true,
     "t": "Classificado",
-    "s": 186,
-    "vr": 15.53,
+    "s": 204,
+    "vr": 17.03,
     "ir": true,
     "ur": [],
     "gf": true,
@@ -937,6 +549,10 @@
       [
         "1º ingrediente: carne/peixe fresco",
         54
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
       ],
       [
         "Contém miudezas nobres",
@@ -986,6 +602,481 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/wild_freedom/adult/1668511?activeVariant=1668511.2",
     "r": "Zooplus",
     "fid": "wild_freedom_wild_freedom_adult_cold_river_sterilised_com_salm_o",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "666946_2347675",
+    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
+    "b": "Purizon",
+    "p": 57.99,
+    "pkg": 8.92,
+    "fi": "30% frango",
+    "fresh": false,
+    "meat_pct": 35,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 192,
+    "vr": 21.52,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 46.0,
+    "fat": 11.0,
+    "fib": 5.1,
+    "ash": 8.9,
+    "carb": 21.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 34,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (46.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (11.0%)",
+        18
+      ],
+      [
+        "Hidratos baixos (21.0%)",
+        36
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        12
+      ],
+      [
+        "Complexidade (34 ingr., 3 esp.)",
+        -15
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.2",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1669517_4646867",
+    "n": "Wild Freedom Adult Golden Valley Sterilised com coelho",
+    "b": "Wild Freedom",
+    "p": 19.99,
+    "pkg": 10.0,
+    "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30% de carne de frango fresca",
+    "fresh": true,
+    "meat_pct": 64,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 192,
+    "vr": 19.2,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": true,
+    "prot": 40.0,
+    "fat": 11.0,
+    "fib": 5.0,
+    "ash": 8.0,
+    "carb": 30.0,
+    "cb": "25-35% (Elevado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 19,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (64%)",
+        18
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (11.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (30.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ],
+      [
+        "Complexidade (19 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/wild_freedom/adult/1669517?activeVariant=1669517.3",
+    "r": "Zooplus",
+    "fid": "wild_freedom_wild_freedom_adult_golden_valley_sterilised_com_coelho",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "666946_2347674",
+    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
+    "b": "Purizon",
+    "p": 29.99,
+    "pkg": 12.0,
+    "fi": "30% frango",
+    "fresh": false,
+    "meat_pct": 35,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 192,
+    "vr": 16.0,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 46.0,
+    "fat": 11.0,
+    "fib": 5.1,
+    "ash": 8.9,
+    "carb": 21.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 34,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (46.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (11.0%)",
+        18
+      ],
+      [
+        "Hidratos baixos (21.0%)",
+        36
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        12
+      ],
+      [
+        "Complexidade (34 ingr., 3 esp.)",
+        -15
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.1",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "666946_2347673",
+    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
+    "b": "Purizon",
+    "p": 5.99,
+    "pkg": 14.98,
+    "fi": "30% frango",
+    "fresh": false,
+    "meat_pct": 35,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 192,
+    "vr": 12.82,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 46.0,
+    "fat": 11.0,
+    "fib": 5.1,
+    "ash": 8.9,
+    "carb": 21.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 34,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (46.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (11.0%)",
+        18
+      ],
+      [
+        "Hidratos baixos (21.0%)",
+        36
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        12
+      ],
+      [
+        "Complexidade (34 ingr., 3 esp.)",
+        -15
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.0",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "666946_2347672",
+    "n": "Purizon Adult Sterilised frango e peixe, sem cereais",
+    "b": "Purizon",
+    "p": 112.99,
+    "pkg": 691.54,
+    "fi": "30% frango",
+    "fresh": false,
+    "meat_pct": 35,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 192,
+    "vr": 0.28,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 46.0,
+    "fat": 11.0,
+    "fib": 5.1,
+    "ash": 8.9,
+    "carb": 21.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 34,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (46.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (11.0%)",
+        18
+      ],
+      [
+        "Hidratos baixos (21.0%)",
+        36
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        12
+      ],
+      [
+        "Complexidade (34 ingr., 3 esp.)",
+        -15
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/666946?activeVariant=666946.3",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_adult_sterilised_frango_e_peixe_sem_cereais",
     "rec": true,
     "conf": false
   },
@@ -1196,97 +1287,6 @@
     "conf": false
   },
   {
-    "id": "1669517_4646867",
-    "n": "Wild Freedom Adult Golden Valley Sterilised com coelho",
-    "b": "Wild Freedom",
-    "p": 19.99,
-    "pkg": 10.0,
-    "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30% de carne de frango fresca",
-    "fresh": true,
-    "meat_pct": 30,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 174,
-    "vr": 17.4,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 40.0,
-    "fat": 11.0,
-    "fib": 5.0,
-    "ash": 8.0,
-    "carb": 30.0,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 19,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (11.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (30.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ],
-      [
-        "Complexidade (19 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/wild_freedom/adult/1669517?activeVariant=1669517.3",
-    "r": "Zooplus",
-    "fid": "wild_freedom_wild_freedom_adult_golden_valley_sterilised_com_coelho",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "986265_6323553",
     "n": "Purizon Sterilised Adult com peru e frango - sem cereais",
     "b": "Purizon",
@@ -1294,7 +1294,7 @@
     "pkg": 8.46,
     "fi": "Carne fresca de peru (26%)",
     "fresh": true,
-    "meat_pct": 62,
+    "meat_pct": 56,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -1331,7 +1331,7 @@
         54
       ],
       [
-        "Bom teor de carne (62%)",
+        "Bom teor de carne (56%)",
         18
       ],
       [
@@ -1401,7 +1401,7 @@
     "pkg": 9.15,
     "fi": "Carne fresca de peru (26%)",
     "fresh": true,
-    "meat_pct": 62,
+    "meat_pct": 56,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -1438,7 +1438,7 @@
         54
       ],
       [
-        "Bom teor de carne (62%)",
+        "Bom teor de carne (56%)",
         18
       ],
       [
@@ -1497,6 +1497,196 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/986265?activeVariant=986265.5",
     "r": "Zooplus",
     "fid": "purizon_purizon_sterilised_adult_com_peru_e_frango_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1669210_4646179",
+    "n": "Wild Freedom Adult Wild Hills Sterilised com pato",
+    "b": "Wild Freedom",
+    "p": 19.99,
+    "pkg": 10.0,
+    "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30% de carne fresca de frango",
+    "fresh": true,
+    "meat_pct": 62,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 168,
+    "vr": 16.8,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": true,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": true,
+    "prot": 40.0,
+    "fat": 11.0,
+    "fib": 6.0,
+    "ash": 8.0,
+    "carb": 29.0,
+    "cb": "25-35% (Elevado)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 20,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Amidos/proteínas vegetais fracionadas",
+        -42
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína excelente (40.0%)",
+        36
+      ],
+      [
+        "Gordura baixa/ideal (11.0%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (29.0%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.5)",
+        12
+      ],
+      [
+        "Complexidade (20 ingr., 2 esp.)",
+        -6
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/wild_freedom/adult/1669210?activeVariant=1669210.3",
+    "r": "Zooplus",
+    "fid": "wild_freedom_wild_freedom_adult_wild_hills_sterilised_com_pato",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "2095099_5478474",
+    "n": "Cosma Air-Dried com vaca e frango",
+    "b": "Cosma",
+    "p": 6.99,
+    "pkg": 17.47,
+    "fi": ": Cosma Air-Dried com vaca e frango com tomate e banana: 40% de frango (constituído por carne de frango, corações de frango, fígados de frango, estômagos de frango)",
+    "fresh": false,
+    "meat_pct": 80,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 165,
+    "vr": 9.44,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 38.0,
+    "fat": 18.0,
+    "fib": 3.0,
+    "ash": 8.0,
+    "carb": 25.0,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (80%)",
+        36
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.0%)",
+        21
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -42
+      ],
+      [
+        "Hidratos baixos (25.0%)",
+        36
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/cosmadry/2095099?activeVariant=2095099.1",
+    "r": "Zooplus",
+    "fid": "cosma_cosma_air_dried_com_vaca_e_frango",
     "rec": true,
     "conf": false
   },
@@ -2268,7 +2458,7 @@
     "pkg": 11.75,
     "fi": "Frango (48%, farinha de carne de frango 45%, frango acabado de preparar* 3%)",
     "fresh": false,
-    "meat_pct": 99,
+    "meat_pct": 93,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -2305,7 +2495,7 @@
         42
       ],
       [
-        "Teor elevado de carne (99%)",
+        "Teor elevado de carne (93%)",
         36
       ],
       [
@@ -2756,101 +2946,6 @@
     "conf": false
   },
   {
-    "id": "1669210_4646179",
-    "n": "Wild Freedom Adult Wild Hills Sterilised com pato",
-    "b": "Wild Freedom",
-    "p": 19.99,
-    "pkg": 10.0,
-    "fi": "Wild Freedom é um alimento completo para gatos adultos castrados ou esterilizados. Composição 30% de carne fresca de frango",
-    "fresh": true,
-    "meat_pct": 30,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 150,
-    "vr": 15.0,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": true,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": false,
-    "org": true,
-    "prot": 40.0,
-    "fat": 11.0,
-    "fib": 6.0,
-    "ash": 8.0,
-    "carb": 29.0,
-    "cb": "25-35% (Elevado)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 20,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Amidos/proteínas vegetais fracionadas",
-        -42
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína excelente (40.0%)",
-        36
-      ],
-      [
-        "Gordura baixa/ideal (11.0%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (29.0%)",
-        12
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.5)",
-        12
-      ],
-      [
-        "Complexidade (20 ingr., 2 esp.)",
-        -6
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/wild_freedom/adult/1669210?activeVariant=1669210.3",
-    "r": "Zooplus",
-    "fid": "wild_freedom_wild_freedom_adult_wild_hills_sterilised_com_pato",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "362919_1179892",
     "n": "Applaws Kitten",
     "b": "Applaws",
@@ -2858,7 +2953,7 @@
     "pkg": 7.1,
     "fi": "Frango (49%, farinha de carne de frango 46%, frango acabado de preparar* 3%)",
     "fresh": false,
-    "meat_pct": 100,
+    "meat_pct": 95,
     "k": true,
     "st": false,
     "t": "Classificado",
@@ -2895,7 +2990,7 @@
         42
       ],
       [
-        "Teor elevado de carne (100%)",
+        "Teor elevado de carne (95%)",
         36
       ],
       [
@@ -2938,394 +3033,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/applaws_gato/kitten/362919?activeVariant=362919.1",
     "r": "Zooplus",
     "fid": "applaws_applaws_kitten",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "2095099_5478474",
-    "n": "Cosma Air-Dried com vaca e frango",
-    "b": "Cosma",
-    "p": 6.99,
-    "pkg": 17.47,
-    "fi": ": Cosma Air-Dried com vaca e frango com tomate e banana: 40% de frango (constituído por carne de frango, corações de frango, fígados de frango, estômagos de frango)",
-    "fresh": false,
-    "meat_pct": 40,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 147,
-    "vr": 8.41,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 38.0,
-    "fat": 18.0,
-    "fib": 3.0,
-    "ash": 8.0,
-    "carb": 25.0,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (40%)",
-        18
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.0%)",
-        21
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -42
-      ],
-      [
-        "Hidratos baixos (25.0%)",
-        36
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/cosmadry/2095099?activeVariant=2095099.1",
-    "r": "Zooplus",
-    "fid": "cosma_cosma_air_dried_com_vaca_e_frango",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "434633_2348545",
-    "n": "Purizon Original com peixe - sem cereais",
-    "b": "Purizon",
-    "p": 56.99,
-    "pkg": 8.77,
-    "fi": "Arenque (32%)",
-    "fresh": false,
-    "meat_pct": 71,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 144,
-    "vr": 16.42,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 44.0,
-    "fat": 20.0,
-    "fib": 1.8,
-    "ash": 8.5,
-    "carb": 17.7,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 25,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (71%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (44.0%)",
-        36
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (17.7%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.11)",
-        12
-      ],
-      [
-        "Complexidade (25 ingr., 2 esp.)",
-        -12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/434633?activeVariant=434633.3",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_original_com_peixe_sem_cereais",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "434633_1455391",
-    "n": "Purizon Original com peixe - sem cereais",
-    "b": "Purizon",
-    "p": 27.99,
-    "pkg": 11.2,
-    "fi": "Arenque (32%)",
-    "fresh": false,
-    "meat_pct": 71,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 144,
-    "vr": 12.86,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 44.0,
-    "fat": 20.0,
-    "fib": 1.8,
-    "ash": 8.5,
-    "carb": 17.7,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 25,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (71%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (44.0%)",
-        36
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (17.7%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.11)",
-        12
-      ],
-      [
-        "Complexidade (25 ingr., 2 esp.)",
-        -12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/434633?activeVariant=434633.1",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_original_com_peixe_sem_cereais",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "434633_1455390",
-    "n": "Purizon Original com peixe - sem cereais",
-    "b": "Purizon",
-    "p": 4.99,
-    "pkg": 12.48,
-    "fi": "Arenque (32%)",
-    "fresh": false,
-    "meat_pct": 71,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 144,
-    "vr": 11.54,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 44.0,
-    "fat": 20.0,
-    "fib": 1.8,
-    "ash": 8.5,
-    "carb": 17.7,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 25,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Teor elevado de carne (71%)",
-        36
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína excelente (44.0%)",
-        36
-      ],
-      [
-        "Gordura fora do limite seguro (20.0%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (17.7%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (8.5%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.11)",
-        12
-      ],
-      [
-        "Complexidade (25 ingr., 2 esp.)",
-        -12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/434633?activeVariant=434633.0",
-    "r": "Zooplus",
-    "fid": "purizon_purizon_original_com_peixe_sem_cereais",
     "rec": true,
     "conf": false
   },
@@ -3425,6 +3132,303 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/farmina/grainfree/1227168?activeVariant=1227168.0",
     "r": "Zooplus",
     "fid": "n_d_prime_farmina_n_d_adult_sem_cereais_com_frango_e_rom_para_gatos",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "434633_2348545",
+    "n": "Purizon Original com peixe - sem cereais",
+    "b": "Purizon",
+    "p": 56.99,
+    "pkg": 8.77,
+    "fi": "Arenque (32%)",
+    "fresh": false,
+    "meat_pct": 62,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 126,
+    "vr": 14.37,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 44.0,
+    "fat": 20.0,
+    "fib": 1.8,
+    "ash": 8.5,
+    "carb": 17.7,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 25,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (44.0%)",
+        36
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (17.7%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.11)",
+        12
+      ],
+      [
+        "Complexidade (25 ingr., 2 esp.)",
+        -12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/434633?activeVariant=434633.3",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_original_com_peixe_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "434633_1455391",
+    "n": "Purizon Original com peixe - sem cereais",
+    "b": "Purizon",
+    "p": 27.99,
+    "pkg": 11.2,
+    "fi": "Arenque (32%)",
+    "fresh": false,
+    "meat_pct": 62,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 126,
+    "vr": 11.25,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 44.0,
+    "fat": 20.0,
+    "fib": 1.8,
+    "ash": 8.5,
+    "carb": 17.7,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 25,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (44.0%)",
+        36
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (17.7%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.11)",
+        12
+      ],
+      [
+        "Complexidade (25 ingr., 2 esp.)",
+        -12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/434633?activeVariant=434633.1",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_original_com_peixe_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "434633_1455390",
+    "n": "Purizon Original com peixe - sem cereais",
+    "b": "Purizon",
+    "p": 4.99,
+    "pkg": 12.48,
+    "fi": "Arenque (32%)",
+    "fresh": false,
+    "meat_pct": 62,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 126,
+    "vr": 10.1,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 44.0,
+    "fat": 20.0,
+    "fib": 1.8,
+    "ash": 8.5,
+    "carb": 17.7,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 25,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína excelente (44.0%)",
+        36
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (17.7%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (8.5%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.11)",
+        12
+      ],
+      [
+        "Complexidade (25 ingr., 2 esp.)",
+        -12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/purizon_adult/434633?activeVariant=434633.0",
+    "r": "Zooplus",
+    "fid": "purizon_purizon_original_com_peixe_sem_cereais",
     "rec": true,
     "conf": false
   },
@@ -4073,7 +4077,7 @@
     "pkg": 5.73,
     "fi": "Farinha de carne de frango (40%)",
     "fresh": false,
-    "meat_pct": 48,
+    "meat_pct": 40,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -4110,7 +4114,7 @@
         42
       ],
       [
-        "Bom teor de carne (48%)",
+        "Bom teor de carne (40%)",
         18
       ],
       [
@@ -4251,7 +4255,7 @@
     "pkg": 8.85,
     "fi": "Frango (44%, dos quais farinha de frango 41%, frango acabado de preparar* 3%)",
     "fresh": false,
-    "meat_pct": 52,
+    "meat_pct": 44,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -4288,7 +4292,7 @@
         42
       ],
       [
-        "Bom teor de carne (52%)",
+        "Bom teor de carne (44%)",
         18
       ],
       [
@@ -4429,7 +4433,7 @@
     "pkg": 10.75,
     "fi": "Farinha de carne de frango (40%)",
     "fresh": false,
-    "meat_pct": 48,
+    "meat_pct": 40,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -4466,7 +4470,7 @@
         42
       ],
       [
-        "Bom teor de carne (48%)",
+        "Bom teor de carne (40%)",
         18
       ],
       [
@@ -4611,7 +4615,7 @@
     "pkg": 13.66,
     "fi": "Carne de frango seca (64,5%)",
     "fresh": false,
-    "meat_pct": 6,
+    "meat_pct": null,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -4654,10 +4658,6 @@
       [
         "Sem cereais (Grain-Free)",
         30
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
@@ -4748,10 +4748,6 @@
       ],
       [
         "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
       [
@@ -4938,10 +4934,6 @@
       ],
       [
         "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
       [
@@ -5218,10 +5210,6 @@
         9
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Proteína excelente (43.0%)",
         36
       ],
@@ -5260,7 +5248,7 @@
     "pkg": 9.0,
     "fi": "Carne fresca de vaca (26%)",
     "fresh": true,
-    "meat_pct": 50,
+    "meat_pct": 40,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -5297,7 +5285,7 @@
         54
       ],
       [
-        "Bom teor de carne (50%)",
+        "Bom teor de carne (40%)",
         18
       ],
       [
@@ -5557,7 +5545,7 @@
     "pkg": 6.73,
     "fi": "Carne fresca de pato (26%)",
     "fresh": true,
-    "meat_pct": 60,
+    "meat_pct": 49,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -5594,7 +5582,7 @@
         54
       ],
       [
-        "Bom teor de carne (60%)",
+        "Bom teor de carne (49%)",
         18
       ],
       [
@@ -6797,6 +6785,105 @@
     "conf": false
   },
   {
+    "id": "1425565_6216460",
+    "n": "Feringa Kitten Classic com aves",
+    "b": "Feringa",
+    "p": 18.49,
+    "pkg": 9.25,
+    "fi": "Carne fresca de frango (25%)",
+    "fresh": true,
+    "meat_pct": 100,
+    "k": true,
+    "st": false,
+    "t": "Classificado",
+    "s": 96,
+    "vr": 10.38,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 34.0,
+    "fat": 18.0,
+    "fib": 2.5,
+    "ash": 7.0,
+    "carb": 30.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 27,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Teor elevado de carne (100%)",
+        36
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 34.0%)",
+        -18
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (30.5%)",
+        12
+      ],
+      [
+        "Fibra ideal (2.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        12
+      ],
+      [
+        "Complexidade (27 ingr., 2 esp.)",
+        -12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/gatinhos/1425565?activeVariant=1425565.5",
+    "r": "Zooplus",
+    "fid": "feringa_feringa_kitten_classic_com_aves",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "1494111_5691066",
     "n": "Nature's Variety No Grain Sterilized Adult com peru",
     "b": "Nature’s Variety",
@@ -7089,7 +7176,7 @@
     "pkg": 6.47,
     "fi": "Frango (49,5%, farinha de frango 46%, frango acabado de preparar* 3,5%)",
     "fresh": false,
-    "meat_pct": 54,
+    "meat_pct": 46,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -7126,7 +7213,7 @@
         42
       ],
       [
-        "Bom teor de carne (54%)",
+        "Bom teor de carne (46%)",
         18
       ],
       [
@@ -7180,7 +7267,7 @@
     "pkg": 13.73,
     "fi": "Proteína de javali (26%)",
     "fresh": false,
-    "meat_pct": 57,
+    "meat_pct": 46,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -7217,7 +7304,7 @@
         42
       ],
       [
-        "Bom teor de carne (57%)",
+        "Bom teor de carne (46%)",
         18
       ],
       [
@@ -7886,10 +7973,6 @@
         9
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Proteína ideal (36.0%)",
         21
       ],
@@ -7981,10 +8064,6 @@
         9
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Suporte urinário (esterilizados)",
         9
       ],
@@ -8072,10 +8151,6 @@
         9
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Suporte urinário (esterilizados)",
         9
       ],
@@ -8160,10 +8235,6 @@
       ],
       [
         "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
       [
@@ -8293,109 +8364,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/schesir/1879789?activeVariant=1879789.6",
     "r": "Zooplus",
     "fid": "schesir_schesir_sterilized_light_com_frango",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "539668_1827471",
-    "n": "Applaws Adult com frango e cordeiro",
-    "b": "Applaws",
-    "p": 51.99,
-    "pkg": 6.93,
-    "fi": "Frango (40,5%, farinha de carne de frango 37%, frango acabado de preparar* 3,5%)",
-    "fresh": false,
-    "meat_pct": 45,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": 78,
-    "vr": 11.26,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": true,
-    "prot": 36.0,
-    "fat": 16.0,
-    "fib": 3.0,
-    "ash": 8.0,
-    "carb": 29.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Contém miudezas nobres",
-        12
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (36.0%)",
-        21
-      ],
-      [
-        "Gordura elevada (16.0%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (29.0%)",
-        12
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ],
-      [
-        "Rácio Ca:P desequilibrado (1.87)",
-        -18
-      ],
-      [
-        "Fósforo elevado (1.5%)",
-        -24
-      ],
-      [
-        "Complexidade (15 ingr., 3 esp.)",
-        -3
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/applaws_gato/adult/539668?activeVariant=539668.2",
-    "r": "Zooplus",
-    "fid": "applaws_applaws_adult_com_frango_e_cordeiro",
     "rec": true,
     "conf": false
   },
@@ -10798,6 +10766,105 @@
     "conf": false
   },
   {
+    "id": "539668_1827471",
+    "n": "Applaws Adult com frango e cordeiro",
+    "b": "Applaws",
+    "p": 51.99,
+    "pkg": 6.93,
+    "fi": "Frango (40,5%, farinha de carne de frango 37%, frango acabado de preparar* 3,5%)",
+    "fresh": false,
+    "meat_pct": 37,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 60,
+    "vr": 8.66,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 36.0,
+    "fat": 16.0,
+    "fib": 3.0,
+    "ash": 8.0,
+    "carb": 29.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura elevada (16.0%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (29.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ],
+      [
+        "Rácio Ca:P desequilibrado (1.87)",
+        -18
+      ],
+      [
+        "Fósforo elevado (1.5%)",
+        -24
+      ],
+      [
+        "Complexidade (15 ingr., 3 esp.)",
+        -3
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/applaws_gato/adult/539668?activeVariant=539668.2",
+    "r": "Zooplus",
+    "fid": "applaws_applaws_adult_com_frango_e_cordeiro",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "1083777_3390035",
     "n": "Nature's Variety No Grain Adult salmão da Noruega",
     "b": "Nature’s Variety",
@@ -10889,101 +10956,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/natures_variety/original_no_grain/1083777?activeVariant=1083777.1",
     "r": "Zooplus",
     "fid": "zoo_nature_s_variety_nature_s_variety_no_grain_adult_salm_o_da_noruega_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "1425565_6216460",
-    "n": "Feringa Kitten Classic com aves",
-    "b": "Feringa",
-    "p": 18.49,
-    "pkg": 9.25,
-    "fi": "Carne fresca de frango (25%)",
-    "fresh": true,
-    "meat_pct": 25,
-    "k": true,
-    "st": false,
-    "t": "Classificado",
-    "s": 60,
-    "vr": 6.49,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 34.0,
-    "fat": 18.0,
-    "fib": 2.5,
-    "ash": 7.0,
-    "carb": 30.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 27,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína moderada (<36%: 34.0%)",
-        -18
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (30.5%)",
-        12
-      ],
-      [
-        "Fibra ideal (2.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        12
-      ],
-      [
-        "Complexidade (27 ingr., 2 esp.)",
-        -12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/gatinhos/1425565?activeVariant=1425565.5",
-    "r": "Zooplus",
-    "fid": "feringa_feringa_kitten_classic_com_aves",
     "rec": true,
     "conf": false
   },
@@ -11546,6 +11518,97 @@
     "conf": false
   },
   {
+    "id": "574453_4631327",
+    "n": "Josera Nature Cat sem cereais",
+    "b": "Josera",
+    "p": 16.49,
+    "pkg": 8.25,
+    "fi": "Proteína seca de aves (30%)",
+    "fresh": false,
+    "meat_pct": 40,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 48,
+    "vr": 5.82,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": false,
+    "org": false,
+    "prot": 33.0,
+    "fat": 20.0,
+    "fib": 2.0,
+    "ash": 7.8,
+    "carb": 29.2,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 13,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (40%)",
+        18
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 33.0%)",
+        -18
+      ],
+      [
+        "Gordura fora do limite seguro (20.0%)",
+        -66
+      ],
+      [
+        "Hidratos equilibrados (29.2%)",
+        12
+      ],
+      [
+        "Cinza mineral equilibrada (7.8%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.2)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/josera_gato/necessidades_especiais/574453?activeVariant=574453.4",
+    "r": "Zooplus",
+    "fid": "josera_josera_nature_cat_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "760893_2706763",
     "n": "Virbac Veterinary HPM Cat Weight Loss and Control W2",
     "b": "Virbac",
@@ -12005,39 +12068,39 @@
     "conf": false
   },
   {
-    "id": "522754_6320340",
-    "n": "Concept for Life Sensitive Cats",
-    "b": "Concept for Life",
-    "p": 21.99,
-    "pkg": 7.33,
-    "fi": "37 % de proteínas de frango (parcialmente secas e hidrolisadas)",
-    "fresh": false,
-    "meat_pct": 70,
+    "id": "1889773_6216776",
+    "n": "Feringa Adult Sterilised com aves",
+    "b": "Feringa",
+    "p": 50.99,
+    "pkg": 7.84,
+    "fi": "Carne fresca de frango (25%)",
+    "fresh": true,
+    "meat_pct": 100,
     "k": false,
-    "st": false,
+    "st": true,
     "t": "Classificado",
     "s": 42,
-    "vr": 5.73,
+    "vr": 5.36,
     "ir": true,
     "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
+    "gf": true,
+    "grn": false,
+    "sug": true,
     "fr": false,
     "cg": false,
     "col": false,
     "tau": true,
     "omg": true,
-    "org": true,
-    "prot": 36.0,
-    "fat": 19.0,
-    "fib": 3.5,
+    "org": false,
+    "prot": 35.0,
+    "fat": 13.0,
+    "fib": 4.0,
     "ash": 7.5,
-    "carb": 26.0,
+    "carb": 32.5,
     "cb": "25-35% (Elevado) (Est.)",
     "simp": false,
-    "ext": true,
-    "comp_cnt": 44,
+    "ext": false,
+    "comp_cnt": 27,
     "sp_cnt": 2,
     "sb": [
       [
@@ -12045,20 +12108,24 @@
         0
       ],
       [
-        "1º ingrediente: carne/peixe desidratado",
-        42
+        "1º ingrediente: carne/peixe fresco",
+        54
       ],
       [
-        "Teor elevado de carne (70%)",
+        "Teor elevado de carne (100%)",
         36
       ],
       [
-        "Contém miudezas nobres",
-        12
+        "Sem cereais (Grain-Free)",
+        30
       ],
       [
-        "Contém cereais",
-        -45
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Açúcares adicionados",
+        -75
       ],
       [
         "Taurina declarada",
@@ -12069,19 +12136,23 @@
         9
       ],
       [
-        "Proteína ideal (36.0%)",
-        21
+        "Suporte urinário (esterilizados)",
+        9
       ],
       [
-        "Gordura fora do limite seguro (19.0%)",
-        -66
+        "Proteína moderada (<36%: 35.0%)",
+        -18
       ],
       [
-        "Hidratos equilibrados (26.0%)",
-        12
+        "Gordura baixa/ideal (13.0%)",
+        18
       ],
       [
-        "Fibra ideal (3.5%)",
+        "Hidratos moderados-altos (>32%: 32.5%)",
+        -36
+      ],
+      [
+        "Fibra ideal (4.0%)",
         6
       ],
       [
@@ -12089,21 +12160,124 @@
         6
       ],
       [
-        "Magnésio controlado (0.1%)",
+        "Rácio Ca:P ideal (1.25)",
+        12
+      ],
+      [
+        "Complexidade (27 ingr., 2 esp.)",
+        -12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/sterilized/1889773?activeVariant=1889773.7",
+    "r": "Zooplus",
+    "fid": "feringa_feringa_adult_sterilised_com_aves",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1889773_6216774",
+    "n": "Feringa Adult Sterilised com aves",
+    "b": "Feringa",
+    "p": 20.99,
+    "pkg": 10.5,
+    "fi": "Carne fresca de frango (25%)",
+    "fresh": true,
+    "meat_pct": 100,
+    "k": false,
+    "st": true,
+    "t": "Classificado",
+    "s": 42,
+    "vr": 4.0,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": true,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 35.0,
+    "fat": 13.0,
+    "fib": 4.0,
+    "ash": 7.5,
+    "carb": 32.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 27,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Teor elevado de carne (100%)",
+        36
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Açúcares adicionados",
+        -75
+      ],
+      [
+        "Taurina declarada",
         9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
+      ],
+      [
+        "Proteína moderada (<36%: 35.0%)",
+        -18
+      ],
+      [
+        "Gordura baixa/ideal (13.0%)",
+        18
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 32.5%)",
+        -36
+      ],
+      [
+        "Fibra ideal (4.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
       ],
       [
         "Rácio Ca:P ideal (1.25)",
         12
       ],
       [
-        "Complexidade (44 ingr., 2 esp.)",
-        -21
+        "Complexidade (27 ingr., 2 esp.)",
+        -12
       ]
     ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/necessidades_especiais/522754?activeVariant=522754.14",
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/sterilized/1889773?activeVariant=1889773.5",
     "r": "Zooplus",
-    "fid": "concept_for_life_concept_for_life_sensitive_cats",
+    "fid": "feringa_feringa_adult_sterilised_com_aves",
     "rec": true,
     "conf": false
   },
@@ -12456,40 +12630,40 @@
     "conf": false
   },
   {
-    "id": "574453_4631327",
-    "n": "Josera Nature Cat sem cereais",
-    "b": "Josera",
-    "p": 16.49,
-    "pkg": 8.25,
-    "fi": "Proteína seca de aves (30%)",
+    "id": "362928_2790515",
+    "n": "Hill's Science Plan Kitten frango ração para gatinhos",
+    "b": "Hill's Science Plan",
+    "p": 17.69,
+    "pkg": 11.79,
+    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
     "fresh": false,
-    "meat_pct": 30,
-    "k": false,
+    "meat_pct": 74,
+    "k": true,
     "st": false,
     "t": "Classificado",
     "s": 30,
-    "vr": 3.64,
+    "vr": 2.54,
     "ir": true,
     "ur": [],
-    "gf": true,
-    "grn": false,
+    "gf": false,
+    "grn": true,
     "sug": false,
     "fr": false,
     "cg": false,
     "col": false,
-    "tau": true,
-    "omg": false,
+    "tau": false,
+    "omg": true,
     "org": false,
-    "prot": 33.0,
-    "fat": 20.0,
-    "fib": 2.0,
-    "ash": 7.8,
-    "carb": 29.2,
-    "cb": "25-35% (Elevado) (Est.)",
+    "prot": 38.9,
+    "fat": 23.8,
+    "fib": 1.5,
+    "ash": 7.1,
+    "carb": 20.7,
+    "cb": "15-25% (Moderado) (Est.)",
     "simp": false,
     "ext": false,
-    "comp_cnt": 13,
-    "sp_cnt": 1,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
     "sb": [
       [
         "Base inicial",
@@ -12500,45 +12674,132 @@
         42
       ],
       [
-        "Sem cereais (Grain-Free)",
-        30
+        "Teor elevado de carne (74%)",
+        36
       ],
       [
-        "1 amido/leguminosa fracionada",
-        -6
+        "Contém cereais baratos (trigo/milho)",
+        -75
       ],
       [
-        "Taurina declarada",
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
       [
-        "Proteína moderada (<36%: 33.0%)",
-        -18
+        "Proteína ideal (38.9%)",
+        21
       ],
       [
-        "Gordura fora do limite seguro (20.0%)",
+        "Gordura fora do limite seguro (23.8%)",
         -66
       ],
       [
-        "Hidratos equilibrados (29.2%)",
-        12
+        "Hidratos baixos (20.7%)",
+        36
       ],
       [
-        "Cinza mineral equilibrada (7.8%)",
+        "Cinza mineral equilibrada (7.1%)",
         6
       ],
       [
-        "Magnésio controlado (0.08%)",
+        "Magnésio controlado (0.1%)",
         9
       ],
       [
-        "Rácio Ca:P ideal (1.2)",
+        "Rácio Ca:P ideal (1.3)",
         12
       ]
     ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/josera_gato/necessidades_especiais/574453?activeVariant=574453.4",
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_gatinhos/362928?activeVariant=362928.13",
     "r": "Zooplus",
-    "fid": "josera_josera_nature_cat_sem_cereais",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_kitten_frango_ra_o_para_gatinhos_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362928_2773357",
+    "n": "Hill's Science Plan Kitten frango ração para gatinhos",
+    "b": "Hill's Science Plan",
+    "p": 37.49,
+    "pkg": 12.5,
+    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
+    "fresh": false,
+    "meat_pct": 74,
+    "k": true,
+    "st": false,
+    "t": "Classificado",
+    "s": 30,
+    "vr": 2.4,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 38.9,
+    "fat": 23.8,
+    "fib": 1.5,
+    "ash": 7.1,
+    "carb": 20.7,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (74%)",
+        36
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.9%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (23.8%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (20.7%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.1%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.3)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_gatinhos/362928?activeVariant=362928.11",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_kitten_frango_ra_o_para_gatinhos_dry",
     "rec": true,
     "conf": false
   },
@@ -13370,6 +13631,109 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/smilla_gato/smilla_adulto_special/2195428?activeVariant=2195428.2",
     "r": "Zooplus",
     "fid": "smilla_smilla_esterilizado_com_frango_sem_cereais",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "522754_6320340",
+    "n": "Concept for Life Sensitive Cats",
+    "b": "Concept for Life",
+    "p": 21.99,
+    "pkg": 7.33,
+    "fi": "37 % de proteínas de frango (parcialmente secas e hidrolisadas)",
+    "fresh": false,
+    "meat_pct": 62,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 24,
+    "vr": 3.27,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": true,
+    "prot": 36.0,
+    "fat": 19.0,
+    "fib": 3.5,
+    "ash": 7.5,
+    "carb": 26.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": true,
+    "comp_cnt": 44,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (62%)",
+        18
+      ],
+      [
+        "Contém miudezas nobres",
+        12
+      ],
+      [
+        "Contém cereais",
+        -45
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (36.0%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (19.0%)",
+        -66
+      ],
+      [
+        "Hidratos equilibrados (26.0%)",
+        12
+      ],
+      [
+        "Fibra ideal (3.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.5%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.25)",
+        12
+      ],
+      [
+        "Complexidade (44 ingr., 2 esp.)",
+        -21
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/necessidades_especiais/522754?activeVariant=522754.14",
+    "r": "Zooplus",
+    "fid": "concept_for_life_concept_for_life_sensitive_cats",
     "rec": true,
     "conf": false
   },
@@ -14565,93 +14929,6 @@
     "conf": false
   },
   {
-    "id": "362928_2790515",
-    "n": "Hill's Science Plan Kitten frango ração para gatinhos",
-    "b": "Hill's Science Plan",
-    "p": 17.69,
-    "pkg": 11.79,
-    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
-    "fresh": false,
-    "meat_pct": 45,
-    "k": true,
-    "st": false,
-    "t": "Classificado",
-    "s": 12,
-    "vr": 1.02,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 38.9,
-    "fat": 23.8,
-    "fib": 1.5,
-    "ash": 7.1,
-    "carb": 20.7,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.9%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (23.8%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (20.7%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.1%)",
-        6
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.3)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_gatinhos/362928?activeVariant=362928.13",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_kitten_frango_ra_o_para_gatinhos_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "1082794_3386766",
     "n": "Concept for Life Sterilised Cats com salmão",
     "b": "Concept for Life",
@@ -14739,93 +15016,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life/necessidades_especiais/1082794?activeVariant=1082794.0",
     "r": "Zooplus",
     "fid": "concept_for_life_concept_for_life_sterilised_cats_com_salm_o",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362928_2773357",
-    "n": "Hill's Science Plan Kitten frango ração para gatinhos",
-    "b": "Hill's Science Plan",
-    "p": 37.49,
-    "pkg": 12.5,
-    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
-    "fresh": false,
-    "meat_pct": 45,
-    "k": true,
-    "st": false,
-    "t": "Classificado",
-    "s": 12,
-    "vr": 0.96,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 38.9,
-    "fat": 23.8,
-    "fib": 1.5,
-    "ash": 7.1,
-    "carb": 20.7,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.9%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (23.8%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (20.7%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.1%)",
-        6
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.3)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_gatinhos/362928?activeVariant=362928.11",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_kitten_frango_ra_o_para_gatinhos_dry",
     "rec": true,
     "conf": false
   },
@@ -15586,109 +15776,6 @@
     "conf": false
   },
   {
-    "id": "1889773_6216776",
-    "n": "Feringa Adult Sterilised com aves",
-    "b": "Feringa",
-    "p": 50.99,
-    "pkg": 7.84,
-    "fi": "Carne fresca de frango (25%)",
-    "fresh": true,
-    "meat_pct": 25,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.77,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": true,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 35.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 32.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 27,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Açúcares adicionados",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína moderada (<36%: 35.0%)",
-        -18
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 32.5%)",
-        -36
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.25)",
-        12
-      ],
-      [
-        "Complexidade (27 ingr., 2 esp.)",
-        -12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/sterilized/1889773?activeVariant=1889773.7",
-    "r": "Zooplus",
-    "fid": "feringa_feringa_adult_sterilised_com_aves",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "1691055_4678443",
     "n": "Leonardo Adult Grainfree com aves - sem cereais",
     "b": "Leonardo",
@@ -15883,109 +15970,6 @@
     "conf": false
   },
   {
-    "id": "1889773_6216774",
-    "n": "Feringa Adult Sterilised com aves",
-    "b": "Feringa",
-    "p": 20.99,
-    "pkg": 10.5,
-    "fi": "Carne fresca de frango (25%)",
-    "fresh": true,
-    "meat_pct": 25,
-    "k": false,
-    "st": true,
-    "t": "Classificado",
-    "s": 6,
-    "vr": 0.57,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": true,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 35.0,
-    "fat": 13.0,
-    "fib": 4.0,
-    "ash": 7.5,
-    "carb": 32.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 27,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Açúcares adicionados",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
-        "Proteína moderada (<36%: 35.0%)",
-        -18
-      ],
-      [
-        "Gordura baixa/ideal (13.0%)",
-        18
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 32.5%)",
-        -36
-      ],
-      [
-        "Fibra ideal (4.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.5%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.25)",
-        12
-      ],
-      [
-        "Complexidade (27 ingr., 2 esp.)",
-        -12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/sterilized/1889773?activeVariant=1889773.5",
-    "r": "Zooplus",
-    "fid": "feringa_feringa_adult_sterilised_com_aves",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "362956_1317524",
     "n": "Royal Canin Sterilised",
     "b": "Royal Canin",
@@ -16081,6 +16065,97 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royal_canin_sterilised/362956?activeVariant=362956.14",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_royal_canin_sterilised_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1385402_4125376",
+    "n": "Hill's Science Plan Sterilised Kitten <1 com frango",
+    "b": "Hill's Science Plan",
+    "p": 37.99,
+    "pkg": 12.66,
+    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
+    "fresh": false,
+    "meat_pct": 74,
+    "k": true,
+    "st": true,
+    "t": "Classificado",
+    "s": 6,
+    "vr": 0.47,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 38.5,
+    "fat": 21.7,
+    "fib": 1.8,
+    "ash": 7.6,
+    "carb": 22.4,
+    "cb": "15-25% (Moderado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 15,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (74%)",
+        36
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.5%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (21.7%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (22.4%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.6%)",
+        6
+      ],
+      [
+        "Magnésio alto (0.11%)",
+        -24
+      ],
+      [
+        "Rácio Ca:P ideal (1.18)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_gatinhos/1385402?activeVariant=1385402.1",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_sterilised_kitten_1_com_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -17533,6 +17608,188 @@
     "conf": false
   },
   {
+    "id": "492165_2772109",
+    "n": "Hill's Science Plan Perfect Weight Adult 1+ frango ração para gatos",
+    "b": "Hill's Science Plan",
+    "p": 29.99,
+    "pkg": 12.0,
+    "fi": "Farinha de frango e peru (17% frango, total de aves 27%)",
+    "fresh": false,
+    "meat_pct": 44,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 0,
+    "vr": null,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 37.6,
+    "fat": 12.7,
+    "fib": 8.9,
+    "ash": 6.1,
+    "carb": 26.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (44%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Proteína ideal (37.6%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (12.7%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (26.7%)",
+        12
+      ],
+      [
+        "Fibra excessiva (8.9%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.09%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_perfect_weight/492165?activeVariant=492165.5",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_perfect_weight_adult_1_frango_ra_o_para_gatos_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "492165_2772110",
+    "n": "Hill's Science Plan Perfect Weight Adult 1+ frango ração para gatos",
+    "b": "Hill's Science Plan",
+    "p": 68.99,
+    "pkg": 9.86,
+    "fi": "Farinha de frango e peru (17% frango, total de aves 27%)",
+    "fresh": false,
+    "meat_pct": 44,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": 0,
+    "vr": null,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": false,
+    "org": false,
+    "prot": 37.6,
+    "fat": 12.7,
+    "fib": 8.9,
+    "ash": 6.1,
+    "carb": 26.7,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (44%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Proteína ideal (37.6%)",
+        21
+      ],
+      [
+        "Gordura baixa/ideal (12.7%)",
+        18
+      ],
+      [
+        "Hidratos equilibrados (26.7%)",
+        12
+      ],
+      [
+        "Fibra excessiva (8.9%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.09%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.27)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_perfect_weight/492165?activeVariant=492165.6",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_perfect_weight_adult_1_frango_ra_o_para_gatos_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "778131_2763021",
     "n": "Josera Kitten",
     "b": "Josera",
@@ -18052,10 +18309,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína excelente (41.0%)",
         36
       ],
@@ -18393,10 +18646,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -18748,10 +18997,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína excelente (40.0%)",
         36
       ],
@@ -18836,10 +19081,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -19064,6 +19305,109 @@
     "conf": false
   },
   {
+    "id": "1866199_4947027",
+    "n": "MAC's Superfood for Cats Adult Monoprotein com coelho",
+    "b": "MAC's",
+    "p": 29.49,
+    "pkg": 19.66,
+    "fi": "Coelho (48%, constituído por 26% de farinha de carne de coelho, 22% de carne fresca de coelho)",
+    "fresh": true,
+    "meat_pct": 70,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -12,
+    "vr": -0.61,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": true,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 30.0,
+    "fat": 18.0,
+    "fib": 3.5,
+    "ash": 7.0,
+    "carb": 33.5,
+    "cb": "25-35% (Elevado)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 11,
+    "sp_cnt": 1,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Teor elevado de carne (70%)",
+        36
+      ],
+      [
+        "Fórmula simples e limpa (11 ingr., 1 esp.)",
+        15
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "Açúcares adicionados",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (30.0%)",
+        -45
+      ],
+      [
+        "Gordura elevada (18.0%)",
+        -42
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 33.5%)",
+        -36
+      ],
+      [
+        "Fibra ideal (3.5%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (7.0%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.28)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/macs/1866199?activeVariant=1866199.1",
+    "r": "Zooplus",
+    "fid": "mac_s_mac_s_superfood_for_cats_adult_monoprotein_com_coelho",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "1801614_4839195",
     "n": "Purizon Single Meat Frango com flor de camomila ração para gatos",
     "b": "Purizon",
@@ -19155,97 +19499,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/purizon/single_meat/1801614?activeVariant=1801614.1",
     "r": "Zooplus",
     "fid": "purizon_purizon_single_meat_frango_com_flor_de_camomila_ra_o_para_gatos",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "1385402_4125376",
-    "n": "Hill's Science Plan Sterilised Kitten <1 com frango",
-    "b": "Hill's Science Plan",
-    "p": 37.99,
-    "pkg": 12.66,
-    "fi": "Farinha de frango e peru (frango 29%; total de aves 45%)",
-    "fresh": false,
-    "meat_pct": 45,
-    "k": true,
-    "st": true,
-    "t": "Classificado",
-    "s": -12,
-    "vr": -0.95,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 38.5,
-    "fat": 21.7,
-    "fib": 1.8,
-    "ash": 7.6,
-    "carb": 22.4,
-    "cb": "15-25% (Moderado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 15,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.5%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (21.7%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (22.4%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.6%)",
-        6
-      ],
-      [
-        "Magnésio alto (0.11%)",
-        -24
-      ],
-      [
-        "Rácio Ca:P ideal (1.18)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_gatinhos/1385402?activeVariant=1385402.1",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_sterilised_kitten_1_com_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -21920,180 +22173,6 @@
     "conf": false
   },
   {
-    "id": "492165_2772109",
-    "n": "Hill's Science Plan Perfect Weight Adult 1+ frango ração para gatos",
-    "b": "Hill's Science Plan",
-    "p": 29.99,
-    "pkg": 12.0,
-    "fi": "Farinha de frango e peru (17% frango, total de aves 27%)",
-    "fresh": false,
-    "meat_pct": 27,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -18,
-    "vr": -1.5,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 37.6,
-    "fat": 12.7,
-    "fib": 8.9,
-    "ash": 6.1,
-    "carb": 26.7,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Proteína ideal (37.6%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (12.7%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (26.7%)",
-        12
-      ],
-      [
-        "Fibra excessiva (8.9%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.09%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_perfect_weight/492165?activeVariant=492165.5",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_perfect_weight_adult_1_frango_ra_o_para_gatos_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "492165_2772110",
-    "n": "Hill's Science Plan Perfect Weight Adult 1+ frango ração para gatos",
-    "b": "Hill's Science Plan",
-    "p": 68.99,
-    "pkg": 9.86,
-    "fi": "Farinha de frango e peru (17% frango, total de aves 27%)",
-    "fresh": false,
-    "meat_pct": 27,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -18,
-    "vr": -1.83,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": false,
-    "org": false,
-    "prot": 37.6,
-    "fat": 12.7,
-    "fib": 8.9,
-    "ash": 6.1,
-    "carb": 26.7,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Proteína ideal (37.6%)",
-        21
-      ],
-      [
-        "Gordura baixa/ideal (12.7%)",
-        18
-      ],
-      [
-        "Hidratos equilibrados (26.7%)",
-        12
-      ],
-      [
-        "Fibra excessiva (8.9%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.09%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.27)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_perfect_weight/492165?activeVariant=492165.6",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_perfect_weight_adult_1_frango_ra_o_para_gatos_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "580905_4765678",
     "n": "Advance Sterilized Hairball com peru",
     "b": "Affinity Advance",
@@ -22234,10 +22313,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -22423,10 +22498,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína ideal (38.0%)",
         21
       ],
@@ -22465,7 +22536,7 @@
     "pkg": 8.77,
     "fi": "Peixe do mar (45,5%, peixe branco preparado na hora* 18%, farinha de arenque 12%, salmão preparado na hora* 8%, farinha de peixe 5%, farinha de salmão 2,5%)",
     "fresh": false,
-    "meat_pct": 22,
+    "meat_pct": 17,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -23281,10 +23352,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína ideal (38.0%)",
         21
       ],
@@ -23373,10 +23440,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -26860,8 +26923,8 @@
         6
       ],
       [
-        "Magnésio moderado (0.09%)",
-        6
+        "Magnésio controlado (0.09%)",
+        9
       ],
       [
         "Rácio Ca:P ideal (1.24)",
@@ -27508,105 +27571,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/iams_gato/iams_adulto/363029?activeVariant=363029.21",
     "r": "Zooplus",
     "fid": "zoo_iams_iams_advanced_nutrition_adult_cat_com_frango_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "1866199_4947027",
-    "n": "MAC's Superfood for Cats Adult Monoprotein com coelho",
-    "b": "MAC's",
-    "p": 29.49,
-    "pkg": 19.66,
-    "fi": "Coelho (48%, constituído por 26% de farinha de carne de coelho, 22% de carne fresca de coelho)",
-    "fresh": true,
-    "meat_pct": 22,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -48,
-    "vr": -2.44,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": true,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 30.0,
-    "fat": 18.0,
-    "fib": 3.5,
-    "ash": 7.0,
-    "carb": 33.5,
-    "cb": "25-35% (Elevado)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 11,
-    "sp_cnt": 1,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Fórmula simples e limpa (11 ingr., 1 esp.)",
-        15
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "Açúcares adicionados",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (30.0%)",
-        -45
-      ],
-      [
-        "Gordura elevada (18.0%)",
-        -42
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 33.5%)",
-        -36
-      ],
-      [
-        "Fibra ideal (3.5%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (7.0%)",
-        6
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.28)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/macs/1866199?activeVariant=1866199.1",
-    "r": "Zooplus",
-    "fid": "mac_s_mac_s_superfood_for_cats_adult_monoprotein_com_coelho",
     "rec": true,
     "conf": false
   },
@@ -28369,7 +28333,7 @@
     "pkg": 8.33,
     "fi": "Concept for Life Breed Complete Care – Maine Coon Adult é um alimento completo para gatos adultos. Frango (31%, seco)",
     "fresh": false,
-    "meat_pct": 50,
+    "meat_pct": 41,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -28406,7 +28370,7 @@
         42
       ],
       [
-        "Bom teor de carne (50%)",
+        "Bom teor de carne (41%)",
         18
       ],
       [
@@ -28476,7 +28440,7 @@
     "pkg": 6.3,
     "fi": "Concept for Life Breed Complete Care – Maine Coon Adult é um alimento completo para gatos adultos. Frango (31%, seco)",
     "fresh": false,
-    "meat_pct": 50,
+    "meat_pct": 41,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -28513,7 +28477,7 @@
         42
       ],
       [
-        "Bom teor de carne (50%)",
+        "Bom teor de carne (41%)",
         18
       ],
       [
@@ -29695,6 +29659,109 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/purina_proplan/purina_proplan_senior/756640?activeVariant=756640.1",
     "r": "Zooplus",
     "fid": "zoo_pro_plan_purina_pro_plan_senior_7_longevis_rica_em_salm_o_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "1516063_6213757",
+    "n": "Feringa Adult Classic com pato",
+    "b": "Feringa",
+    "p": 17.49,
+    "pkg": 8.75,
+    "fi": "23% carne fresca de pato",
+    "fresh": true,
+    "meat_pct": 95,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -57,
+    "vr": -6.51,
+    "ir": true,
+    "ur": [],
+    "gf": true,
+    "grn": false,
+    "sug": true,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 31.0,
+    "fat": 17.0,
+    "fib": 3.0,
+    "ash": 8.0,
+    "carb": 33.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 30,
+    "sp_cnt": 3,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe fresco",
+        54
+      ],
+      [
+        "Teor elevado de carne (95%)",
+        36
+      ],
+      [
+        "Sem cereais (Grain-Free)",
+        30
+      ],
+      [
+        "1 amido/leguminosa fracionada",
+        -6
+      ],
+      [
+        "Açúcares adicionados",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (31.0%)",
+        -45
+      ],
+      [
+        "Gordura elevada (17.0%)",
+        -42
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 33.0%)",
+        -36
+      ],
+      [
+        "Fibra ideal (3.0%)",
+        6
+      ],
+      [
+        "Cinza mineral equilibrada (8.0%)",
+        6
+      ],
+      [
+        "Rácio Ca:P ideal (1.5)",
+        12
+      ],
+      [
+        "Complexidade (30 ingr., 3 esp.)",
+        -15
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/adulto/1516063?activeVariant=1516063.4",
+    "r": "Zooplus",
+    "fid": "feringa_feringa_adult_classic_com_pato",
     "rec": true,
     "conf": false
   },
@@ -35490,6 +35557,97 @@
     "conf": false
   },
   {
+    "id": "362931_2792088",
+    "n": "Hill's Science Plan Oral Care Adult 1+ frango",
+    "b": "Hill's Science Plan",
+    "p": 23.99,
+    "pkg": 15.99,
+    "fi": "Farinha de frango e peru (frango 17%, total de aves 26%)",
+    "fresh": false,
+    "meat_pct": 43,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -81,
+    "vr": -5.07,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 30.7,
+    "fat": 18.9,
+    "fib": 7.2,
+    "ash": 5.2,
+    "carb": 30.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (43%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (30.7%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (18.9%)",
+        -66
+      ],
+      [
+        "Hidratos equilibrados (30.0%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.2%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.06%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_cuidado_gato/362931?activeVariant=362931.9",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_oral_care_adult_1_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "2452426_6226975",
     "n": "Royal Canin Fussy Exigent",
     "b": "Royal Canin",
@@ -35996,6 +36154,97 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royal_canin_adultos/2452426?activeVariant=2452426.3",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_royal_canin_fussy_exigent_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "362931_2792089",
+    "n": "Hill's Science Plan Oral Care Adult 1+ frango",
+    "b": "Hill's Science Plan",
+    "p": 147.99,
+    "pkg": 10.57,
+    "fi": "Farinha de frango e peru (frango 17%, total de aves 26%)",
+    "fresh": false,
+    "meat_pct": 43,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -81,
+    "vr": -7.66,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 30.7,
+    "fat": 18.9,
+    "fib": 7.2,
+    "ash": 5.2,
+    "carb": 30.0,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 10,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (43%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (30.7%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (18.9%)",
+        -66
+      ],
+      [
+        "Hidratos equilibrados (30.0%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.2%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.06%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.22)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_cuidado_gato/362931?activeVariant=362931.11",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_oral_care_adult_1_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -38257,105 +38506,6 @@
     "conf": false
   },
   {
-    "id": "1516063_6213757",
-    "n": "Feringa Adult Classic com pato",
-    "b": "Feringa",
-    "p": 17.49,
-    "pkg": 8.75,
-    "fi": "23% carne fresca de pato",
-    "fresh": true,
-    "meat_pct": 23,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -93,
-    "vr": -10.63,
-    "ir": true,
-    "ur": [],
-    "gf": true,
-    "grn": false,
-    "sug": true,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 31.0,
-    "fat": 17.0,
-    "fib": 3.0,
-    "ash": 8.0,
-    "carb": 33.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 30,
-    "sp_cnt": 3,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe fresco",
-        54
-      ],
-      [
-        "Sem cereais (Grain-Free)",
-        30
-      ],
-      [
-        "1 amido/leguminosa fracionada",
-        -6
-      ],
-      [
-        "Açúcares adicionados",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (31.0%)",
-        -45
-      ],
-      [
-        "Gordura elevada (17.0%)",
-        -42
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 33.0%)",
-        -36
-      ],
-      [
-        "Fibra ideal (3.0%)",
-        6
-      ],
-      [
-        "Cinza mineral equilibrada (8.0%)",
-        6
-      ],
-      [
-        "Rácio Ca:P ideal (1.5)",
-        12
-      ],
-      [
-        "Complexidade (30 ingr., 3 esp.)",
-        -15
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/feringa/adulto/1516063?activeVariant=1516063.4",
-    "r": "Zooplus",
-    "fid": "feringa_feringa_adult_classic_com_pato",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "432055_4953480",
     "n": "PURINA ONE Coat & Hairball ração para gatos",
     "b": "Purina One",
@@ -38961,93 +39111,6 @@
     "conf": false
   },
   {
-    "id": "362931_2792088",
-    "n": "Hill's Science Plan Oral Care Adult 1+ frango",
-    "b": "Hill's Science Plan",
-    "p": 23.99,
-    "pkg": 15.99,
-    "fi": "Farinha de frango e peru (frango 17%, total de aves 26%)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -99,
-    "vr": -6.19,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 30.7,
-    "fat": 18.9,
-    "fib": 7.2,
-    "ash": 5.2,
-    "carb": 30.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (30.7%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (18.9%)",
-        -66
-      ],
-      [
-        "Hidratos equilibrados (30.0%)",
-        12
-      ],
-      [
-        "Fibra excessiva (7.2%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.06%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_cuidado_gato/362931?activeVariant=362931.9",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_oral_care_adult_1_frango_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "363072_3474137",
     "n": "Hill's Prescription Diet i/d Digestive Care ração para gatos",
     "b": "Hill's Prescription Diet",
@@ -39542,93 +39605,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_veterinarydiet_gato/obesidade_excesso_peso/363081?activeVariant=363081.7",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_veterinary_diet_royal_canin_veterinary_feline_satiety_weight_management_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362931_2792089",
-    "n": "Hill's Science Plan Oral Care Adult 1+ frango",
-    "b": "Hill's Science Plan",
-    "p": 147.99,
-    "pkg": 10.57,
-    "fi": "Farinha de frango e peru (frango 17%, total de aves 26%)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -99,
-    "vr": -9.37,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 30.7,
-    "fat": 18.9,
-    "fib": 7.2,
-    "ash": 5.2,
-    "carb": 30.0,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 10,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (30.7%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (18.9%)",
-        -66
-      ],
-      [
-        "Hidratos equilibrados (30.0%)",
-        12
-      ],
-      [
-        "Fibra excessiva (7.2%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.06%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.22)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_cuidado_gato/362931?activeVariant=362931.11",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_oral_care_adult_1_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -42156,7 +42132,7 @@
     "pkg": 12.79,
     "fi": "Farinha de frango e peru (frango 14%, total de aves 23%)",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 37,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -42198,10 +42174,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -42421,7 +42393,7 @@
     "pkg": 9.35,
     "fi": "Farinha de frango e peru (frango 14%, total de aves 23%)",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 37,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -42466,10 +42438,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.8%)",
         -45
       ],
@@ -42504,7 +42472,7 @@
     "pkg": 9.3,
     "fi": "Farinha de frango e peru (frango 14%, total de aves 23%)",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 37,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -42549,10 +42517,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.8%)",
         -45
       ],
@@ -42587,7 +42551,7 @@
     "pkg": 9.27,
     "fi": "Farinha de frango e peru (frango 14%, total de aves 23%)",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 37,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -42632,10 +42596,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.8%)",
         -45
       ],
@@ -42670,7 +42630,7 @@
     "pkg": 8.83,
     "fi": "Farinha de frango e peru (frango 14%, total de aves 23%)",
     "fresh": false,
-    "meat_pct": 23,
+    "meat_pct": 37,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -42712,10 +42672,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -44332,6 +44288,101 @@
     "conf": false
   },
   {
+    "id": "2069538_5433226",
+    "n": "Hill's Science Plan Hairball & Perfect Coat Adult frango",
+    "b": "Hill's Science Plan",
+    "p": 26.99,
+    "pkg": 17.99,
+    "fi": "Farinha de frango e de peru (17% frango, 26% aves totais)",
+    "fresh": false,
+    "meat_pct": 43,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -117,
+    "vr": -6.5,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": true,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 30.8,
+    "fat": 18.5,
+    "fib": 7.7,
+    "ash": 4.9,
+    "carb": 30.1,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 11,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (43%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (11 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (30.8%)",
+        -45
+      ],
+      [
+        "Gordura elevada (18.5%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (30.1%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.7%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.06%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.18)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_cuidado_gato/2069538?activeVariant=2069538.3",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_hairball_perfect_coat_adult_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "362964_1469126",
     "n": "Royal Canin Indoor Long Hair",
     "b": "Royal Canin",
@@ -44843,10 +44894,6 @@
         -60
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
@@ -45127,6 +45174,93 @@
     "conf": false
   },
   {
+    "id": "438355_2771281",
+    "n": "Hill's Science Plan Adult 1-6 Frango",
+    "b": "Hill's Science Plan",
+    "p": 20.99,
+    "pkg": 13.99,
+    "fi": "Farinha de frango e peru (frango 16%; total de aves 26%)",
+    "fresh": false,
+    "meat_pct": 42,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -123,
+    "vr": -8.79,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 31.9,
+    "fat": 19.7,
+    "fib": 1.4,
+    "ash": 5.5,
+    "carb": 33.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (42%)",
+        18
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (31.9%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (19.7%)",
+        -66
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 33.5%)",
+        -36
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.01)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_adulto_gato/438355?activeVariant=438355.15",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_adult_1_6_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "362977_1180229",
     "n": "Royal Canin Sphynx Adult",
     "b": "Royal Canin Breed",
@@ -45214,6 +45348,93 @@
     "conf": false
   },
   {
+    "id": "438355_2790728",
+    "n": "Hill's Science Plan Adult 1-6 Frango",
+    "b": "Hill's Science Plan",
+    "p": 30.49,
+    "pkg": 10.16,
+    "fi": "Farinha de frango e peru (frango 16%; total de aves 26%)",
+    "fresh": false,
+    "meat_pct": 42,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -123,
+    "vr": -12.11,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 31.9,
+    "fat": 19.7,
+    "fib": 1.4,
+    "ash": 5.5,
+    "carb": 33.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (42%)",
+        18
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (31.9%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (19.7%)",
+        -66
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 33.5%)",
+        -36
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.01)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_adulto_gato/438355?activeVariant=438355.17",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_adult_1_6_frango_dry",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "435091_4073135",
     "n": "animonda Integra Protect Adult Diabetes",
     "b": "Animonda Integra",
@@ -45297,6 +45518,93 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/integra/diabetes/435091?activeVariant=435091.6",
     "r": "Zooplus",
     "fid": "animonda_integra_animonda_integra_protect_adult_diabetes",
+    "rec": true,
+    "conf": false
+  },
+  {
+    "id": "438355_2790654",
+    "n": "Hill's Science Plan Adult 1-6 Frango",
+    "b": "Hill's Science Plan",
+    "p": 73.99,
+    "pkg": 7.4,
+    "fi": "Farinha de frango e peru (frango 16%; total de aves 26%)",
+    "fresh": false,
+    "meat_pct": 42,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -123,
+    "vr": -16.62,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": true,
+    "omg": true,
+    "org": false,
+    "prot": 31.9,
+    "fat": 19.7,
+    "fib": 1.4,
+    "ash": 5.5,
+    "carb": 33.5,
+    "cb": "25-35% (Elevado) (Est.)",
+    "simp": false,
+    "ext": false,
+    "comp_cnt": 14,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (42%)",
+        18
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (31.9%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (19.7%)",
+        -66
+      ],
+      [
+        "Hidratos moderados-altos (>32%: 33.5%)",
+        -36
+      ],
+      [
+        "Magnésio controlado (0.08%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.01)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_adulto_gato/438355?activeVariant=438355.18",
+    "r": "Zooplus",
+    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_adult_1_6_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -46317,97 +46625,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/concept_for_life_veterinary_diet_gato_racao/gastrointestinal/789163?activeVariant=789163.8",
     "r": "Zooplus",
     "fid": "concept_for_life_vet_concept_for_life_veterinary_diet_gastrointestinal_3",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "2069538_5433226",
-    "n": "Hill's Science Plan Hairball & Perfect Coat Adult frango",
-    "b": "Hill's Science Plan",
-    "p": 26.99,
-    "pkg": 17.99,
-    "fi": "Farinha de frango e de peru (17% frango, 26% aves totais)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -135,
-    "vr": -7.5,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": true,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 30.8,
-    "fat": 18.5,
-    "fib": 7.7,
-    "ash": 4.9,
-    "carb": 30.1,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 11,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (11 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (30.8%)",
-        -45
-      ],
-      [
-        "Gordura elevada (18.5%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (30.1%)",
-        12
-      ],
-      [
-        "Fibra excessiva (7.7%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.06%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.18)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_cuidado_gato/2069538?activeVariant=2069538.3",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_hairball_perfect_coat_adult_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -48766,172 +48983,6 @@
     "conf": false
   },
   {
-    "id": "438355_2771281",
-    "n": "Hill's Science Plan Adult 1-6 Frango",
-    "b": "Hill's Science Plan",
-    "p": 20.99,
-    "pkg": 13.99,
-    "fi": "Farinha de frango e peru (frango 16%; total de aves 26%)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -141,
-    "vr": -10.08,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 31.9,
-    "fat": 19.7,
-    "fib": 1.4,
-    "ash": 5.5,
-    "carb": 33.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (31.9%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (19.7%)",
-        -66
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 33.5%)",
-        -36
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.01)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_adulto_gato/438355?activeVariant=438355.15",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_adult_1_6_frango_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "438355_2790728",
-    "n": "Hill's Science Plan Adult 1-6 Frango",
-    "b": "Hill's Science Plan",
-    "p": 30.49,
-    "pkg": 10.16,
-    "fi": "Farinha de frango e peru (frango 16%; total de aves 26%)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -141,
-    "vr": -13.88,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 31.9,
-    "fat": 19.7,
-    "fib": 1.4,
-    "ash": 5.5,
-    "carb": 33.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (31.9%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (19.7%)",
-        -66
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 33.5%)",
-        -36
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.01)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_adulto_gato/438355?activeVariant=438355.17",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_adult_1_6_frango_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
     "id": "1869921_4953473",
     "n": "PURINA ONE Selective Palate bacalhau e truta ração para gatos",
     "b": "Purina One",
@@ -49110,89 +49161,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/purinaone/necessidades_especiais/1869921?activeVariant=1869921.2",
     "r": "Zooplus",
     "fid": "zoo_purina_one_purina_one_selective_palate_bacalhau_e_truta_ra_o_para_gatos_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "438355_2790654",
-    "n": "Hill's Science Plan Adult 1-6 Frango",
-    "b": "Hill's Science Plan",
-    "p": 73.99,
-    "pkg": 7.4,
-    "fi": "Farinha de frango e peru (frango 16%; total de aves 26%)",
-    "fresh": false,
-    "meat_pct": 26,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -141,
-    "vr": -19.05,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": true,
-    "omg": true,
-    "org": false,
-    "prot": 31.9,
-    "fat": 19.7,
-    "fib": 1.4,
-    "ash": 5.5,
-    "carb": 33.5,
-    "cb": "25-35% (Elevado) (Est.)",
-    "simp": false,
-    "ext": false,
-    "comp_cnt": 14,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (31.9%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (19.7%)",
-        -66
-      ],
-      [
-        "Hidratos moderados-altos (>32%: 33.5%)",
-        -36
-      ],
-      [
-        "Magnésio controlado (0.08%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.01)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_adulto_gato/438355?activeVariant=438355.18",
-    "r": "Zooplus",
-    "fid": "zoo_hill_s_science_plan_hill_s_science_plan_adult_1_6_frango_dry",
     "rec": true,
     "conf": false
   },
@@ -52822,6 +52790,97 @@
     "conf": false
   },
   {
+    "id": "362938_3034044",
+    "n": "Hill's Science Plan Light Mature Adult 7+ frango ração para gatos",
+    "b": "Hill's Science Plan",
+    "p": 65.99,
+    "pkg": 9.43,
+    "fi": "Farinha de frango e peru (16% frango, 25% aves no total)",
+    "fresh": false,
+    "meat_pct": 41,
+    "k": false,
+    "st": false,
+    "t": "Classificado",
+    "s": -165,
+    "vr": -17.5,
+    "ir": true,
+    "ur": [],
+    "gf": false,
+    "grn": true,
+    "sug": false,
+    "fr": false,
+    "cg": false,
+    "col": false,
+    "tau": false,
+    "omg": true,
+    "org": false,
+    "prot": 28.8,
+    "fat": 8.8,
+    "fib": 7.5,
+    "ash": 5.1,
+    "carb": 41.8,
+    "cb": ">35% (Muito Alto) (Est.)",
+    "simp": true,
+    "ext": false,
+    "comp_cnt": 12,
+    "sp_cnt": 2,
+    "sb": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (41%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (12 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (28.8%)",
+        -45
+      ],
+      [
+        "Gordura fora do limite seguro (8.8%)",
+        -66
+      ],
+      [
+        "Excesso de amido/hidratos (>35%: 41.8%)",
+        -72
+      ],
+      [
+        "Fibra excessiva (7.5%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.07%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.3)",
+        12
+      ]
+    ],
+    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_senior_gato/362938?activeVariant=362938.7",
+    "r": "Zooplus",
+    "fid": "hill_s_science_plan_hill_s_science_plan_light_mature_adult_7_frango_ra_o_para_gatos",
+    "rec": true,
+    "conf": false
+  },
+  {
     "id": "363075_1849875",
     "n": "Hill's Prescription Diet s/d Urinary Care com frango",
     "b": "Hill's Prescription Diet",
@@ -55043,7 +55102,7 @@
     "pkg": 10.66,
     "fi": "Farinha de frango e peru (frango 15%, total de aves 24%)",
     "fresh": false,
-    "meat_pct": 24,
+    "meat_pct": 39,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -55209,7 +55268,7 @@
     "pkg": 9.1,
     "fi": "Farinha de frango e peru (frango 15%, total de aves 24%)",
     "fresh": false,
-    "meat_pct": 24,
+    "meat_pct": 39,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -56463,93 +56522,6 @@
     "u": "https://www.zooplus.pt/shop/gato/racao_gato/royalcanin_feline/royalcanin_feline_breed/362972?activeVariant=362972.9",
     "r": "Zooplus",
     "fid": "zoo_royal_canin_breed_royal_canin_persian_adult_dry",
-    "rec": true,
-    "conf": false
-  },
-  {
-    "id": "362938_3034044",
-    "n": "Hill's Science Plan Light Mature Adult 7+ frango ração para gatos",
-    "b": "Hill's Science Plan",
-    "p": 65.99,
-    "pkg": 9.43,
-    "fi": "Farinha de frango e peru (16% frango, 25% aves no total)",
-    "fresh": false,
-    "meat_pct": 25,
-    "k": false,
-    "st": false,
-    "t": "Classificado",
-    "s": -183,
-    "vr": -19.41,
-    "ir": true,
-    "ur": [],
-    "gf": false,
-    "grn": true,
-    "sug": false,
-    "fr": false,
-    "cg": false,
-    "col": false,
-    "tau": false,
-    "omg": true,
-    "org": false,
-    "prot": 28.8,
-    "fat": 8.8,
-    "fib": 7.5,
-    "ash": 5.1,
-    "carb": 41.8,
-    "cb": ">35% (Muito Alto) (Est.)",
-    "simp": true,
-    "ext": false,
-    "comp_cnt": 12,
-    "sp_cnt": 2,
-    "sb": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (12 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (28.8%)",
-        -45
-      ],
-      [
-        "Gordura fora do limite seguro (8.8%)",
-        -66
-      ],
-      [
-        "Excesso de amido/hidratos (>35%: 41.8%)",
-        -72
-      ],
-      [
-        "Fibra excessiva (7.5%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.07%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.3)",
-        12
-      ]
-    ],
-    "u": "https://www.zooplus.pt/shop/gato/racao_gato/hills_scienceplan_gato/hills_senior_gato/362938?activeVariant=362938.7",
-    "r": "Zooplus",
-    "fid": "hill_s_science_plan_hill_s_science_plan_light_mature_adult_7_frango_ra_o_para_gatos",
     "rec": true,
     "conf": false
   },
@@ -59135,7 +59107,7 @@
     "pkg": 5.81,
     "fi": "Carne de aves (fresca, 20%)",
     "fresh": true,
-    "meat_pct": null,
+    "meat_pct": 5,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -60195,7 +60167,7 @@
     "pkg": 5.53,
     "fi": "cereais* (42% milho integral*)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 25,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -60244,10 +60216,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína moderada (<36%: 35.0%)",
         -18
       ],
@@ -60282,7 +60250,7 @@
     "pkg": 4.4,
     "fi": "cereais* (42% milho integral*)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 25,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -60328,10 +60296,6 @@
       ],
       [
         "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -60460,7 +60424,7 @@
     "pkg": 3.53,
     "fi": "cereais* (42% milho integral*)",
     "fresh": false,
-    "meat_pct": null,
+    "meat_pct": 25,
     "k": false,
     "st": true,
     "t": "Classificado",
@@ -60506,10 +60470,6 @@
       ],
       [
         "Taurina declarada",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -64300,7 +64260,7 @@
     "pkg": 11.83,
     "fi": "Trinca de arroz",
     "fresh": false,
-    "meat_pct": 24,
+    "meat_pct": 39,
     "k": false,
     "st": false,
     "t": "Classificado",
@@ -68605,10 +68565,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.9%)",
         -45
       ],
@@ -68787,10 +68743,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.9%)",
         -45
       ],
@@ -68878,10 +68830,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.9%)",
         -45
       ],
@@ -68966,10 +68914,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -69499,10 +69443,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (31.8%)",
         -45
       ],
@@ -69864,10 +69804,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [

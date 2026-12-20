@@ -429,6 +429,22 @@ def calculate_shared_score_for_formulation(formulation_id: str,
         'has_carrageenan': full.get('has_carrageenan'),
         'has_taurine': full.get('has_taurine'),
         'has_marine_omega': full.get('has_marine_omega'),
+        'has_cassia_gum': full.get('has_cassia_gum'),
+        'is_gum_free': full.get('is_gum_free'),
+        'has_prebiotics': full.get('has_prebiotics'),
+        'has_probiotics': full.get('has_probiotics'),
+        'has_urinary_support': full.get('has_urinary_support'),
+        'has_raw_flag': full.get('has_raw_flag'),
+        'has_allium': full.get('has_allium'),
+        'species_count': full.get('species_count'),
+        'is_monoproteic': full.get('is_monoproteic'),
+        'energy_kcal_100g': full.get('energy_kcal_100g'),
+        'score_breakdown': full.get('score_breakdown'),
+        'score_min': full.get('score_min'),
+        'score_max': full.get('score_max'),
+        'is_multipack': full.get('is_multipack'),
+        'recipe_count': full.get('recipe_count'),
+        'recipe_scores': full.get('recipe_scores'),
         'carb_band': full.get('carb_band'),
         'carbs': full.get('carbs') if f_cat == 'dry' else full.get('nutrition_parsed', {}).get('carbs_dmb'),
         'protein': full.get('protein'),
@@ -516,6 +532,41 @@ def attach_shared_assessment(products: List[Dict[str, Any]],
                 p['tau'] = assessment['has_taurine']
             if assessment.get('has_marine_omega') is not None:
                 p['omg'] = assessment['has_marine_omega']
+            if assessment.get('has_cassia_gum') is not None:
+                p['cass'] = assessment['has_cassia_gum']
+            if assessment.get('is_gum_free') is not None:
+                p['gf_gum'] = assessment['is_gum_free']
+            if assessment.get('has_prebiotics') is not None:
+                p['pre'] = assessment['has_prebiotics']
+            if assessment.get('has_probiotics') is not None:
+                p['pro'] = assessment['has_probiotics']
+            if assessment.get('has_urinary_support') is not None:
+                p['uri'] = assessment['has_urinary_support']
+            if assessment.get('has_raw_flag') is not None:
+                p['raw'] = assessment['has_raw_flag']
+            if assessment.get('has_allium') is not None:
+                p['all'] = assessment['has_allium']
+            if assessment.get('species_count') is not None:
+                p['sp'] = assessment['species_count']
+            if assessment.get('is_monoproteic') is not None:
+                p['mono'] = assessment['is_monoproteic']
+            if assessment.get('energy_kcal_100g') is not None:
+                p['kcal'] = assessment['energy_kcal_100g']
+            if assessment.get('score_breakdown') is not None:
+                p['sb'] = assessment['score_breakdown']
+            if assessment.get('score_min') is not None:
+                p['smin'] = assessment['score_min']
+            if assessment.get('score_max') is not None:
+                p['smax'] = assessment['score_max']
+            if assessment.get('is_multipack') is not None:
+                p['mp'] = assessment['is_multipack']
+            if assessment.get('recipe_count') is not None:
+                p['rc'] = assessment['recipe_count']
+            if assessment.get('is_multipack') and assessment.get('recipe_scores'):
+                p['rs'] = [
+                    {'n': r['name'], 's': r['score'], 'm': r['meat_pct'], 'sp': r['species_count'], 'sb': r['score_breakdown']}
+                    for r in assessment['recipe_scores']
+                ]
             if assessment.get('protein') is not None:
                 p['prot'] = assessment['protein']
             if assessment.get('fat') is not None:
@@ -553,6 +604,38 @@ def attach_shared_assessment(products: List[Dict[str, Any]],
                 p['has_taurine'] = assessment['has_taurine']
             if assessment.get('has_marine_omega') is not None:
                 p['has_marine_omega'] = assessment['has_marine_omega']
+            if assessment.get('has_cassia_gum') is not None:
+                p['has_cassia_gum'] = assessment['has_cassia_gum']
+            if assessment.get('is_gum_free') is not None:
+                p['is_gum_free'] = assessment['is_gum_free']
+            if assessment.get('has_prebiotics') is not None:
+                p['has_prebiotics'] = assessment['has_prebiotics']
+            if assessment.get('has_probiotics') is not None:
+                p['has_probiotics'] = assessment['has_probiotics']
+            if assessment.get('has_urinary_support') is not None:
+                p['has_urinary_support'] = assessment['has_urinary_support']
+            if assessment.get('has_raw_flag') is not None:
+                p['has_raw_flag'] = assessment['has_raw_flag']
+            if assessment.get('has_allium') is not None:
+                p['has_allium'] = assessment['has_allium']
+            if assessment.get('species_count') is not None:
+                p['species_count'] = assessment['species_count']
+            if assessment.get('is_monoproteic') is not None:
+                p['is_monoproteic'] = assessment['is_monoproteic']
+            if assessment.get('energy_kcal_100g') is not None:
+                p['energy_kcal_100g'] = assessment['energy_kcal_100g']
+            if assessment.get('score_breakdown') is not None:
+                p['score_breakdown'] = assessment['score_breakdown']
+            if assessment.get('score_min') is not None:
+                p['score_min'] = assessment['score_min']
+            if assessment.get('score_max') is not None:
+                p['score_max'] = assessment['score_max']
+            if assessment.get('is_multipack') is not None:
+                p['is_multipack'] = assessment['is_multipack']
+            if assessment.get('recipe_count') is not None:
+                p['recipe_count'] = assessment['recipe_count']
+            if assessment.get('recipe_scores') is not None:
+                p['recipe_scores'] = assessment['recipe_scores']
             if assessment.get('protein') is not None:
                 p['protein'] = assessment['protein']
             if assessment.get('fat') is not None:

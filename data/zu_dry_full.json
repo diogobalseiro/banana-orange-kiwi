@@ -60,6 +60,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -80,7 +83,7 @@
     "value_ratio": 28.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.786347+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.256317+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -216,6 +219,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.27
@@ -236,7 +242,7 @@
     "value_ratio": 19.47,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.786643+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.256627+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -376,6 +382,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -396,7 +405,7 @@
     "value_ratio": 22.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.786787+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.256786+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -523,6 +532,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -543,7 +555,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.786959+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.256959+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -680,6 +692,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -700,7 +715,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.787117+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.257127+00:00",
     "ingredients": "Carne fresca de javali (20%), borrego desidratado (18%), carne desidratada de porco (15%), batata, ervilha, gordura de aves, óleo de salmão, maçã fresca, arando.",
     "nutrition_raw": "Proteína bruta: 36.0%, Gordura bruta: 16.0%, Fibra bruta: 2.5%, Cinza bruta: 8.0%",
     "classification": "complete",
@@ -838,6 +853,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 43.5,
       "fat_dmb": 14.1,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 31.5,
       "carbs_dmb": 34.2,
       "ca_p_ratio": null
@@ -861,7 +879,7 @@
     "protein": 40.0,
     "fat": 13.0,
     "carbs": 31.5,
-    "meat_pct": 55,
+    "meat_pct": 50,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -879,16 +897,12 @@
         54
       ],
       [
-        "Bom teor de carne (55%)",
+        "Bom teor de carne (50%)",
         18
       ],
       [
         "Cereais integrais de melhor digestibilidade",
         -24
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
@@ -918,7 +932,7 @@
     "fiber": 1.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.787285+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.257298+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -994,6 +1008,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 43.5,
       "fat_dmb": 14.1,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 31.5,
       "carbs_dmb": 34.2,
       "ca_p_ratio": null
@@ -1017,7 +1034,7 @@
     "protein": 40.0,
     "fat": 13.0,
     "carbs": 31.5,
-    "meat_pct": 55,
+    "meat_pct": 50,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -1035,16 +1052,12 @@
         54
       ],
       [
-        "Bom teor de carne (55%)",
+        "Bom teor de carne (50%)",
         18
       ],
       [
         "Cereais integrais de melhor digestibilidade",
         -24
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
@@ -1074,7 +1087,7 @@
     "fiber": 1.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.787461+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.257472+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -1150,6 +1163,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.27
@@ -1170,7 +1186,7 @@
     "value_ratio": 8.8,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.787720+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.257739+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1314,6 +1330,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -1334,7 +1353,7 @@
     "value_ratio": 18.46,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.787888+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.257897+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1470,6 +1489,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -1490,7 +1512,7 @@
     "value_ratio": 12.37,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.788045+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.258055+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1626,6 +1648,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -1646,7 +1671,7 @@
     "value_ratio": 11.83,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.788159+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.258181+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1782,6 +1807,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -1802,7 +1830,7 @@
     "value_ratio": 10.91,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.788323+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.258332+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -1938,6 +1966,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -1958,7 +1989,7 @@
     "value_ratio": 13.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.788601+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.258601+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2086,6 +2117,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 41.3,
       "fat_dmb": 13.0,
+      "calcium_dmb": 1.85,
+      "phosphorus_dmb": 1.2,
+      "magnesium_dmb": null,
       "carbs_nfe": 30.5,
       "carbs_dmb": 33.2,
       "ca_p_ratio": 1.55
@@ -2114,7 +2148,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.788762+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.258771+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2152,10 +2186,6 @@
       [
         "Amidos/proteínas vegetais fracionadas",
         -42
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
       ],
       [
         "Suporte urinário (esterilizados)",
@@ -2246,6 +2276,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 41.1,
       "fat_dmb": 20.0,
+      "calcium_dmb": 1.33,
+      "phosphorus_dmb": 1.0,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 23.0,
       "carbs_dmb": 25.6,
       "ca_p_ratio": 1.33
@@ -2338,7 +2371,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.788925+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.258933+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2414,6 +2447,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 41.1,
       "fat_dmb": 20.0,
+      "calcium_dmb": 2.11,
+      "phosphorus_dmb": 1.44,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 23.0,
       "carbs_dmb": 25.6,
       "ca_p_ratio": 1.46
@@ -2437,7 +2473,7 @@
     "protein": 37.0,
     "fat": 18.0,
     "carbs": 23.0,
-    "meat_pct": 47,
+    "meat_pct": 42,
     "has_grains": false,
     "has_sugar": false,
     "has_organs": true,
@@ -2455,7 +2491,7 @@
         54
       ],
       [
-        "Bom teor de carne (47%)",
+        "Bom teor de carne (42%)",
         18
       ],
       [
@@ -2510,7 +2546,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.789089+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.259105+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2586,6 +2622,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -2606,7 +2645,7 @@
     "value_ratio": 6.58,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.789245+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.259267+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -2738,6 +2777,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 41.1,
       "fat_dmb": 20.0,
+      "calcium_dmb": 2.11,
+      "phosphorus_dmb": 1.44,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 23.0,
       "carbs_dmb": 25.6,
       "ca_p_ratio": 1.46
@@ -2761,7 +2803,7 @@
     "protein": 37.0,
     "fat": 18.0,
     "carbs": 23.0,
-    "meat_pct": 47,
+    "meat_pct": 42,
     "has_grains": false,
     "has_sugar": false,
     "has_organs": true,
@@ -2779,7 +2821,7 @@
         54
       ],
       [
-        "Bom teor de carne (47%)",
+        "Bom teor de carne (42%)",
         18
       ],
       [
@@ -2834,7 +2876,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.789430+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.259449+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -2910,6 +2952,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 41.1,
       "fat_dmb": 15.6,
+      "calcium_dmb": 1.56,
+      "phosphorus_dmb": 1.11,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 24.0,
       "carbs_dmb": 26.7,
       "ca_p_ratio": 1.4
@@ -2933,7 +2978,7 @@
     "protein": 37.0,
     "fat": 14.0,
     "carbs": 24.0,
-    "meat_pct": 53,
+    "meat_pct": 48,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
@@ -2951,7 +2996,7 @@
         54
       ],
       [
-        "Bom teor de carne (53%)",
+        "Bom teor de carne (48%)",
         18
       ],
       [
@@ -3002,7 +3047,7 @@
     "fiber": 6.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.789594+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.259620+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -3078,6 +3123,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -3158,7 +3206,7 @@
     "fiber": 2.5,
     "ash": 7.7,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.789758+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.259785+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -3234,6 +3282,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -3254,7 +3305,7 @@
     "value_ratio": 10.68,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.789987+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.260017+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3382,6 +3433,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -3402,7 +3456,7 @@
     "value_ratio": 8.18,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.790141+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.260182+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3530,6 +3584,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -3550,7 +3607,7 @@
     "value_ratio": 7.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.790308+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.260349+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3678,6 +3735,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -3698,7 +3758,7 @@
     "value_ratio": 7.72,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.790483+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.260526+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3826,6 +3886,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -3846,7 +3909,7 @@
     "value_ratio": 6.45,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.790652+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.260709+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -3986,6 +4049,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4006,7 +4072,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.791156+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.261209+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4134,6 +4200,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4154,7 +4223,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.791611+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.261658+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4282,6 +4351,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4302,7 +4374,7 @@
     "value_ratio": 5.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.791778+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.261824+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4430,6 +4502,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4450,7 +4525,7 @@
     "value_ratio": 8.14,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.791943+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.261988+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4582,6 +4657,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4602,7 +4680,7 @@
     "value_ratio": 14.13,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.792080+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.262132+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4738,6 +4816,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4758,7 +4839,7 @@
     "value_ratio": 8.63,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.792363+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.262425+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4894,6 +4975,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -4914,7 +4998,7 @@
     "value_ratio": 7.76,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.792516+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.262569+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -4960,6 +5044,10 @@
       [
         "Cereais integrais de melhor digestibilidade",
         -24
+      ],
+      [
+        "Suporte urinário (esterilizados)",
+        9
       ],
       [
         "Proteína moderada (<36%: 35.0%)",
@@ -5046,6 +5134,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -5118,7 +5209,7 @@
     "fiber": 5.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.792704+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.262750+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -5194,6 +5285,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -5270,7 +5364,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.792941+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.262977+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -5346,6 +5440,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 41.1,
       "fat_dmb": 20.0,
+      "calcium_dmb": 1.78,
+      "phosphorus_dmb": 1.33,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 23.0,
       "carbs_dmb": 25.6,
       "ca_p_ratio": 1.33
@@ -5369,7 +5466,7 @@
     "protein": 37.0,
     "fat": 18.0,
     "carbs": 23.0,
-    "meat_pct": 79,
+    "meat_pct": 67,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
@@ -5387,7 +5484,7 @@
         54
       ],
       [
-        "Teor elevado de carne (79%)",
+        "Teor elevado de carne (67%)",
         36
       ],
       [
@@ -5442,7 +5539,7 @@
     "fiber": 3.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.793197+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.263238+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -5518,6 +5615,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -5538,7 +5638,7 @@
     "value_ratio": 5.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.793462+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.263504+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5580,10 +5680,6 @@
       [
         "Contém cereais baratos (trigo/milho)",
         -75
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Proteína ideal (37.0%)",
@@ -5670,6 +5766,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -5690,7 +5789,7 @@
     "value_ratio": 5.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.793596+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.263641+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5818,6 +5917,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -5838,7 +5940,7 @@
     "value_ratio": 4.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.793776+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.263820+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -5966,6 +6068,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -5986,7 +6091,7 @@
     "value_ratio": 4.01,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.793912+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.263955+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6114,6 +6219,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -6134,7 +6242,7 @@
     "value_ratio": 3.97,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.794081+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.264130+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6202,6 +6310,169 @@
     "ash": 7.0
   },
   {
+    "pid": "8045059",
+    "name": "Ração para Gato Júnior Frango Hill's Science Plan",
+    "brand": "Hill's Science Plan",
+    "price": 23.12,
+    "unit_price_kg": 15.41,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
+    "retailer": "ZU",
+    "ingredients": "Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose",
+    "nutrition_raw": "Constituintes Analíticos: Proteína 38,6%, Teor de gordura 23,5%, DHA 0,15%, Fibra bruta 1,5%, Cinza bruta 7,3%, Cálcio 1,3%, Fósforo 1,0%, Sódio 0,48%, Potássio 0,83%, Magnésio 0,10%; por kg: Vitamina A 9390UI, Vitamina D3 798UI, Vitamina E 600mg, Vitamina C 90mg, Betacaroteno 1,5mg.",
+    "description": "Caraterísticas\nDescrição:\nHill's Science Plan alimento para gatinho frango é um alimento completo para gatinhos com 3 semanas até 12 meses de idade e para gatas gestantes e lactantes.",
+    "is_reconciled": true,
+    "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Ingredientes: Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 38,6%, Teor de gordura 23,5%, DHA 0,15%, Fibra bruta 1,5%, Cinza bruta 7,3%, Cálcio 1,3%, Fósforo 1,0%, Sódio 0,48%, Potássio 0,83%, Magnésio 0,10%; por kg: Vitamina A 9390UI, Vitamina D3 798UI, Vitamina E 600mg, Vitamina C 90mg, Betacaroteno 1,5mg.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 38.6,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 23.5,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.3,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.5,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.3,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.0,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": 0.1,
+        "status": "valid"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.3
+    },
+    "score": 45,
+    "tier": "Classificado",
+    "is_kitten": true,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Proteína de frango e peru desidratada (frango 29%; total aves 45%)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": 2.92,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 38.6,
+    "fat": 23.5,
+    "carbs": 21.1,
+    "meat_pct": 74,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 10,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (74%)",
+        36
+      ],
+      [
+        "Fórmula simples e limpa (10 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.6%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (23.5%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (21.1%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.3%)",
+        6
+      ],
+      [
+        "Magnésio controlado (0.1%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.3)",
+        12
+      ]
+    ],
+    "fiber": 1.5,
+    "ash": 7.3,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.264309+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8045059",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
+  },
+  {
     "pid": "5451670",
     "name": "Ração Para Gato Adulto Esterilizado Salmão Affinity Advance",
     "brand": "Advance",
@@ -6261,6 +6532,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -6281,7 +6555,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.794260+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.264581+00:00",
     "ingredients": "Salmão (18%), proteínas de milho, milho, proteínas desidratadas de salmão, proteínas de trigo, cevada (8%), fibra de ervilha, proteínas animais hidrolisadas, polpa de beterraba",
     "nutrition_raw": "Proteína: 37.0%, Gordura: 12.0%, Fibra bruta: 4.5%, Cinza bruta: 7.0%, Fósforo: 0.8%",
     "classification": "complete",
@@ -6411,6 +6685,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -6431,7 +6708,7 @@
     "value_ratio": 3.44,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.794397+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.264717+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6555,6 +6832,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -6575,7 +6855,7 @@
     "value_ratio": 4.25,
     "carb_band": "<=15% (Baixo / Ideal) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.794568+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.264891+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -6701,6 +6981,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 41.3,
       "fat_dmb": 21.7,
+      "calcium_dmb": 1.85,
+      "phosphorus_dmb": 1.2,
+      "magnesium_dmb": null,
       "carbs_nfe": 23.5,
       "carbs_dmb": 25.5,
       "ca_p_ratio": 1.55
@@ -6729,7 +7012,7 @@
     "has_sugar": false,
     "has_organs": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.794998+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.265044+00:00",
     "ingredients": "Frango 70% (frango desidratado 35%, frango fresco 25%, gordura de frango 8%, caldo de galinha 2%), aveia, amido de batata, salmão fresco (3%), polpa de beterraba, fibra vegetal, linhaça em pó, minerais, vitaminas, algas marinhas, mananoligossacarídeos, frutoligossacarídeos, arando, extrato de Yucca Schidigera.",
     "nutrition_raw": "Constituintes analíticos: Proteína bruta 38%, Matéria Gorda Bruta 20,0%, Cinzas 7%, Fibra bruta 3,5%, Humidade 8%, Cálcio 1,7%, Fósforo 1,1%",
     "classification": "complete",
@@ -6795,166 +7078,6 @@
     "ash": 7.0
   },
   {
-    "pid": "8045059",
-    "name": "Ração para Gato Júnior Frango Hill's Science Plan",
-    "brand": "Hill's Science Plan",
-    "price": 23.12,
-    "unit_price_kg": 15.41,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-frango-hill-s-science-plan-8045059",
-    "retailer": "ZU",
-    "ingredients": "Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose",
-    "nutrition_raw": "Constituintes Analíticos: Proteína 38,6%, Teor de gordura 23,5%, DHA 0,15%, Fibra bruta 1,5%, Cinza bruta 7,3%, Cálcio 1,3%, Fósforo 1,0%, Sódio 0,48%, Potássio 0,83%, Magnésio 0,10%; por kg: Vitamina A 9390UI, Vitamina D3 798UI, Vitamina E 600mg, Vitamina C 90mg, Betacaroteno 1,5mg.",
-    "description": "Caraterísticas\nDescrição:\nHill's Science Plan alimento para gatinho frango é um alimento completo para gatinhos com 3 semanas até 12 meses de idade e para gatas gestantes e lactantes.",
-    "is_reconciled": true,
-    "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Ingredientes: Proteína de frango e peru desidratada (frango 29%; total aves 45%), milho, gordura animal, hidrolisado proteico animal, substâncias minerais, óleo de peixe (1,3%), polpa de beterraba desidratada, sementes de linho, óleo vegetal, celulose.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 38,6%, Teor de gordura 23,5%, DHA 0,15%, Fibra bruta 1,5%, Cinza bruta 7,3%, Cálcio 1,3%, Fósforo 1,0%, Sódio 0,48%, Potássio 0,83%, Magnésio 0,10%; por kg: Vitamina A 9390UI, Vitamina D3 798UI, Vitamina E 600mg, Vitamina C 90mg, Betacaroteno 1,5mg.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 38.6,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 23.5,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.3,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.5,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.3,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.0,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": 0.1,
-        "status": "valid"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.3
-    },
-    "score": 27,
-    "tier": "Classificado",
-    "is_kitten": true,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Proteína de frango e peru desidratada (frango 29%; total aves 45%)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": 1.75,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 38.6,
-    "fat": 23.5,
-    "carbs": 21.1,
-    "meat_pct": 45,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 10,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Fórmula simples e limpa (10 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.6%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (23.5%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (21.1%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.3%)",
-        6
-      ],
-      [
-        "Magnésio controlado (0.1%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.3)",
-        12
-      ]
-    ],
-    "fiber": 1.5,
-    "ash": 7.3,
-    "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.794741+00:00",
-    "classification": "Completo",
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "8045059",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_frango_hill_s_science_plan",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    }
-  },
-  {
     "pid": "7075554",
     "name": "Ração para Gato Adulto Esterilizado Savoury Duo Pato e Fígado Purina Pro Plan",
     "brand": "Purina Pro Plan",
@@ -7015,6 +7138,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -7091,7 +7217,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.795175+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.265215+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -7167,6 +7293,9 @@
       "dm_pct": 93.0,
       "protein_dmb": 36.6,
       "fat_dmb": 18.3,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 31.6,
       "carbs_dmb": 34.0,
       "ca_p_ratio": null
@@ -7239,7 +7368,7 @@
     "fiber": 2.0,
     "ash": 8.4,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.795392+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.265425+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -7315,6 +7444,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -7335,7 +7467,7 @@
     "value_ratio": 3.38,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.795550+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.265584+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7377,10 +7509,6 @@
       [
         "Contém cereais",
         -45
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
       ],
       [
         "Proteína excelente (40.0%)",
@@ -7467,6 +7595,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.18
@@ -7487,7 +7618,7 @@
     "value_ratio": 2.46,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.795692+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.265730+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7619,6 +7750,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.18
@@ -7639,7 +7773,7 @@
     "value_ratio": 1.32,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.795829+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.265865+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7771,6 +7905,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -7791,7 +7928,7 @@
     "value_ratio": 1.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.795968+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.266000+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -7931,6 +8068,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -8007,7 +8147,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.796148+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.266184+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -8083,6 +8223,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 39.2,
       "fat_dmb": 12.7,
+      "calcium_dmb": 1.17,
+      "phosphorus_dmb": 1.06,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 31.3,
       "carbs_dmb": 33.1,
       "ca_p_ratio": 1.11
@@ -8103,7 +8246,7 @@
     "value_ratio": 0.75,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.796383+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.266411+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8251,6 +8394,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 37.8,
       "fat_dmb": 17.8,
+      "calcium_dmb": 2.0,
+      "phosphorus_dmb": 1.33,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 28.0,
       "carbs_dmb": 31.1,
       "ca_p_ratio": 1.5
@@ -8274,7 +8420,7 @@
     "protein": 34.0,
     "fat": 16.0,
     "carbs": 28.0,
-    "meat_pct": 52,
+    "meat_pct": 45,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
@@ -8292,7 +8438,7 @@
         54
       ],
       [
-        "Bom teor de carne (52%)",
+        "Bom teor de carne (45%)",
         18
       ],
       [
@@ -8351,7 +8497,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.796719+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.266754+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -8427,6 +8573,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 37.8,
       "fat_dmb": 17.8,
+      "calcium_dmb": 2.0,
+      "phosphorus_dmb": 1.33,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 28.0,
       "carbs_dmb": 31.1,
       "ca_p_ratio": 1.5
@@ -8450,7 +8599,7 @@
     "protein": 34.0,
     "fat": 16.0,
     "carbs": 28.0,
-    "meat_pct": 52,
+    "meat_pct": 45,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
@@ -8468,7 +8617,7 @@
         54
       ],
       [
-        "Bom teor de carne (52%)",
+        "Bom teor de carne (45%)",
         18
       ],
       [
@@ -8527,7 +8676,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.796908+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.266943+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -8603,6 +8752,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -8623,7 +8775,7 @@
     "value_ratio": 0.44,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.797090+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.267130+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8755,6 +8907,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 39.2,
       "fat_dmb": 12.7,
+      "calcium_dmb": 1.17,
+      "phosphorus_dmb": 1.06,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 31.3,
       "carbs_dmb": 33.1,
       "ca_p_ratio": 1.11
@@ -8775,7 +8930,7 @@
     "value_ratio": 0.38,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.797348+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.267382+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -8923,6 +9078,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -8943,7 +9101,7 @@
     "value_ratio": 0.36,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.797691+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.267718+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9015,6 +9173,170 @@
     "ash": 6.4
   },
   {
+    "pid": "8045065",
+    "name": "Ração para Gato Júnior Esterilizado Frango Hill's Science Plan",
+    "brand": "Hill's Science Plan",
+    "price": 27.36,
+    "unit_price_kg": null,
+    "pack_size": "",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065",
+    "retailer": "ZU",
+    "body_html": "",
+    "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
+    "is_reconciled": true,
+    "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Composição Farinha de frango e peru (frango 29%; total de aves 45%), milho, gorduras animais, polpa de beterraba desidratada, minerais, hidrolisado proteico, óleo de peixe (1,5%), óleo de soja, linhaça, celulose, bagaço de aveia, vitaminas, fruto-oligossacarídeos, taurina, oligoelementos e betacaroteno. Com antioxidante natural (tocoferóis mistos). Aditivos Aditivos nutricionais: Vitamina A (8.898 UI/kg), Vitamina D3 (713 UI/kg), Vitamina E (600 mg/kg), Vitamina C (106 mg/kg), ferro (63,6 mg/kg), iodo (1,6 mg/kg), cobre (6,3 mg/kg), manganês (6,6 mg/kg), zinco (111 mg/kg), selénio (0,1 mg/kg). Com antioxidante natural.",
+    "raw_nutrition_raw": "Proteína: 38.5%; Gordura: 21.7%; Fibra: 1.8%; Cinza: 7.6%; Cálcio: 1.3%; Fósforo: 1.1%; Magnésio: 0.11%; Potássio: 0.97%; Sódio: 0.47%; EPA / DHA: 0.16%",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 38.5,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 21.7,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 7.6,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 1.8,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 1.3,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 1.1,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": 0.11,
+        "status": "valid"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.18
+    },
+    "score": 6,
+    "tier": "Classificado",
+    "is_kitten": true,
+    "is_sterilised": true,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Farinha de frango e peru (frango 29%; total de aves 45%)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": false,
+    "has_colorants": false,
+    "has_taurine": true,
+    "has_marine_omega": true,
+    "value_ratio": null,
+    "carb_band": "15-25% (Moderado) (Est.)",
+    "raw_classification": "complete",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.267968+00:00",
+    "ingredients": "Farinha de frango e peru (frango 29%; total de aves 45%), milho, gorduras animais, polpa de beterraba desidratada, minerais, hidrolisado proteico, óleo de peixe (1,5%), óleo de soja, linhaça, celulose, bagaço de aveia, vitaminas, fruto-oligossacarídeos, taurina, oligoelementos e betacaroteno. Com antioxidante natural (tocoferóis mistos). Aditivos Aditivos nutricionais: Vitamina A (8.898 UI/kg), Vitamina D3 (713 UI/kg), Vitamina E (600 mg/kg), Vitamina C (106 mg/kg), ferro (63,6 mg/kg), iodo (1,6 mg/kg), cobre (6,3 mg/kg), manganês (6,6 mg/kg), zinco (111 mg/kg), selénio (0,1 mg/kg). Com antioxidante natural",
+    "nutrition_raw": "Proteína: 38.5%; Gordura: 21.7%; Fibra: 1.8%; Cinza: 7.6%; Cálcio: 1.3%; Fósforo: 1.1%; Magnésio: 0.11%; Potássio: 0.97%; Sódio: 0.47%; EPA / DHA: 0.16%",
+    "classification": "complete",
+    "has_material_conflict": false,
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8045065",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    },
+    "protein": 38.5,
+    "fat": 21.7,
+    "carbs": 22.4,
+    "meat_pct": 74,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 15,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": false,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Teor elevado de carne (74%)",
+        36
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Taurina declarada",
+        9
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína ideal (38.5%)",
+        21
+      ],
+      [
+        "Gordura fora do limite seguro (21.7%)",
+        -66
+      ],
+      [
+        "Hidratos baixos (22.4%)",
+        36
+      ],
+      [
+        "Cinza mineral equilibrada (7.6%)",
+        6
+      ],
+      [
+        "Magnésio alto (0.11%)",
+        -24
+      ],
+      [
+        "Rácio Ca:P ideal (1.18)",
+        12
+      ]
+    ],
+    "fiber": 1.8,
+    "ash": 7.6
+  },
+  {
     "pid": "5451633",
     "name": "Ração para Gato Adulto Frango e Arroz Affinity Advance",
     "brand": "Advance",
@@ -9075,6 +9397,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -9095,7 +9420,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.797879+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.268134+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9227,6 +9552,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -9247,7 +9575,7 @@
     "value_ratio": null,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.798136+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.268394+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9379,6 +9707,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.29
@@ -9455,7 +9786,7 @@
     "fiber": 9.3,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.798342+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.268593+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -9531,6 +9862,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.09
@@ -9607,7 +9941,7 @@
     "fiber": 10.2,
     "ash": 5.2,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.798634+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.268881+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -9683,6 +10017,9 @@
       "dm_pct": 94.0,
       "protein_dmb": 43.6,
       "fat_dmb": 12.8,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 29.5,
       "carbs_dmb": 31.4,
       "ca_p_ratio": null
@@ -9703,7 +10040,7 @@
     "value_ratio": -0.48,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.798978+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.269219+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -9748,10 +10085,6 @@
       ],
       [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Suporte urinário (esterilizados)",
         9
       ],
       [
@@ -9839,6 +10172,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -9915,7 +10251,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.799196+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.269421+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -9991,6 +10327,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -10067,7 +10406,7 @@
     "fiber": 4.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.799422+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.269643+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10143,6 +10482,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -10219,7 +10561,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.799644+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.269865+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10295,6 +10637,9 @@
       "dm_pct": 94.0,
       "protein_dmb": 43.6,
       "fat_dmb": 12.8,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 29.5,
       "carbs_dmb": 31.4,
       "ca_p_ratio": null
@@ -10315,7 +10660,7 @@
     "value_ratio": -1.01,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.799868+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.270086+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -10447,6 +10792,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -10523,7 +10871,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.800067+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.270286+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10599,6 +10947,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -10652,10 +11003,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína excelente (41.0%)",
         36
       ],
@@ -10683,7 +11030,7 @@
     "fiber": 4.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.800291+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.270505+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10759,6 +11106,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 34.8,
       "fat_dmb": 19.6,
+      "calcium_dmb": 1.3,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": null,
       "carbs_nfe": 32.5,
       "carbs_dmb": 35.3,
       "ca_p_ratio": 1.2
@@ -10851,7 +11201,7 @@
     "fiber": 2.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.800513+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.270722+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -10927,6 +11277,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 33.7,
       "fat_dmb": 17.4,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 34.0,
       "carbs_dmb": 37.0,
       "ca_p_ratio": null
@@ -10950,7 +11303,7 @@
     "protein": 31.0,
     "fat": 16.0,
     "carbs": 34.0,
-    "meat_pct": 71,
+    "meat_pct": 66,
     "has_grains": false,
     "has_sugar": false,
     "has_organs": false,
@@ -10968,16 +11321,12 @@
         54
       ],
       [
-        "Teor elevado de carne (71%)",
+        "Teor elevado de carne (66%)",
         36
       ],
       [
         "Sem cereais (Grain-Free)",
         30
-      ],
-      [
-        "Taurina declarada",
-        9
       ],
       [
         "Proteína baixa (31.0%)",
@@ -10999,7 +11348,7 @@
     "fiber": 2.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.800737+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.270942+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11013,167 +11362,6 @@
       "source": "verified_shared_formulation",
       "is_ranked": true
     }
-  },
-  {
-    "pid": "8045065",
-    "name": "Ração para Gato Júnior Esterilizado Frango Hill's Science Plan",
-    "brand": "Hill's Science Plan",
-    "price": 27.36,
-    "unit_price_kg": null,
-    "pack_size": "",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065",
-    "retailer": "ZU",
-    "body_html": "",
-    "fetch_error": "Fetch failed for https://www.zu.pt/products/racao-para-gato-junior-esterilizado-frango-hill-s-science-plan-8045065 [status: 429]: Exhausted 4 retries: HTTP Error 429: Too Many Requests",
-    "is_reconciled": true,
-    "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Composição Farinha de frango e peru (frango 29%; total de aves 45%), milho, gorduras animais, polpa de beterraba desidratada, minerais, hidrolisado proteico, óleo de peixe (1,5%), óleo de soja, linhaça, celulose, bagaço de aveia, vitaminas, fruto-oligossacarídeos, taurina, oligoelementos e betacaroteno. Com antioxidante natural (tocoferóis mistos). Aditivos Aditivos nutricionais: Vitamina A (8.898 UI/kg), Vitamina D3 (713 UI/kg), Vitamina E (600 mg/kg), Vitamina C (106 mg/kg), ferro (63,6 mg/kg), iodo (1,6 mg/kg), cobre (6,3 mg/kg), manganês (6,6 mg/kg), zinco (111 mg/kg), selénio (0,1 mg/kg). Com antioxidante natural.",
-    "raw_nutrition_raw": "Proteína: 38.5%; Gordura: 21.7%; Fibra: 1.8%; Cinza: 7.6%; Cálcio: 1.3%; Fósforo: 1.1%; Magnésio: 0.11%; Potássio: 0.97%; Sódio: 0.47%; EPA / DHA: 0.16%",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 38.5,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 21.7,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 7.6,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 1.8,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 1.3,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 1.1,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": 0.11,
-        "status": "valid"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.18
-    },
-    "score": -12,
-    "tier": "Classificado",
-    "is_kitten": true,
-    "is_sterilised": true,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Farinha de frango e peru (frango 29%; total de aves 45%)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": false,
-    "has_colorants": false,
-    "has_taurine": true,
-    "has_marine_omega": true,
-    "value_ratio": null,
-    "carb_band": "15-25% (Moderado) (Est.)",
-    "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.800939+00:00",
-    "ingredients": "Farinha de frango e peru (frango 29%; total de aves 45%), milho, gorduras animais, polpa de beterraba desidratada, minerais, hidrolisado proteico, óleo de peixe (1,5%), óleo de soja, linhaça, celulose, bagaço de aveia, vitaminas, fruto-oligossacarídeos, taurina, oligoelementos e betacaroteno. Com antioxidante natural (tocoferóis mistos). Aditivos Aditivos nutricionais: Vitamina A (8.898 UI/kg), Vitamina D3 (713 UI/kg), Vitamina E (600 mg/kg), Vitamina C (106 mg/kg), ferro (63,6 mg/kg), iodo (1,6 mg/kg), cobre (6,3 mg/kg), manganês (6,6 mg/kg), zinco (111 mg/kg), selénio (0,1 mg/kg). Com antioxidante natural",
-    "nutrition_raw": "Proteína: 38.5%; Gordura: 21.7%; Fibra: 1.8%; Cinza: 7.6%; Cálcio: 1.3%; Fósforo: 1.1%; Magnésio: 0.11%; Potássio: 0.97%; Sódio: 0.47%; EPA / DHA: 0.16%",
-    "classification": "complete",
-    "has_material_conflict": false,
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "8045065",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "hill_s_science_plan_ra_o_para_gato_j_nior_esterilizado_frango_hill_s_science_plan",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    },
-    "protein": 38.5,
-    "fat": 21.7,
-    "carbs": 22.4,
-    "meat_pct": 45,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 15,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": false,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Bom teor de carne (45%)",
-        18
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Taurina declarada",
-        9
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína ideal (38.5%)",
-        21
-      ],
-      [
-        "Gordura fora do limite seguro (21.7%)",
-        -66
-      ],
-      [
-        "Hidratos baixos (22.4%)",
-        36
-      ],
-      [
-        "Cinza mineral equilibrada (7.6%)",
-        6
-      ],
-      [
-        "Magnésio alto (0.11%)",
-        -24
-      ],
-      [
-        "Rácio Ca:P ideal (1.18)",
-        12
-      ]
-    ],
-    "fiber": 1.8,
-    "ash": 7.6
   },
   {
     "pid": "5657107",
@@ -11236,6 +11424,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -11308,7 +11499,7 @@
     "fiber": 3.0,
     "ash": 6.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.801182+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.271142+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11384,6 +11575,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -11404,7 +11598,7 @@
     "value_ratio": -1.77,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.801528+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.271484+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -11532,6 +11726,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 44.6,
       "fat_dmb": 19.6,
+      "calcium_dmb": 1.52,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": null,
       "carbs_nfe": 24.0,
       "carbs_dmb": 26.1,
       "ca_p_ratio": 1.4
@@ -11604,7 +11801,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.801741+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.271694+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11680,6 +11877,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.15
@@ -11756,7 +11956,7 @@
     "fiber": 12.6,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.801938+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.271888+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11832,6 +12032,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.28
@@ -11912,7 +12115,7 @@
     "fiber": 8.9,
     "ash": 6.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.802236+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.272182+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -11988,6 +12191,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 41.3,
       "fat_dmb": 21.7,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 25.0,
       "carbs_dmb": 27.2,
       "ca_p_ratio": null
@@ -12011,7 +12217,7 @@
     "protein": 38.0,
     "fat": 20.0,
     "carbs": 25.0,
-    "meat_pct": 22,
+    "meat_pct": 17,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
@@ -12037,10 +12243,6 @@
         -75
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Proteína ideal (38.0%)",
         21
       ],
@@ -12064,7 +12266,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.802526+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.272474+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12140,6 +12342,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 41.3,
       "fat_dmb": 21.7,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 25.0,
       "carbs_dmb": 27.2,
       "ca_p_ratio": null
@@ -12163,7 +12368,7 @@
     "protein": 38.0,
     "fat": 20.0,
     "carbs": 25.0,
-    "meat_pct": 22,
+    "meat_pct": 17,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": true,
@@ -12189,10 +12394,6 @@
         -75
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Proteína ideal (38.0%)",
         21
       ],
@@ -12216,7 +12417,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.802731+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.272677+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12292,6 +12493,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -12312,7 +12516,7 @@
     "value_ratio": -3.53,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.802935+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.272878+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -12444,6 +12648,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 35.9,
       "fat_dmb": 13.0,
+      "calcium_dmb": 1.41,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": null,
       "carbs_nfe": 35.0,
       "carbs_dmb": 38.0,
       "ca_p_ratio": 1.3
@@ -12467,7 +12674,7 @@
     "protein": 33.0,
     "fat": 12.0,
     "carbs": 35.0,
-    "meat_pct": 36,
+    "meat_pct": null,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -12524,7 +12731,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.803152+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.273087+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12600,6 +12807,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 35.9,
       "fat_dmb": 13.0,
+      "calcium_dmb": 1.41,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": null,
       "carbs_nfe": 35.0,
       "carbs_dmb": 38.0,
       "ca_p_ratio": 1.3
@@ -12623,7 +12833,7 @@
     "protein": 33.0,
     "fat": 12.0,
     "carbs": 35.0,
-    "meat_pct": 36,
+    "meat_pct": null,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -12680,7 +12890,7 @@
     "fiber": 4.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.803361+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.273297+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12756,6 +12966,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -12832,7 +13045,7 @@
     "fiber": 1.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.803562+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.273502+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -12908,6 +13121,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 42.4,
       "fat_dmb": 11.4,
+      "calcium_dmb": 1.09,
+      "phosphorus_dmb": 0.87,
+      "magnesium_dmb": null,
       "carbs_nfe": 31.5,
       "carbs_dmb": 34.2,
       "ca_p_ratio": 1.25
@@ -12992,7 +13208,7 @@
     "fiber": 4.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.803842+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.273777+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13068,6 +13284,9 @@
       "dm_pct": 90.0,
       "protein_dmb": 37.8,
       "fat_dmb": 17.8,
+      "calcium_dmb": 2.22,
+      "phosphorus_dmb": 1.56,
+      "magnesium_dmb": 0.111,
       "carbs_nfe": 27.0,
       "carbs_dmb": 30.0,
       "ca_p_ratio": 1.43
@@ -13164,7 +13383,7 @@
     "fiber": 4.0,
     "ash": 9.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.804060+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.273992+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13240,6 +13459,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -13316,7 +13538,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.804252+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.274182+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13392,6 +13614,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -13468,7 +13693,7 @@
     "fiber": 4.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.804516+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.274435+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13544,6 +13769,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.29
@@ -13564,7 +13792,7 @@
     "value_ratio": -4.41,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.804784+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.274686+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -13696,6 +13924,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -13745,10 +13976,6 @@
         -45
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína excelente (40.0%)",
         36
       ],
@@ -13768,7 +13995,7 @@
     "fiber": 1.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.805046+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.274942+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -13844,6 +14071,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -13924,7 +14154,7 @@
     "fiber": 3.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.805287+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.275178+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14000,6 +14230,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -14080,7 +14313,7 @@
     "fiber": 3.0,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.805555+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.275447+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14156,6 +14389,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.21
@@ -14176,7 +14412,7 @@
     "value_ratio": -3.46,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.805822+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.275709+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -14320,6 +14556,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -14340,7 +14579,7 @@
     "value_ratio": -4.36,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.806088+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.275976+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -14472,6 +14711,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.14
@@ -14548,7 +14790,7 @@
     "fiber": 3.4,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.806331+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.276214+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14624,6 +14866,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -14700,7 +14945,7 @@
     "fiber": 2.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.806651+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.276531+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14776,6 +15021,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.09
@@ -14860,7 +15108,7 @@
     "fiber": 9.8,
     "ash": 7.4,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.806909+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.276785+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -14936,6 +15184,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -14989,10 +15240,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína excelente (40.0%)",
         36
       ],
@@ -15012,7 +15259,7 @@
     "fiber": 1.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.807206+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.277084+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15088,6 +15335,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -15160,7 +15410,7 @@
     "fiber": 1.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.807445+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.277318+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15236,6 +15486,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -15256,7 +15509,7 @@
     "value_ratio": -12.12,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.807683+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.277552+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -15384,6 +15637,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 37.0,
       "fat_dmb": 16.3,
+      "calcium_dmb": 1.52,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": null,
       "carbs_nfe": 33.0,
       "carbs_dmb": 35.9,
       "ca_p_ratio": 1.4
@@ -15460,7 +15716,7 @@
     "fiber": 2.0,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.807914+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.277780+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15536,6 +15792,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -15556,7 +15815,7 @@
     "value_ratio": -16.29,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.808051+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.277921+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -15680,6 +15939,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 38.1,
       "fat_dmb": 19.0,
+      "calcium_dmb": 1.11,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 30.9,
       "carbs_dmb": 32.7,
       "ca_p_ratio": null
@@ -15764,7 +16026,7 @@
     "fiber": 2.4,
     "ash": 7.2,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.808251+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.278118+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -15840,6 +16102,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.18
@@ -15860,7 +16125,7 @@
     "value_ratio": -5.82,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.808711+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.278565+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16000,6 +16265,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -16020,7 +16288,7 @@
     "value_ratio": -10.23,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.809006+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.278848+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16148,6 +16416,9 @@
       "dm_pct": 93.0,
       "protein_dmb": 43.0,
       "fat_dmb": 10.8,
+      "calcium_dmb": 1.29,
+      "phosphorus_dmb": 1.03,
+      "magnesium_dmb": 0.086,
       "carbs_nfe": 28.0,
       "carbs_dmb": 30.1,
       "ca_p_ratio": 1.25
@@ -16236,7 +16507,7 @@
     "fiber": 7.9,
     "ash": 7.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.809229+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.279071+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -16312,6 +16583,9 @@
       "dm_pct": 93.0,
       "protein_dmb": 43.0,
       "fat_dmb": 10.8,
+      "calcium_dmb": 1.29,
+      "phosphorus_dmb": 1.03,
+      "magnesium_dmb": 0.086,
       "carbs_nfe": 28.0,
       "carbs_dmb": 30.1,
       "ca_p_ratio": 1.25
@@ -16400,7 +16674,7 @@
     "fiber": 7.9,
     "ash": 7.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.809464+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.279325+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -16476,6 +16750,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -16496,7 +16773,7 @@
     "value_ratio": -7.64,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.809700+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.279572+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16620,6 +16897,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.19
@@ -16640,7 +16920,7 @@
     "value_ratio": -8.3,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.809910+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.279785+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16784,6 +17064,9 @@
       "dm_pct": 94.0,
       "protein_dmb": 38.3,
       "fat_dmb": 17.0,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 32.0,
       "carbs_dmb": 34.0,
       "ca_p_ratio": null
@@ -16804,7 +17087,7 @@
     "value_ratio": -9.39,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.810229+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.280100+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -16936,6 +17219,9 @@
       "dm_pct": 94.0,
       "protein_dmb": 38.3,
       "fat_dmb": 17.0,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": 32.0,
       "carbs_dmb": 34.0,
       "ca_p_ratio": null
@@ -16956,7 +17242,7 @@
     "value_ratio": -13.64,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.810465+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.280340+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -17088,6 +17374,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -17164,7 +17453,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.810697+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.280568+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17240,6 +17529,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -17260,7 +17552,7 @@
     "value_ratio": -6.13,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.810933+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.280800+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -17396,6 +17688,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -17468,7 +17763,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.811152+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.281019+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17544,6 +17839,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -17616,7 +17914,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.811438+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.281318+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17692,6 +17990,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -17764,7 +18065,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.811715+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.281599+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17840,6 +18141,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.31
@@ -17916,7 +18220,7 @@
     "fiber": 1.6,
     "ash": 5.7,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.812000+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.281882+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -17992,6 +18296,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -18064,7 +18371,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.812333+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.282214+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18140,6 +18447,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -18212,7 +18522,7 @@
     "fiber": 1.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.812626+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.282510+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18288,6 +18598,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.17
@@ -18365,8 +18678,8 @@
         6
       ],
       [
-        "Magnésio baixo (0.08%)",
-        15
+        "Magnésio controlado (0.08%)",
+        9
       ],
       [
         "Rácio Ca:P ideal (1.17)",
@@ -18376,7 +18689,7 @@
     "fiber": 3.7,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.812913+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.282788+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18452,6 +18765,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -18472,7 +18788,7 @@
     "value_ratio": -5.37,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.813197+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.283075+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -18604,6 +18920,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -18680,7 +18999,7 @@
     "fiber": 2.3,
     "ash": 7.7,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.813433+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.283309+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18756,6 +19075,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -18824,7 +19146,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.813682+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.283555+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -18900,6 +19222,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -18976,7 +19301,7 @@
     "fiber": 2.8,
     "ash": 7.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.813917+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.283786+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -19052,6 +19377,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.34
@@ -19128,7 +19456,7 @@
     "fiber": 0.93,
     "ash": 6.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.814184+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.284054+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -19204,6 +19532,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -19224,7 +19555,7 @@
     "value_ratio": -15.49,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.814579+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.284447+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19352,6 +19683,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.15
@@ -19372,7 +19706,7 @@
     "value_ratio": -6.07,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.814804+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.284668+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19504,6 +19838,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -19524,7 +19861,7 @@
     "value_ratio": -20.19,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.815022+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.284885+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19652,6 +19989,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -19728,7 +20068,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.815246+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.285104+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -19804,6 +20144,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -19824,7 +20167,7 @@
     "value_ratio": -6.0,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.815507+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.285349+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -19872,10 +20215,6 @@
         9
       ],
       [
-        "Suporte urinário (esterilizados)",
-        9
-      ],
-      [
         "Proteína baixa (30.0%)",
         -45
       ],
@@ -19896,8 +20235,8 @@
         6
       ],
       [
-        "Magnésio baixo (0.08%)",
-        15
+        "Magnésio controlado (0.08%)",
+        9
       ],
       [
         "Rácio Ca:P ideal (1.04)",
@@ -19968,6 +20307,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -19988,7 +20330,7 @@
     "value_ratio": -6.19,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.815852+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.285698+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20068,6 +20410,173 @@
     "ash": 8.1
   },
   {
+    "pid": "8045097",
+    "name": "Ração para Gato Hairball&Perfect Coat Frango Hill's Science Plan",
+    "brand": "Hill's Science Plan",
+    "price": 26.55,
+    "unit_price_kg": 17.7,
+    "pack_size": "emb. 1,5 kg",
+    "pdp_url": "https://www.zu.pt/products/racao-para-gato-hairball-perfect-coat-frango-hill-s-science-plan-8045097",
+    "retailer": "ZU",
+    "ingredients": "Proteína de frango e peru desidratada (frango 17%; total aves 26%), milho, farinha de glúten de milho, trinca de arroz, gordura animal, celulose, óleo vegetal, substâncias minerais, hidrolisado proteico, farelo de ervilha, óleo de peixe",
+    "nutrition_raw": "Constituintes Analíticos: Proteína 30,8%, Teor de gordura 18,5%, Fibra bruta 7,7%, Cinza bruta 4,9%, Ácidos gordos ómega-6 3,5%, Cálcio 0,73%, Fósforo 0,62%, Sódio 0,30%, Potássio 0,72%, Magnésio 0,06%; por kg: Vitamina A 8366UI, Vitamina D3 712UI, Vitamina E 845mg, Vitamina C 100mg, Betacaroteno 2,6mg.",
+    "description": "Caraterísticas\nDescrição:\nHill's Science Plan Hairball & Perfect Coat alimento para gato adulto com frango é um alimento completo para gatos adultos com 1 ou mais anos de idade.",
+    "is_reconciled": true,
+    "formulation_id": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
+    "has_conflicts": false,
+    "conflicts": [],
+    "reconciliation_notes": [],
+    "raw_ingredients": "Ingredientes: Proteína de frango e peru desidratada (frango 17%; total aves 26%), milho, farinha de glúten de milho, trinca de arroz, gordura animal, celulose, óleo vegetal, substâncias minerais, hidrolisado proteico, farelo de ervilha, óleo de peixe.",
+    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 30,8%, Teor de gordura 18,5%, Fibra bruta 7,7%, Cinza bruta 4,9%, Ácidos gordos ómega-6 3,5%, Cálcio 0,73%, Fósforo 0,62%, Sódio 0,30%, Potássio 0,72%, Magnésio 0,06%; por kg: Vitamina A 8366UI, Vitamina D3 712UI, Vitamina E 845mg, Vitamina C 100mg, Betacaroteno 2,6mg.",
+    "nutrition_parsed": {
+      "status": "valid",
+      "protein": {
+        "value": 30.8,
+        "status": "valid"
+      },
+      "fat": {
+        "value": 18.5,
+        "status": "valid"
+      },
+      "moisture": {
+        "value": null,
+        "status": "missing"
+      },
+      "ash": {
+        "value": 4.9,
+        "status": "valid"
+      },
+      "fiber": {
+        "value": 7.7,
+        "status": "valid"
+      },
+      "calcium": {
+        "value": 0.73,
+        "status": "valid"
+      },
+      "phosphorus": {
+        "value": 0.62,
+        "status": "valid"
+      },
+      "magnesium": {
+        "value": 0.06,
+        "status": "valid"
+      },
+      "taurine": {
+        "value": null,
+        "unit": null,
+        "status": "missing"
+      },
+      "dm_pct": null,
+      "protein_dmb": null,
+      "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
+      "carbs_nfe": null,
+      "carbs_dmb": null,
+      "ca_p_ratio": 1.18
+    },
+    "score": -117,
+    "tier": "Classificado",
+    "is_kitten": false,
+    "is_sterilised": false,
+    "is_ranked": true,
+    "unranked_reasons": [],
+    "first_ingredient": "Proteína de frango e peru desidratada (frango 17%; total aves 26%)",
+    "is_grain_free": false,
+    "is_fractionated": false,
+    "has_corn_gluten": true,
+    "has_colorants": false,
+    "has_taurine": false,
+    "has_marine_omega": true,
+    "value_ratio": -6.61,
+    "carb_band": "25-35% (Elevado) (Est.)",
+    "has_material_conflict": false,
+    "protein": 30.8,
+    "fat": 18.5,
+    "carbs": 30.1,
+    "meat_pct": 43,
+    "has_grains": true,
+    "has_sugar": false,
+    "has_organs": false,
+    "composition_ingredient_count": 11,
+    "animal_species_count": 2,
+    "is_extreme_complexity": false,
+    "is_simple_formula": true,
+    "score_breakdown": [
+      [
+        "Base inicial",
+        0
+      ],
+      [
+        "1º ingrediente: carne/peixe desidratado",
+        42
+      ],
+      [
+        "Bom teor de carne (43%)",
+        18
+      ],
+      [
+        "Fórmula simples e limpa (11 ingr., 2 esp.)",
+        15
+      ],
+      [
+        "Contém cereais baratos (trigo/milho)",
+        -75
+      ],
+      [
+        "Glúten/proteína de milho",
+        -60
+      ],
+      [
+        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
+        9
+      ],
+      [
+        "Proteína baixa (30.8%)",
+        -45
+      ],
+      [
+        "Gordura elevada (18.5%)",
+        -42
+      ],
+      [
+        "Hidratos equilibrados (30.1%)",
+        12
+      ],
+      [
+        "Fibra excessiva (7.7%)",
+        -12
+      ],
+      [
+        "Magnésio controlado (0.06%)",
+        9
+      ],
+      [
+        "Rácio Ca:P ideal (1.18)",
+        12
+      ]
+    ],
+    "fiber": 7.7,
+    "ash": 4.9,
+    "raw_classification": "Completo",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.286050+00:00",
+    "classification": "Completo",
+    "reconciliation_sources": {
+      "retailer": "zu",
+      "pid": "8045097",
+      "ingredients": "verified_formulation",
+      "nutrition_raw": "verified_formulation",
+      "classification": "verified_formulation"
+    },
+    "shared_assessment": {
+      "formulation_id": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
+      "source": "verified_shared_formulation",
+      "is_ranked": true
+    }
+  },
+  {
     "pid": "3691472",
     "name": "Ração para Gato Adulto Pelo e Pele Royal Canin",
     "brand": "Royal Canin",
@@ -20128,6 +20637,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -20148,7 +20660,7 @@
     "value_ratio": -7.06,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.816198+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.286362+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20288,6 +20800,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -20308,7 +20823,7 @@
     "value_ratio": -7.24,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.816545+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.286708+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20448,6 +20963,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -20468,7 +20986,7 @@
     "value_ratio": -7.86,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.816891+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.287051+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20608,6 +21126,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -20628,7 +21149,7 @@
     "value_ratio": -8.06,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.817234+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.287393+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20768,6 +21289,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -20788,7 +21312,7 @@
     "value_ratio": -8.12,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.817580+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.287738+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -20928,6 +21452,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -20948,7 +21475,7 @@
     "value_ratio": -8.17,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.817936+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.288081+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21088,6 +21615,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -21108,7 +21638,7 @@
     "value_ratio": -8.39,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.818289+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.288426+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21248,6 +21778,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -21268,7 +21801,7 @@
     "value_ratio": -8.53,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.818639+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.288771+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21408,6 +21941,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -21428,7 +21964,7 @@
     "value_ratio": -8.74,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.818989+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.289116+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21568,6 +22104,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -21588,7 +22127,7 @@
     "value_ratio": -8.95,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.819338+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.289460+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21728,6 +22267,9 @@
       "dm_pct": 94.5,
       "protein_dmb": 31.7,
       "fat_dmb": 15.9,
+      "calcium_dmb": 1.21,
+      "phosphorus_dmb": 1.16,
+      "magnesium_dmb": 0.085,
       "carbs_nfe": 37.3,
       "carbs_dmb": 39.5,
       "ca_p_ratio": 1.04
@@ -21748,7 +22290,7 @@
     "value_ratio": -10.24,
     "carb_band": ">35% (Muito Alto)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.819686+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.289814+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -21888,6 +22430,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 38.0,
       "fat_dmb": 13.0,
+      "calcium_dmb": 1.09,
+      "phosphorus_dmb": 0.98,
+      "magnesium_dmb": null,
       "carbs_nfe": 33.0,
       "carbs_dmb": 35.9,
       "ca_p_ratio": 1.11
@@ -21960,7 +22505,7 @@
     "fiber": 5.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.820033+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.290169+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -22036,6 +22581,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22108,7 +22656,7 @@
     "fiber": 1.7,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.820252+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.290376+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -22184,6 +22732,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22256,7 +22807,7 @@
     "fiber": 1.7,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.820576+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.290700+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -22332,6 +22883,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22352,7 +22906,7 @@
     "value_ratio": -26.75,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.820940+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.291055+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22480,6 +23034,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22500,7 +23057,7 @@
     "value_ratio": -34.71,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.821162+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.291265+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22628,6 +23185,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22648,7 +23208,7 @@
     "value_ratio": -38.18,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.821294+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.291391+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22776,6 +23336,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22796,7 +23359,7 @@
     "value_ratio": -38.65,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.821540+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.291632+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -22924,6 +23487,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -22944,7 +23510,7 @@
     "value_ratio": -34.68,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.821665+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.291757+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -23072,6 +23638,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -23121,10 +23690,6 @@
         -60
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
@@ -23152,7 +23717,7 @@
     "fiber": 5.0,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.821871+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.291958+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23228,6 +23793,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -23312,7 +23880,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.822201+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.292288+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23388,6 +23956,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -23456,7 +24027,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.822459+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.292545+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23467,166 +24038,6 @@
     },
     "shared_assessment": {
       "formulation_id": "purina_cat_chow_ra_o_para_gato_adulto_sensitive_salm_o_purina_cat_chow",
-      "source": "verified_shared_formulation",
-      "is_ranked": true
-    }
-  },
-  {
-    "pid": "8045097",
-    "name": "Ração para Gato Hairball&Perfect Coat Frango Hill's Science Plan",
-    "brand": "Hill's Science Plan",
-    "price": 26.55,
-    "unit_price_kg": 17.7,
-    "pack_size": "emb. 1,5 kg",
-    "pdp_url": "https://www.zu.pt/products/racao-para-gato-hairball-perfect-coat-frango-hill-s-science-plan-8045097",
-    "retailer": "ZU",
-    "ingredients": "Proteína de frango e peru desidratada (frango 17%; total aves 26%), milho, farinha de glúten de milho, trinca de arroz, gordura animal, celulose, óleo vegetal, substâncias minerais, hidrolisado proteico, farelo de ervilha, óleo de peixe",
-    "nutrition_raw": "Constituintes Analíticos: Proteína 30,8%, Teor de gordura 18,5%, Fibra bruta 7,7%, Cinza bruta 4,9%, Ácidos gordos ómega-6 3,5%, Cálcio 0,73%, Fósforo 0,62%, Sódio 0,30%, Potássio 0,72%, Magnésio 0,06%; por kg: Vitamina A 8366UI, Vitamina D3 712UI, Vitamina E 845mg, Vitamina C 100mg, Betacaroteno 2,6mg.",
-    "description": "Caraterísticas\nDescrição:\nHill's Science Plan Hairball & Perfect Coat alimento para gato adulto com frango é um alimento completo para gatos adultos com 1 ou mais anos de idade.",
-    "is_reconciled": true,
-    "formulation_id": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
-    "has_conflicts": false,
-    "conflicts": [],
-    "reconciliation_notes": [],
-    "raw_ingredients": "Ingredientes: Proteína de frango e peru desidratada (frango 17%; total aves 26%), milho, farinha de glúten de milho, trinca de arroz, gordura animal, celulose, óleo vegetal, substâncias minerais, hidrolisado proteico, farelo de ervilha, óleo de peixe.",
-    "raw_nutrition_raw": "Constituintes Analíticos: Proteína 30,8%, Teor de gordura 18,5%, Fibra bruta 7,7%, Cinza bruta 4,9%, Ácidos gordos ómega-6 3,5%, Cálcio 0,73%, Fósforo 0,62%, Sódio 0,30%, Potássio 0,72%, Magnésio 0,06%; por kg: Vitamina A 8366UI, Vitamina D3 712UI, Vitamina E 845mg, Vitamina C 100mg, Betacaroteno 2,6mg.",
-    "nutrition_parsed": {
-      "status": "valid",
-      "protein": {
-        "value": 30.8,
-        "status": "valid"
-      },
-      "fat": {
-        "value": 18.5,
-        "status": "valid"
-      },
-      "moisture": {
-        "value": null,
-        "status": "missing"
-      },
-      "ash": {
-        "value": 4.9,
-        "status": "valid"
-      },
-      "fiber": {
-        "value": 7.7,
-        "status": "valid"
-      },
-      "calcium": {
-        "value": 0.73,
-        "status": "valid"
-      },
-      "phosphorus": {
-        "value": 0.62,
-        "status": "valid"
-      },
-      "magnesium": {
-        "value": 0.06,
-        "status": "valid"
-      },
-      "taurine": {
-        "value": null,
-        "unit": null,
-        "status": "missing"
-      },
-      "dm_pct": null,
-      "protein_dmb": null,
-      "fat_dmb": null,
-      "carbs_nfe": null,
-      "carbs_dmb": null,
-      "ca_p_ratio": 1.18
-    },
-    "score": -135,
-    "tier": "Classificado",
-    "is_kitten": false,
-    "is_sterilised": false,
-    "is_ranked": true,
-    "unranked_reasons": [],
-    "first_ingredient": "Proteína de frango e peru desidratada (frango 17%; total aves 26%)",
-    "is_grain_free": false,
-    "is_fractionated": false,
-    "has_corn_gluten": true,
-    "has_colorants": false,
-    "has_taurine": false,
-    "has_marine_omega": true,
-    "value_ratio": -7.63,
-    "carb_band": "25-35% (Elevado) (Est.)",
-    "has_material_conflict": false,
-    "protein": 30.8,
-    "fat": 18.5,
-    "carbs": 30.1,
-    "meat_pct": 26,
-    "has_grains": true,
-    "has_sugar": false,
-    "has_organs": false,
-    "composition_ingredient_count": 11,
-    "animal_species_count": 2,
-    "is_extreme_complexity": false,
-    "is_simple_formula": true,
-    "score_breakdown": [
-      [
-        "Base inicial",
-        0
-      ],
-      [
-        "1º ingrediente: carne/peixe desidratado",
-        42
-      ],
-      [
-        "Fórmula simples e limpa (11 ingr., 2 esp.)",
-        15
-      ],
-      [
-        "Contém cereais baratos (trigo/milho)",
-        -75
-      ],
-      [
-        "Glúten/proteína de milho",
-        -60
-      ],
-      [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
-        "Proteína baixa (30.8%)",
-        -45
-      ],
-      [
-        "Gordura elevada (18.5%)",
-        -42
-      ],
-      [
-        "Hidratos equilibrados (30.1%)",
-        12
-      ],
-      [
-        "Fibra excessiva (7.7%)",
-        -12
-      ],
-      [
-        "Magnésio controlado (0.06%)",
-        9
-      ],
-      [
-        "Rácio Ca:P ideal (1.18)",
-        12
-      ]
-    ],
-    "fiber": 7.7,
-    "ash": 4.9,
-    "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.822750+00:00",
-    "classification": "Completo",
-    "reconciliation_sources": {
-      "retailer": "zu",
-      "pid": "8045097",
-      "ingredients": "verified_formulation",
-      "nutrition_raw": "verified_formulation",
-      "classification": "verified_formulation"
-    },
-    "shared_assessment": {
-      "formulation_id": "hill_s_science_plan_ra_o_para_gato_hairball_perfect_coat_frango_hill_s_science_plan",
       "source": "verified_shared_formulation",
       "is_ranked": true
     }
@@ -23692,6 +24103,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -23776,7 +24190,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.823074+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.292835+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -23852,6 +24266,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -23936,7 +24353,7 @@
     "fiber": 1.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.823339+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.293097+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -24012,6 +24429,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -24096,7 +24516,7 @@
     "fiber": 1.5,
     "ash": 6.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.823618+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.293370+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -24172,6 +24592,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -24240,7 +24663,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.823889+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.293635+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -24316,6 +24739,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -24336,7 +24762,7 @@
     "value_ratio": -20.8,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.824213+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.293952+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24464,6 +24890,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -24484,7 +24913,7 @@
     "value_ratio": -10.0,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.824442+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.294177+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24620,6 +25049,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -24640,7 +25072,7 @@
     "value_ratio": -14.04,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.824722+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.294452+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24764,6 +25196,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -24784,7 +25219,7 @@
     "value_ratio": -15.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.824933+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.294657+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -24920,6 +25355,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -24940,7 +25378,7 @@
     "value_ratio": -31.89,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.825248+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.294970+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25064,6 +25502,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -25084,7 +25525,7 @@
     "value_ratio": -10.47,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.825466+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.295176+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25212,6 +25653,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -25232,7 +25676,7 @@
     "value_ratio": -14.56,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.825693+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.295402+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25360,6 +25804,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.31
@@ -25380,7 +25827,7 @@
     "value_ratio": -14.73,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.825925+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.295628+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25520,6 +25967,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.16
@@ -25540,7 +25990,7 @@
     "value_ratio": -10.94,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.826218+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.295974+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25680,6 +26130,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.16
@@ -25700,7 +26153,7 @@
     "value_ratio": -12.03,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.826493+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.296258+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -25840,6 +26293,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 37.0,
       "fat_dmb": 16.3,
+      "calcium_dmb": 1.3,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": null,
       "carbs_nfe": 34.0,
       "carbs_dmb": 37.0,
       "ca_p_ratio": 1.2
@@ -25889,10 +26345,6 @@
         -45
       ],
       [
-        "Ómega-3 marinho (EPA/DHA/óleo peixe)",
-        9
-      ],
-      [
         "Proteína moderada (<36%: 34.0%)",
         -18
       ],
@@ -25916,7 +26368,7 @@
     "fiber": 2.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.826765+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.296511+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -25992,6 +26444,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -26012,7 +26467,7 @@
     "value_ratio": -30.28,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.826983+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.296725+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26140,6 +26595,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -26160,7 +26618,7 @@
     "value_ratio": -41.22,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.827233+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.296958+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26288,6 +26746,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -26356,7 +26817,7 @@
     "fiber": 5.0,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.827482+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.297183+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -26432,6 +26893,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -26452,7 +26916,7 @@
     "value_ratio": -14.36,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.827756+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.297435+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26584,6 +27048,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -26604,7 +27071,7 @@
     "value_ratio": -10.49,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.828017+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.297672+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26736,6 +27203,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -26756,7 +27226,7 @@
     "value_ratio": -12.06,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.828247+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.297884+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -26888,6 +27358,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.38
@@ -26968,7 +27441,7 @@
     "fiber": 2.2,
     "ash": 6.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.828508+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.298146+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27044,6 +27517,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 43.5,
       "fat_dmb": 9.8,
+      "calcium_dmb": 1.3,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": 0.098,
       "carbs_nfe": 26.0,
       "carbs_dmb": 28.3,
       "ca_p_ratio": 1.2
@@ -27140,7 +27616,7 @@
     "fiber": 10.0,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.828843+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.298462+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27216,6 +27692,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -27236,7 +27715,7 @@
     "value_ratio": -15.49,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.829070+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.298670+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27368,6 +27847,9 @@
       "dm_pct": 92.0,
       "protein_dmb": 43.5,
       "fat_dmb": 9.8,
+      "calcium_dmb": 1.3,
+      "phosphorus_dmb": 1.09,
+      "magnesium_dmb": 0.098,
       "carbs_nfe": 26.0,
       "carbs_dmb": 28.3,
       "ca_p_ratio": 1.2
@@ -27388,7 +27870,7 @@
     "value_ratio": -16.84,
     "carb_band": "25-35% (Elevado)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.829331+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.298923+00:00",
     "classification": "Completo",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27540,6 +28022,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -27560,7 +28045,7 @@
     "value_ratio": -15.25,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.829559+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.299154+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27696,6 +28181,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -27716,7 +28204,7 @@
     "value_ratio": -33.77,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.829831+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.299411+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -27734,7 +28222,7 @@
     "protein": 35.0,
     "fat": 9.0,
     "carbs": 37.0,
-    "meat_pct": null,
+    "meat_pct": 20,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -27844,6 +28332,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -27916,7 +28407,7 @@
     "fiber": 3.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.830090+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.299672+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -27992,6 +28483,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -28012,7 +28506,7 @@
     "value_ratio": -11.23,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.830339+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.299911+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -28144,6 +28638,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -28193,10 +28690,6 @@
         -60
       ],
       [
-        "Taurina declarada",
-        9
-      ],
-      [
         "Ómega-3 marinho (EPA/DHA/óleo peixe)",
         9
       ],
@@ -28224,7 +28717,7 @@
     "fiber": 5.1,
     "ash": 7.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.830615+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.300189+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28300,6 +28793,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.26
@@ -28372,7 +28868,7 @@
     "fiber": 0.67,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.830996+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.300560+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28448,6 +28944,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -28468,7 +28967,7 @@
     "value_ratio": -13.12,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.831328+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.300870+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -28600,6 +29099,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -28620,7 +29122,7 @@
     "value_ratio": -17.77,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.831675+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.301213+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -28752,6 +29254,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -28775,7 +29280,7 @@
     "protein": 32.0,
     "fat": 11.0,
     "carbs": 39.0,
-    "meat_pct": null,
+    "meat_pct": 20,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -28828,7 +29333,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.832020+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.301543+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -28904,6 +29409,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.03
@@ -28988,7 +29496,7 @@
     "fiber": 1.4,
     "ash": 5.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.832284+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.301806+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29064,6 +29572,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29140,7 +29651,7 @@
     "fiber": 0.5,
     "ash": 7.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.832623+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.302133+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29216,6 +29727,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29236,7 +29750,7 @@
     "value_ratio": -11.5,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.832881+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.302390+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -29368,6 +29882,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29388,7 +29905,7 @@
     "value_ratio": -15.17,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.833116+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.302618+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -29520,6 +30037,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29540,7 +30060,7 @@
     "value_ratio": -20.6,
     "carb_band": "15-25% (Moderado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.833407+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.302900+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -29676,6 +30196,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29748,7 +30271,7 @@
     "fiber": 2.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.833671+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.303164+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29824,6 +30347,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29896,7 +30422,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.833926+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.303411+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -29972,6 +30498,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -29995,7 +30524,7 @@
     "protein": 32.0,
     "fat": 11.0,
     "carbs": 39.0,
-    "meat_pct": null,
+    "meat_pct": 20,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -30044,7 +30573,7 @@
     "fiber": 2.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.834188+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.303678+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30120,6 +30649,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.12
@@ -30204,7 +30736,7 @@
     "fiber": 1.2,
     "ash": 5.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.834452+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.303938+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30280,6 +30812,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -30300,7 +30835,7 @@
     "value_ratio": -13.17,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.834794+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.304278+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -30436,6 +30971,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.12
@@ -30520,7 +31058,7 @@
     "fiber": 1.2,
     "ash": 5.2,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.835056+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.304541+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -30596,6 +31134,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -30616,7 +31157,7 @@
     "value_ratio": -17.73,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.835395+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.304873+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -30752,6 +31293,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.31
@@ -30772,7 +31316,7 @@
     "value_ratio": -19.45,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.835654+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.305133+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -30916,6 +31460,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -30988,7 +31535,7 @@
     "fiber": 3.5,
     "ash": 6.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.835955+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.305428+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31064,6 +31611,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -31087,7 +31637,7 @@
     "protein": 32.0,
     "fat": 11.0,
     "carbs": 36.0,
-    "meat_pct": null,
+    "meat_pct": 20,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -31132,7 +31682,7 @@
     "fiber": 5.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.836215+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.305690+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31208,6 +31758,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.22
@@ -31228,7 +31781,7 @@
     "value_ratio": -11.79,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.836478+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.305955+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -31368,6 +31921,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -31444,7 +32000,7 @@
     "fiber": 7.5,
     "ash": 8.0,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.837044+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.306523+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31520,6 +32076,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -31540,7 +32099,7 @@
     "value_ratio": -43.13,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.837320+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.306800+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -31558,7 +32117,7 @@
     "protein": 35.0,
     "fat": 9.0,
     "carbs": 36.5,
-    "meat_pct": null,
+    "meat_pct": 25,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -31672,6 +32231,9 @@
       "dm_pct": 94.0,
       "protein_dmb": 34.0,
       "fat_dmb": 16.2,
+      "calcium_dmb": 0.72,
+      "phosphorus_dmb": 0.71,
+      "magnesium_dmb": 0.074,
       "carbs_nfe": 40.5,
       "carbs_dmb": 43.1,
       "ca_p_ratio": 1.01
@@ -31756,7 +32318,7 @@
     "fiber": 1.0,
     "ash": 5.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.837559+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.307039+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -31832,6 +32394,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.0
@@ -31852,7 +32417,7 @@
     "value_ratio": -18.86,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.837838+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.307318+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -31992,6 +32557,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -32012,7 +32580,7 @@
     "value_ratio": -47.0,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.838109+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.307588+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -32140,6 +32708,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.19
@@ -32220,7 +32791,7 @@
     "fiber": 2.0,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.838349+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.307828+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32296,6 +32867,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.19
@@ -32376,7 +32950,7 @@
     "fiber": 2.0,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.838684+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.308164+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32452,6 +33026,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -32472,7 +33049,7 @@
     "value_ratio": -18.54,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.839015+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.308492+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -32604,6 +33181,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.17
@@ -32680,7 +33260,7 @@
     "fiber": 0.94,
     "ash": 5.1,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.839307+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.308783+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32756,6 +33336,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.23
@@ -32828,7 +33411,7 @@
     "fiber": 5.3,
     "ash": 5.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.839658+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.309135+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -32904,6 +33487,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.23
@@ -32976,7 +33562,7 @@
     "fiber": 5.3,
     "ash": 5.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.839980+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.309457+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33052,6 +33638,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.1
@@ -33124,7 +33713,7 @@
     "fiber": 0.57,
     "ash": 5.4,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.840303+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.309780+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33200,6 +33789,9 @@
       "dm_pct": 100.0,
       "protein_dmb": 35.0,
       "fat_dmb": 14.0,
+      "calcium_dmb": 1.1,
+      "phosphorus_dmb": 0.9,
+      "magnesium_dmb": null,
       "carbs_nfe": 42.0,
       "carbs_dmb": 42.0,
       "ca_p_ratio": 1.22
@@ -33280,7 +33872,7 @@
     "fiber": 1.5,
     "ash": 7.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.840675+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.310156+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33356,6 +33948,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.11
@@ -33376,7 +33971,7 @@
     "value_ratio": -18.38,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.840923+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.310405+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -33508,6 +34103,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -33529,7 +34127,7 @@
     "carb_band": ">35% (Muito Alto) (Est.)",
     "has_material_conflict": false,
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.841450+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.310937+00:00",
     "classification": "complete",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33652,6 +34250,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.37
@@ -33732,7 +34333,7 @@
     "fiber": 0.9,
     "ash": 5.6,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.841686+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.311173+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33808,6 +34409,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -33831,7 +34435,7 @@
     "protein": 31.9,
     "fat": 9.9,
     "carbs": 43.5,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -33888,7 +34492,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.842023+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.311511+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -33964,6 +34568,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -33987,7 +34594,7 @@
     "protein": 31.9,
     "fat": 9.9,
     "carbs": 43.5,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -34044,7 +34651,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.842356+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.311846+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34120,6 +34727,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -34143,7 +34753,7 @@
     "protein": 31.9,
     "fat": 9.9,
     "carbs": 43.5,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -34200,7 +34810,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.842690+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.312180+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34276,6 +34886,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -34299,7 +34912,7 @@
     "protein": 31.9,
     "fat": 9.9,
     "carbs": 43.5,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -34356,7 +34969,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.843022+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.312547+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34432,6 +35045,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.2
@@ -34455,7 +35071,7 @@
     "protein": 31.9,
     "fat": 9.9,
     "carbs": 43.5,
-    "meat_pct": 23,
+    "meat_pct": 38,
     "has_grains": true,
     "has_sugar": false,
     "has_organs": false,
@@ -34512,7 +35128,7 @@
     "fiber": 1.2,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.843357+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.312891+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -34588,6 +35204,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -34608,7 +35227,7 @@
     "value_ratio": -17.83,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.843689+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.313228+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -34748,6 +35367,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -34768,7 +35390,7 @@
     "value_ratio": -21.28,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.844023+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.313565+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -34908,6 +35530,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -34928,7 +35553,7 @@
     "value_ratio": -21.54,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.844358+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.313864+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35064,6 +35689,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -35084,7 +35712,7 @@
     "value_ratio": -22.11,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.844697+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.314184+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35220,6 +35848,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -35240,7 +35871,7 @@
     "value_ratio": -22.82,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.845032+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.314537+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35376,6 +36007,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -35396,7 +36030,7 @@
     "value_ratio": -19.14,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.845368+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.314857+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35528,6 +36162,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -35548,7 +36185,7 @@
     "value_ratio": -22.2,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.845692+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.315176+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35684,6 +36321,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.31
@@ -35704,7 +36344,7 @@
     "value_ratio": -22.15,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.845930+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.315388+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35840,6 +36480,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.71
@@ -35860,7 +36503,7 @@
     "value_ratio": -19.06,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.846229+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.315661+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -35996,6 +36639,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.31
@@ -36072,7 +36718,7 @@
     "fiber": 2.3,
     "ash": 5.5,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.846584+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.316005+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36148,6 +36794,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.15
@@ -36232,7 +36881,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.846912+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.316323+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36308,6 +36957,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -36328,7 +36980,7 @@
     "value_ratio": -22.06,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.847250+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.316654+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -36456,6 +37108,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.15
@@ -36540,7 +37195,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.847550+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.316939+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36616,6 +37271,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.15
@@ -36700,7 +37358,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.847888+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.317272+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36776,6 +37434,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.15
@@ -36860,7 +37521,7 @@
     "fiber": 1.1,
     "ash": 5.8,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.848227+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.317606+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -36936,6 +37597,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -36956,7 +37620,7 @@
     "value_ratio": -20.47,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.848562+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.317937+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -37084,6 +37748,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -37104,7 +37771,7 @@
     "value_ratio": -27.21,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.848846+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.318219+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -37232,6 +37899,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -37252,7 +37922,7 @@
     "value_ratio": -22.33,
     "carb_band": "25-35% (Elevado) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.849130+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.318490+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -37384,6 +38054,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.49
@@ -37464,7 +38137,7 @@
     "fiber": 0.95,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.849410+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.318769+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37540,6 +38213,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.49
@@ -37620,7 +38296,7 @@
     "fiber": 0.95,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.849768+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.319122+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37696,6 +38372,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.49
@@ -37776,7 +38455,7 @@
     "fiber": 0.95,
     "ash": 4.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.850120+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.319472+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -37852,6 +38531,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.82
@@ -37872,7 +38554,7 @@
     "value_ratio": -31.78,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.850476+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.319823+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -38004,6 +38686,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.4
@@ -38024,7 +38709,7 @@
     "value_ratio": -22.06,
     "carb_band": ">35% (Muito Alto) (Est.)",
     "raw_classification": "complete",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.850774+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.320115+00:00",
     "classification": "complete",
     "has_material_conflict": false,
     "reconciliation_sources": {
@@ -38160,6 +38845,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.78
@@ -38232,7 +38920,7 @@
     "fiber": 2.5,
     "ash": 5.3,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.851104+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.320427+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -38308,6 +38996,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": 1.29
@@ -38345,7 +39036,7 @@
     "fiber": 9.3,
     "ash": 5.9,
     "raw_classification": "Completo",
-    "reconciliation_timestamp": "2026-12-18T20:13:09.851337+00:00",
+    "reconciliation_timestamp": "2026-12-20T12:33:42.320659+00:00",
     "classification": "Completo",
     "reconciliation_sources": {
       "retailer": "zu",
@@ -38423,6 +39114,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -38523,6 +39217,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
@@ -38623,6 +39320,9 @@
       "dm_pct": null,
       "protein_dmb": null,
       "fat_dmb": null,
+      "calcium_dmb": null,
+      "phosphorus_dmb": null,
+      "magnesium_dmb": null,
       "carbs_nfe": null,
       "carbs_dmb": null,
       "ca_p_ratio": null
