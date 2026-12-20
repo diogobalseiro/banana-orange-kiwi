@@ -948,66 +948,243 @@
       renderComparisonModal();
     }
 
+    function _escapeHtml(s) {
+      return String(s == null ? '' : s)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function _normalizeBreakdownKey(label) {
+      const raw = String(label || '').trim();
+      const l = raw.toLowerCase();
+      if (l === 'base inicial') return 'Base inicial';
+      if (l.startsWith('teor de carne') || l.startsWith('teor muito alto de carne') || l.startsWith('teor elevado de carne') || l.startsWith('bom teor de carne')) return 'Teor de carne';
+      if (l.startsWith('1º ingrediente')) return '1º ingrediente';
+      if (l.startsWith('várias espécies') || l.startsWith('múltiplas espécies')) return 'Espécies na receita';
+      if (l.startsWith('humidade')) return 'Humidade';
+      if (l.startsWith('proteína dmb')) return 'Proteína DMB';
+      if (l.startsWith('proteína ')) return 'Proteína';
+      if (l.startsWith('gordura dmb')) return 'Gordura DMB';
+      if (l.startsWith('gordura ')) return 'Gordura';
+      if (l.startsWith('hidratos dmb')) return 'Hidratos DMB';
+      if (l.startsWith('hidratos ') || l.startsWith('excesso de amido/hidratos')) return 'Hidratos';
+      if (l.startsWith('fibra ')) return 'Fibra';
+      if (l.startsWith('cinza mineral')) return 'Cinza mineral';
+      if (l.startsWith('fósforo dmb')) return 'Fósforo DMB';
+      if (l.startsWith('fósforo ')) return 'Fósforo';
+      if (l.startsWith('rácio ca:p')) return 'Rácio Ca:P';
+      if (l.startsWith('magnésio dmb')) return 'Magnésio DMB';
+      if (l.startsWith('magnésio ')) return 'Magnésio';
+      if (l.startsWith('cálcio dmb')) return 'Cálcio DMB (gatinho)';
+      if (l.startsWith('contém cereais') || l.startsWith('cereais integrais') || l.startsWith('sem cereais')) return 'Cereais';
+      if (l.startsWith('espessantes de amido')) return 'Espessantes de amido';
+      if (l.startsWith('gomas adicionais')) return 'Gomas adicionais';
+      if (l.startsWith('complexidade')) return 'Complexidade';
+      if (l.startsWith('fórmula simples')) return 'Simplicidade da fórmula';
+      return raw.replace(/\s*\([^)]*\)\s*$/, '').trim() || raw;
+    }
+
+    function _extractBreakdownDetail(label, key) {
+      const m = String(label || '').match(/\(([^)]+)\)\s*$/);
+      if (m) return m[1];
+      if (key === '1º ingrediente' || key === 'Cereais' || key === 'Proteína' || key === 'Proteína DMB' || key === 'Gordura' || key === 'Gordura DMB' || key === 'Hidratos' || key === 'Hidratos DMB') {
+        return String(label || '').replace(/^[^:]+:\s*/, '');
+      }
+      return '';
+    }
+
+    function _formatCmpPts(val) {
+      if (val == null || typeof val !== 'number') return '<span class="text-slate-600">—</span>';
+      const cls = val > 0 ? 'text-emerald-400' : (val === 0 ? 'text-slate-400' : (val >= -30 ? 'text-amber-400' : (val >= -60 ? 'text-rose-400' : 'text-red-400')));
+      const sign = val > 0 ? '+' : '';
+      return `<span class="text-sm font-bold tabular-nums ${cls}">${sign}${val}</span>`;
+    }
+
     function renderComparisonModal() {
       const container = document.getElementById('comparisonContainer');
       const countEl = document.getElementById('comparisonCount');
+      const clearBtn = document.getElementById('comparisonClearBtn');
       
       if (comparisonProducts.length === 0) {
-        container.innerHTML = '<p class="text-center text-slate-500 py-8">Selecione produtos para comparar</p>';
+        container.innerHTML = '<div class="flex items-center justify-center h-full text-slate-500 text-sm py-12">Selecione até 4 produtos na tabela para comparar lado a lado.</div>';
         countEl.textContent = '0 produtos selecionados';
+        if (clearBtn) clearBtn.classList.add('hidden');
         return;
       }
       
-      countEl.textContent = `${comparisonProducts.length} produtos selecionados (max 4)`;
-      
-      let html = '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">';
-      for (const p of comparisonProducts) {
+      countEl.textContent = `${comparisonProducts.length} ${comparisonProducts.length === 1 ? 'produto selecionado' : 'produtos selecionados'} (máx. 4)`;
+      if (clearBtn) clearBtn.classList.remove('hidden');
+
+      const prods = comparisonProducts;
+      const bestScore = Math.max(...prods.map(p => (p.ir && p.s != null) ? p.s : -Infinity));
+      const bestVr = Math.max(...prods.map(p => (p.ir && p.vr != null) ? p.vr : -Infinity));
+      const lowestPkg = Math.min(...prods.map(p => (p.pkg != null && p.pkg > 0) ? p.pkg : Infinity));
+
+      // Header columns
+      const headerCols = prods.map(p => {
         const tierClass = getScoreBadgeClass(p.s, p.ir);
         const scoreDisplay = (p.ir && p.s != null)
           ? ((currentCategory === 'wet' && p.mp && p.smin != null && p.smax != null && p.smin !== p.smax) ? `${p.smin}–${p.smax}` : p.s)
           : '—';
-        const vrDisplay = (p.ir && p.vr != null) ? p.vr.toFixed(1) : '—';
-        
-        // Build breakdown items
-        const breakdownItems = p.sb ? p.sb.map(([label, value]) => 
-          `<div class="flex justify-between items-center py-1.5 border-b border-slate-800/40 last:border-0">
-            <span class="text-xs text-slate-300">${label}</span>
-            <span class="text-xs ${value >= 0 ? 'text-emerald-400' : value >= -30 ? 'text-amber-400' : value >= -60 ? 'text-rose-400' : 'text-red-400'} font-semibold">${value >= 0 ? '+' : ''}${value}</span>
-          </div>`
-        ).join('') : '<div class="text-xs text-slate-500 py-2">Sem detalhes</div>';
-        
-        html += `
-        <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-3 space-y-2">
-          <div class="flex items-start justify-between gap-2">
-            <div class="flex-1 min-w-0">
-              <h4 class="font-bold text-white truncate text-sm">${p.n || 'Produto'}</h4>
-              <p class="text-xs text-slate-400 truncate">${p.b || ''} • ${p.r || ''}</p>
+        const scoreNote = (currentCategory === 'wet' && p.mp && p.rc > 1)
+          ? `<span class="text-xs text-sky-300 font-medium">${p.rc} receitas</span>`
+          : '';
+        return `
+          <th class="align-top text-left p-4 bg-slate-900 border-b border-l border-slate-800 min-w-[230px]">
+            <div class="flex items-start justify-between gap-2">
+              <div class="min-w-0">
+                <div class="font-bold text-white text-base leading-snug line-clamp-2" title="${_escapeHtml(p.n)}">${_escapeHtml(p.n || 'Produto')}</div>
+                <div class="text-xs text-slate-400 mt-0.5 truncate">${_escapeHtml(p.b || '')} • ${_escapeHtml(p.r || '')}</div>
+              </div>
+              <button onclick="removeFromComparison('${_escapeHtml(p.id)}')" title="Remover" class="shrink-0 text-slate-500 hover:text-rose-400 transition text-base leading-none px-1.5 py-0.5 rounded hover:bg-slate-800">✕</button>
             </div>
-            <button onclick="removeFromComparison('${p.id}')" title="Remover" class="text-slate-400 hover:text-white text-lg">✕</button>
-          </div>
-          <div class="flex items-center gap-2">
-            <span class="text-lg font-black px-2 py-1 rounded-lg ${tierClass}">${scoreDisplay}</span>
-            <span class="text-xs text-slate-400">VR: ${vrDisplay}</span>
-          </div>
-          <div class="text-[10px] font-semibold uppercase tracking-wider text-slate-400 mb-1">Detalhe do Cálculo</div>
-          <div class="text-xs max-h-[200px] overflow-y-auto">${breakdownItems}</div>
-        </div>
+            <div class="flex items-center gap-2.5 mt-3 flex-wrap">
+              <span class="text-lg font-black px-3 py-0.5 rounded-lg ${tierClass}">${scoreDisplay}</span>
+              ${scoreNote}
+            </div>
+          </th>
         `;
+      }).join('');
+
+      // Summary metric rows
+      const metricRows = [];
+      metricRows.push({
+        label: 'Pontuação',
+        render: (p) => {
+          const isBest = p.ir && p.s != null && p.s === bestScore && prods.length > 1;
+          const txt = (p.ir && p.s != null)
+            ? ((currentCategory === 'wet' && p.mp && p.smin != null && p.smax != null && p.smin !== p.smax) ? `${p.smin}–${p.smax}` : String(p.s))
+            : '—';
+          return `<span class="font-black text-base tabular-nums ${isBest ? 'text-emerald-300' : 'text-white'}">${txt}</span>${isBest ? ' <span class="text-xs text-emerald-400 font-semibold">★ Melhor</span>' : ''}`;
+        }
+      });
+      metricRows.push({
+        label: 'Relação Q/P (VR)',
+        render: (p) => {
+          const isBest = p.ir && p.vr != null && p.vr === bestVr && prods.length > 1;
+          return `<span class="font-semibold tabular-nums ${isBest ? 'text-emerald-300' : 'text-slate-200'}">${(p.ir && p.vr != null) ? p.vr.toFixed(1) : '—'}</span>`;
+        }
+      });
+      metricRows.push({
+        label: 'Preço / kg',
+        render: (p) => {
+          const isBest = p.pkg != null && p.pkg > 0 && p.pkg === lowestPkg && prods.length > 1;
+          return `<span class="tabular-nums ${isBest ? 'text-emerald-300 font-semibold' : 'text-slate-200'}">${p.pkg != null ? p.pkg.toFixed(2) + ' €/kg' : '—'}</span>`;
+        }
+      });
+      if (currentCategory !== 'litter') {
+        metricRows.push({
+          label: '1º Ingrediente',
+          render: (p) => `<span class="text-slate-200 text-sm leading-snug">${_escapeHtml(p.fi || 'N/D')}</span>`
+        });
+        metricRows.push({
+          label: 'Carne declarada',
+          render: (p) => p.meat_pct != null ? `<span class="font-semibold text-emerald-300 tabular-nums">${p.meat_pct}%</span>` : '<span class="text-slate-600">—</span>'
+        });
+        metricRows.push({
+          label: 'Proteína / Gordura',
+          render: (p) => {
+            const parts = [];
+            if (p.prot != null) parts.push(`${p.prot}% P`);
+            if (p.fat != null) parts.push(`${p.fat}% G`);
+            return parts.length ? `<span class="text-slate-200 tabular-nums">${parts.join(' • ')}</span>` : '<span class="text-slate-600">—</span>';
+          }
+        });
+        metricRows.push({
+          label: currentCategory === 'wet' ? 'Hidratos DMB' : 'Hidratos (NFE)',
+          render: (p) => p.carb != null ? `<span class="text-slate-200 tabular-nums">${p.carb}%</span>` : '<span class="text-slate-600">—</span>'
+        });
       }
-      html += '</div>';
-      
-      // Add clear button
-      if (comparisonProducts.length > 0) {
-        html += `
-        <div class="flex justify-center pt-4">
-          <button onclick="clearComparison()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-rose-950/80 text-rose-300 border border-rose-800 hover:bg-rose-950/60 transition">
-            Limpar Comparação
-          </button>
-        </div>
+      if (currentCategory === 'wet') {
+        metricRows.push({
+          label: 'Energia (kcal/100g)',
+          render: (p) => p.kcal != null ? `<span class="text-slate-200 tabular-nums">${p.kcal}</span>` : '<span class="text-slate-600">—</span>'
+        });
+      }
+
+      const summaryHtml = metricRows.map(row => `
+        <tr class="hover:bg-slate-800/35 transition">
+          <th class="sticky left-0 z-10 bg-slate-900/95 text-left px-4 py-2.5 text-sm font-medium text-slate-400 border-b border-slate-800/70 whitespace-nowrap">${_escapeHtml(row.label)}</th>
+          ${prods.map(p => `<td class="px-4 py-2.5 text-sm border-b border-l border-slate-800/70 align-middle">${row.render(p)}</td>`).join('')}
+        </tr>
+      `).join('');
+
+      // Align score breakdown items by canonical rule key across all compared products
+      const keyOrder = [];
+      const perProdMaps = prods.map(p => {
+        const map = new Map();
+        if (Array.isArray(p.sb)) {
+          for (const [label, value] of p.sb) {
+            const key = _normalizeBreakdownKey(label);
+            if (!keyOrder.includes(key)) keyOrder.push(key);
+            const detail = _extractBreakdownDetail(label, key);
+            if (map.has(key)) {
+              const prev = map.get(key);
+              const nextVal = (typeof prev.value === 'number' && typeof value === 'number') ? prev.value + value : value;
+              const nextDetail = [prev.detail, detail].filter(Boolean).join(', ');
+              map.set(key, { value: nextVal, detail: nextDetail, label: `${prev.label} + ${label}` });
+            } else {
+              map.set(key, { value, detail, label });
+            }
+          }
+        }
+        return map;
+      });
+
+      const breakdownHtml = keyOrder.map(key => {
+        const cells = perProdMaps.map(map => {
+          const entry = map.get(key);
+          if (!entry) {
+            return `<td class="px-4 py-2.5 text-sm border-b border-l border-slate-800/60 text-slate-600 align-middle">—</td>`;
+          }
+          const detailHtml = entry.detail
+            ? `<div class="text-xs text-slate-400 leading-snug mt-0.5 break-words">${_escapeHtml(entry.detail)}</div>`
+            : '';
+          return `
+            <td class="px-4 py-2.5 text-sm border-b border-l border-slate-800/60 align-middle" title="${_escapeHtml(entry.label)}">
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 flex-1">${detailHtml || '<span class="text-xs text-slate-500">Aplicado</span>'}</div>
+                <div class="shrink-0">${_formatCmpPts(entry.value)}</div>
+              </div>
+            </td>
+          `;
+        }).join('');
+        return `
+          <tr class="hover:bg-slate-800/35 transition">
+            <th class="sticky left-0 z-10 bg-slate-900/95 text-left px-4 py-2.5 text-sm font-medium text-slate-200 border-b border-slate-800/60 whitespace-nowrap">${_escapeHtml(key)}</th>
+            ${cells}
+          </tr>
         `;
-      }
-      
-      container.innerHTML = html;
+      }).join('');
+
+      container.innerHTML = `
+        <table class="w-full border-collapse table-fixed min-w-[720px]">
+          <thead class="sticky top-0 z-20">
+            <tr>
+              <th class="sticky left-0 z-30 bg-slate-900 border-b border-slate-800 p-4 text-left align-bottom w-[240px]">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Critério</span>
+              </th>
+              ${headerCols}
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="${prods.length + 1}" class="sticky left-0 bg-slate-950/80 px-4 py-2 text-xs font-bold uppercase tracking-wider text-sky-400 border-b border-slate-800">
+                Resumo Comparativo
+              </td>
+            </tr>
+            ${summaryHtml}
+            <tr>
+              <td colspan="${prods.length + 1}" class="sticky left-0 bg-slate-950/80 px-4 py-2 text-xs font-bold uppercase tracking-wider text-sky-400 border-b border-slate-800">
+                Detalhe do Cálculo (linhas alinhadas)
+              </td>
+            </tr>
+            ${breakdownHtml || `<tr><td colspan="${prods.length + 1}" class="px-4 py-6 text-center text-sm text-slate-500">Sem detalhe de cálculo disponível</td></tr>`}
+          </tbody>
+        </table>
+      `;
     }
 
     function openComparisonModal() {
@@ -1455,16 +1632,21 @@
   </div>
 
   <!-- Comparison Modal -->
-  <div id="comparisonModal" onclick="if (event.target === this) closeComparisonModal()" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-    <div class="bg-slate-900 border border-slate-700 rounded-2xl max-w-6xl w-full p-5 md:p-6 shadow-2xl space-y-4 max-h-[85vh] overflow-y-auto">
-      <div class="flex items-start justify-between gap-3 border-b border-slate-800 pb-3">
-        <div>
-          <h3 class="text-lg font-bold text-white leading-snug">Comparação de Produtos</h3>
-          <p id="comparisonCount" class="text-xs text-sky-400 mt-0.5">0 produtos selecionados</p>
+  <div id="comparisonModal" onclick="if (event.target === this) closeComparisonModal()" class="hidden fixed inset-0 z-50 items-center justify-center bg-black/75 backdrop-blur-sm p-2 md:p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl w-[96vw] max-w-[1600px] h-[90vh] max-h-[92vh] shadow-2xl flex flex-col overflow-hidden">
+      <div class="shrink-0 flex items-center justify-between gap-3 border-b border-slate-800 px-5 py-3.5 bg-slate-900">
+        <div class="min-w-0">
+          <h3 class="text-xl font-bold text-white leading-snug">Comparação de Produtos</h3>
+          <p id="comparisonCount" class="text-sm text-sky-400 mt-0.5">0 produtos selecionados</p>
         </div>
-        <button onclick="closeComparisonModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2">✕</button>
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button id="comparisonClearBtn" onclick="clearComparison()" class="hidden px-3.5 py-2 rounded-lg text-sm font-semibold bg-rose-950/80 text-rose-300 border border-rose-800 hover:bg-rose-900/70 transition">
+            Limpar Comparação
+          </button>
+          <button onclick="closeComparisonModal()" title="Fechar (Esc)" class="text-slate-400 hover:text-white text-xl font-bold px-2.5 py-1 rounded-lg hover:bg-slate-800 transition">✕</button>
+        </div>
       </div>
-      <div id="comparisonContainer" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div id="comparisonContainer" class="flex-1 min-h-0 overflow-auto">
       </div>
     </div>
   </div>
