@@ -1037,6 +1037,10 @@
               <div class="min-w-0">
                 <div class="font-bold text-white text-base leading-snug line-clamp-2" title="${_escapeHtml(p.n)}">${_escapeHtml(p.n || 'Produto')}</div>
                 <div class="text-xs text-slate-400 mt-0.5 truncate">${_escapeHtml(p.b || '')} • ${_escapeHtml(p.r || '')}</div>
+                ${p.u ? `<a href="${_escapeHtml(p.u)}" target="_blank" rel="noopener noreferrer" class="text-xs text-sky-400 hover:text-sky-300 hover:underline mt-1 inline-flex items-center gap-1 transition">
+                  <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                  Ver no site
+                </a>` : ''}
               </div>
               <button onclick="removeFromComparison('${_escapeHtml(p.id)}')" title="Remover" class="shrink-0 text-slate-500 hover:text-rose-400 transition text-base leading-none px-1.5 py-0.5 rounded hover:bg-slate-800">✕</button>
             </div>
