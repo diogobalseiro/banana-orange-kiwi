@@ -1031,6 +1031,9 @@
         const scoreNote = (currentCategory === 'wet' && p.mp && p.rc > 1)
           ? `<span class="text-xs text-sky-300 font-medium">${p.rc} receitas</span>`
           : '';
+        const storeLink = p.u
+          ? `<a href="${_escapeHtml(p.u)}" target="_blank" rel="noopener noreferrer" class="ml-auto px-2.5 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700 text-xs font-semibold hover:bg-slate-700 hover:text-white transition whitespace-nowrap">Ver na loja ↗</a>`
+          : '';
         return `
           <th class="align-top text-left p-4 bg-slate-900 border-b border-l border-slate-800 min-w-[230px]">
             <div class="flex items-start justify-between gap-2">
@@ -1043,6 +1046,7 @@
             <div class="flex items-center gap-2.5 mt-3 flex-wrap">
               <span class="text-lg font-black px-3 py-0.5 rounded-lg ${tierClass}">${scoreDisplay}</span>
               ${scoreNote}
+              ${storeLink}
             </div>
           </th>
         `;
